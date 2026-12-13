@@ -1,0 +1,7 @@
+lp,orders,quoted_half_spread,reject_rate,hold_ms,all_in_taker_cost,rejects_when_market_moved_against_lp,usd_cost_per_m
+LP1 bank (firm),3748,0.083,0.0,0.0,0.083,,8.26
+LP2 bank,7688,0.081,0.246,30.0,0.095,0.535,9.548
+LP3 non-bank,44227,0.079,0.334,120.0,0.137,1.0,13.71
+LP4 non-bank,17239,0.081,0.142,60.0,0.104,1.0,10.412
+LP5 bank (firm),5416,0.082,0.0,0.0,0.082,,8.185
+LP6 regional (firm),1682,0.085,0.0,0.0,0.085,,8.471

@@ -1,0 +1,93 @@
+{
+  "title": "Clearing Margin: What-If and Change Attribution",
+  "headline": "FHS initial margin for a futures book, backtested, with anti-procyclicality, what-if and attribution.",
+  "metrics": {
+    "return_days": 2471.0,
+    "backtest_days": 1969.0,
+    "margin_now_usd": 999573.18357,
+    "sum_of_standalone_usd": 3944358.97104,
+    "netting_benefit_pct": 0.74658,
+    "covid_im_start_usd": 531186.46813,
+    "covid_im_end_usd": 2378213.63646,
+    "covid_im_without_member_action_usd": 4321260.90787
+  },
+  "public_data_sources": {
+    "FRED": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}"
+  },
+  "data_quality": {
+    "common_trading_dates": 2472,
+    "first_date": "2016-12-06",
+    "non_positive_prices_removed": 1
+  },
+  "models": {
+    "im_hs": {
+      "exceptions_all_days": 30,
+      "nonoverlap_days": 985,
+      "nonoverlap_exceptions": 17,
+      "expected": 9.8,
+      "kupiec_p": 0.038,
+      "christoffersen_p": 0.0,
+      "avg_margin_usd": 524400,
+      "peak_to_trough": 3.33,
+      "max_20d_increase_pct": 42.3
+    },
+    "im_fhs": {
+      "exceptions_all_days": 20,
+      "nonoverlap_days": 985,
+      "nonoverlap_exceptions": 10,
+      "expected": 9.8,
+      "kupiec_p": 0.962,
+      "christoffersen_p": 0.086,
+      "avg_margin_usd": 519047,
+      "peak_to_trough": 16.23,
+      "max_20d_increase_pct": 363.2
+    },
+    "im_fhs_apc": {
+      "exceptions_all_days": 8,
+      "nonoverlap_days": 985,
+      "nonoverlap_exceptions": 3,
+      "expected": 9.8,
+      "kupiec_p": 0.01,
+      "christoffersen_p": 0.892,
+      "avg_margin_usd": 692660,
+      "peak_to_trough": 5.48,
+      "max_20d_increase_pct": 266.4
+    }
+  },
+  "covid_attribution_usd": {
+    "position": -833870,
+    "volatility": 2584653,
+    "window": 96244,
+    "total": 1847027
+  },
+  "component_margin_now_usd": {
+    "S&P 500": 145795,
+    "Nasdaq Composite": -55386,
+    "WTI Oil": 876795,
+    "USD/GBP": 32369
+  },
+  "what_if_now": {
+    "Buy $4m Nasdaq (unwind part of the hedge)": {
+      "margin_before": 999573,
+      "margin_after": 1307246,
+      "incremental_margin": 307673,
+      "standalone_margin": 444404,
+      "offset_benefit": 136732
+    },
+    "Sell $3m WTI (cut the long)": {
+      "margin_before": 999573,
+      "margin_after": 699480,
+      "incremental_margin": -300093,
+      "standalone_margin": 537694,
+      "offset_benefit": 837787
+    },
+    "Buy $5m S&P 500 (add to the long)": {
+      "margin_before": 999573,
+      "margin_after": 1329526,
+      "incremental_margin": 329953,
+      "standalone_margin": 490562,
+      "offset_benefit": 160609
+    }
+  },
+  "as_of": "2026-11-23"
+}

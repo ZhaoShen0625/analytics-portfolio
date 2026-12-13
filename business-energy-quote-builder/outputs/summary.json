@@ -1,0 +1,128 @@
+{
+  "title": "Business Energy Quote Builder and Meter Data Checks",
+  "headline": "HH-shaped electricity quotes for 40 business sites, with meter-data validation and broker EAC checks.",
+  "metrics": {
+    "sites": 40.0,
+    "half_hours_per_site": 17520.0,
+    "exceptions": 96.0,
+    "check_recall": 1.0,
+    "check_precision": 0.99593,
+    "bad_half_hours_found": 12230.0,
+    "agent_b_share_of_exceptions": 0.30208,
+    "agent_b_share_of_bad_half_hours": 0.53616,
+    "max_raw_volume_error_pct": 5.45262,
+    "sites_raw_volume_off_10pct": 0.0,
+    "office_workshop_underpricing_gbp": 35240.84999,
+    "cold_storage_overpricing_gbp": 37288.55068,
+    "sites_underpriced_2pct": 19.0,
+    "eac_hedge_mismatch_mwh": 1316.96852,
+    "agent_b_share_of_sites": 0.2,
+    "eac_off_by_20pct_sites": 9.0,
+    "flat_unit_rate_p_kwh": 17.37511,
+    "hh_rate_min": 16.36202,
+    "hh_rate_max": 18.11009,
+    "underpriced_sites": 0.0,
+    "underpriced_loss_gbp": -0.0,
+    "max_underpricing_pct": 4.02336,
+    "max_rate_error_after_cleaning_pct": 0.01044,
+    "portfolio_cost_gbp": 2202718.49768
+  },
+  "public_data_sources": {},
+  "assumptions": {
+    "wholesale_peak_gbp_mwh": 92.0,
+    "wholesale_offpeak_gbp_mwh": 68.0,
+    "shape_risk_premium": 0.04,
+    "losses": 0.06,
+    "duos_red_p_kwh": 7.5,
+    "duos_amber_p_kwh": 1.2,
+    "duos_green_p_kwh": 0.3,
+    "policy_and_balancing_p_kwh": 5.2,
+    "ccl_p_kwh": 0.775,
+    "supplier_margin_p_kwh": 0.8,
+    "standing_charge_p_day": 95.0
+  },
+  "exceptions_by_check": {
+    "Broker EAC differs from metered volume by >20%": {
+      "size": 9,
+      "sum": 9
+    },
+    "Duplicate half-hours": {
+      "size": 4,
+      "sum": 192
+    },
+    "Missing half-hours": {
+      "size": 31,
+      "sum": 8482
+    },
+    "Spike (>5x like-for-like median)": {
+      "size": 26,
+      "sum": 62
+    },
+    "Zero run (6h+)": {
+      "size": 26,
+      "sum": 3736
+    }
+  },
+  "exceptions_by_agent": {
+    "Agent A": 29,
+    "Agent B": 29,
+    "Agent C": 38
+  },
+  "bad_half_hours_by_agent": {
+    "Agent A": 2171,
+    "Agent B": 6687,
+    "Agent C": 3614
+  },
+  "sites_by_agent": {
+    "Agent C": 17,
+    "Agent A": 15,
+    "Agent B": 8
+  },
+  "by_site_type": [
+    {
+      "type": "Cold storage",
+      "sites": 4,
+      "red_share": 8.08,
+      "daytime_share": 35.25,
+      "hh_rate": 16.36,
+      "mispricing_pct": 6.16
+    },
+    {
+      "type": "Office",
+      "sites": 12,
+      "red_share": 17.25,
+      "daytime_share": 69.0,
+      "hh_rate": 18.1,
+      "mispricing_pct": -3.99
+    },
+    {
+      "type": "Restaurant",
+      "sites": 11,
+      "red_share": 18.81,
+      "daytime_share": 38.06,
+      "hh_rate": 17.23,
+      "mispricing_pct": 0.81
+    },
+    {
+      "type": "Retail",
+      "sites": 6,
+      "red_share": 13.19,
+      "daytime_share": 49.55,
+      "hh_rate": 17.23,
+      "mispricing_pct": 0.82
+    },
+    {
+      "type": "Workshop",
+      "sites": 7,
+      "red_share": 16.1,
+      "daytime_share": 64.41,
+      "hh_rate": 17.94,
+      "mispricing_pct": -3.14
+    }
+  ],
+  "wholesale_sensitivity_of_total_cost": {
+    "-20%": -0.10156396350490227,
+    "+20%": 0.10156396350490193
+  },
+  "data": "simulated half-hourly data, seed 7; illustrative tariff assumptions"
+}

@@ -2,11 +2,13 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-26 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+29 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
 |---|---|---|
+| [Clearing Margin: What-If and Change Attribution](clearing-margin-whatif) | FRED (real) | FHS margin rose 4.5x in the 2020 crash; volatility explained +$2.6m, member de-risking −$0.8m; what-if API |
+| [FX ECN Liquidity and Execution Quality](fx-ecn-execution-quality) | Simulated | Tightest-quoting LP cost takers 67% more after one-sided last-look rejects; toxic-flow flag AUC 0.72 |
 | [Multi-Asset Market Risk Engine](market-risk-engine) | FRED (real) | Oil was 25% of capital but ~60% of VaR; normal VaR failed its backtest |
 | [VaR Model Validation](var-model-validation) | FRED (real) | Filtered HS passed Kupiec (p = 0.80); EWMA-normal rejected |
 | [Factor Attribution and Regression Diagnostics](factor-attribution-diagnostics) | Fama–French (real) | Tech alpha 4.8% a year (NW t = 2.75); energy beta unstable (−0.07 to 1.31) |
@@ -35,6 +37,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | Project | Data | Key result |
 |---|---|---|
 | [Reconciliation and Control Testing](reconciliation-and-controls) | Simulated | All 198 breaks found, 99.5% classified correctly; 25/25 control test |
+| [Business Energy Quote Builder and Meter Data Checks](business-energy-quote-builder) | Case study | Checks caught 100% of bad half-hours; one agent caused 54%; flat rate under-priced 19 of 40 sites |
 | [Trade Data Quality Rules in SQL](trade-data-quality-sql) | Simulated | 100% recall, 85% precision; one feed caused half the issues |
 | [Performance and Variance Analysis](insurance-performance-variance) | Simulated | Loss ratio +5.8 pts: 1.6 mix, 4.2 underlying |
 

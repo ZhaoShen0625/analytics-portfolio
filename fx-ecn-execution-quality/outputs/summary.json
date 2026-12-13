@@ -1,0 +1,147 @@
+{
+  "title": "FX ECN Liquidity and Execution Quality",
+  "headline": "Simulated EURUSD ECN: LP last-look behaviour, markouts by taker segment and a toxic-flow flag.",
+  "metrics": {
+    "orders": 80000.0,
+    "fill_rate_first_attempt": 0.7609,
+    "lp_fill_hhi": 0.22922,
+    "avg_reject_cost_pips": 0.16079,
+    "toxic_flag_auc": 0.71671,
+    "top_decile_lp_markout_1s": -0.22273,
+    "other_lp_markout_1s": 0.10025
+  },
+  "public_data_sources": {},
+  "lp_scorecard": [
+    {
+      "lp_routed": "LP1 bank (firm)",
+      "orders": 3748,
+      "quoted_half_spread": 0.083,
+      "reject_rate": 0.0,
+      "hold_ms": 0.0,
+      "all_in_taker_cost": 0.083,
+      "rejects_when_market_moved_against_lp": NaN,
+      "usd_cost_per_m": 8.26
+    },
+    {
+      "lp_routed": "LP2 bank",
+      "orders": 7688,
+      "quoted_half_spread": 0.081,
+      "reject_rate": 0.246,
+      "hold_ms": 30.0,
+      "all_in_taker_cost": 0.095,
+      "rejects_when_market_moved_against_lp": 0.535,
+      "usd_cost_per_m": 9.548
+    },
+    {
+      "lp_routed": "LP3 non-bank",
+      "orders": 44227,
+      "quoted_half_spread": 0.079,
+      "reject_rate": 0.334,
+      "hold_ms": 120.0,
+      "all_in_taker_cost": 0.137,
+      "rejects_when_market_moved_against_lp": 1.0,
+      "usd_cost_per_m": 13.71
+    },
+    {
+      "lp_routed": "LP4 non-bank",
+      "orders": 17239,
+      "quoted_half_spread": 0.081,
+      "reject_rate": 0.142,
+      "hold_ms": 60.0,
+      "all_in_taker_cost": 0.104,
+      "rejects_when_market_moved_against_lp": 1.0,
+      "usd_cost_per_m": 10.412
+    },
+    {
+      "lp_routed": "LP5 bank (firm)",
+      "orders": 5416,
+      "quoted_half_spread": 0.082,
+      "reject_rate": 0.0,
+      "hold_ms": 0.0,
+      "all_in_taker_cost": 0.082,
+      "rejects_when_market_moved_against_lp": NaN,
+      "usd_cost_per_m": 8.185
+    },
+    {
+      "lp_routed": "LP6 regional (firm)",
+      "orders": 1682,
+      "quoted_half_spread": 0.085,
+      "reject_rate": 0.0,
+      "hold_ms": 0.0,
+      "all_in_taker_cost": 0.085,
+      "rejects_when_market_moved_against_lp": NaN,
+      "usd_cost_per_m": 8.471
+    }
+  ],
+  "last_look_asymmetry": {
+    "LP2 bank": {
+      "coef_on_move_in_taker_favour": 1.75,
+      "reject_rate_market_moved_for_taker": 0.257,
+      "reject_rate_market_moved_against_taker": 0.235
+    },
+    "LP3 non-bank": {
+      "coef_on_move_in_taker_favour": 62.0,
+      "reject_rate_market_moved_for_taker": 0.635,
+      "reject_rate_market_moved_against_taker": 0.0
+    },
+    "LP4 non-bank": {
+      "coef_on_move_in_taker_favour": 41.05,
+      "reject_rate_market_moved_for_taker": 0.275,
+      "reject_rate_market_moved_against_taker": 0.0
+    }
+  },
+  "segment_markouts": [
+    {
+      "segment": "Asset-manager algo",
+      "lp_markout_100ms": 0.107,
+      "lp_markout_1s": 0.07,
+      "lp_markout_5s": 0.08,
+      "lp_markout_30s": 0.079,
+      "t_stat_1s": 27.0,
+      "share_of_orders": 0.251
+    },
+    {
+      "segment": "Corporate hedger",
+      "lp_markout_100ms": 0.113,
+      "lp_markout_1s": 0.111,
+      "lp_markout_5s": 0.112,
+      "lp_markout_30s": 0.102,
+      "t_stat_1s": 36.2,
+      "share_of_orders": 0.149
+    },
+    {
+      "segment": "Latency-sensitive fund",
+      "lp_markout_100ms": 0.086,
+      "lp_markout_1s": -0.196,
+      "lp_markout_5s": -0.203,
+      "lp_markout_30s": -0.217,
+      "t_stat_1s": -34.9,
+      "share_of_orders": 0.1
+    },
+    {
+      "segment": "Regional bank",
+      "lp_markout_100ms": 0.108,
+      "lp_markout_1s": 0.092,
+      "lp_markout_5s": 0.094,
+      "lp_markout_30s": 0.079,
+      "t_stat_1s": 40.4,
+      "share_of_orders": 0.299
+    },
+    {
+      "segment": "Retail aggregator",
+      "lp_markout_100ms": 0.107,
+      "lp_markout_1s": 0.098,
+      "lp_markout_5s": 0.104,
+      "lp_markout_30s": 0.115,
+      "t_stat_1s": 36.4,
+      "share_of_orders": 0.201
+    }
+  ],
+  "toxic_flag_coefficients": {
+    "size_m": 0.05,
+    "burst_60s": 0.72,
+    "momentum_1s": 0.14,
+    "hour_overlap": 0.23
+  },
+  "data": "simulated, seed 42"
+}
