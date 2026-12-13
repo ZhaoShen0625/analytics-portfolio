@@ -1,0 +1,12 @@
+,value
+position_days_reconciled,8000
+breaks_found,198
+injected_breaks,198
+detection_rate,1.0
+correct_classification_rate,0.995
+material_breaks,119
+escalated_to_head_of_ops,33
+limit_breach_days,6
+first_breach,"[{'cob': '2026-10-21', 'asset_class': 'Equity'}]"
+control_test_sample,25
+control_test_pass,25

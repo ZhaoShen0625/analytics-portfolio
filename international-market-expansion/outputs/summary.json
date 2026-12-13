@@ -1,0 +1,17 @@
+{
+  "title": "International Market Expansion Case",
+  "headline": "Ranked international markets on real revenue, customers and growth, and tested the ranking's robustness.",
+  "metrics": {
+    "markets_scored": 18.0,
+    "international_revenue_gbp": 1276498.57,
+    "top_market": "France",
+    "top_market_revenue_gbp": 208934.31,
+    "top_market_customers": 87.0,
+    "second_market": "Germany",
+    "third_market": "Switzerland",
+    "top3_stay_in_top5_under_all_weightings": 3.0
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  }
+}

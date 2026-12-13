@@ -1,0 +1,16 @@
+{
+  "title": "Pricing & Revenue Analytics",
+  "headline": "Mapped the volume-discount tariff on real wholesale lines and showed why it blocks a naive elasticity estimate.",
+  "metrics": {
+    "products": 30.0,
+    "lines": 31404.0,
+    "median_naive_elasticity": -4.59214,
+    "discount_49plus_vs_1_6_pct": 13.94231,
+    "revenue_share_49plus_pct": 36.77539,
+    "units_share_49plus_pct": 42.90503,
+    "lines_share_49plus_pct": 4.15552
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  }
+}

@@ -1,0 +1,12 @@
+feature,coefficient
+num__bureau_score,-1.1439
+num__debt_to_income,0.5263
+cat__purpose_debt_consolidation,0.3005
+num__employment_years,-0.2326
+num__prior_arrears_24m,0.2185
+cat__homeowner_1,-0.1959
+num__loan_amount,0.0711
+num__annual_income,-0.0372
+cat__purpose_home_improvement,0.0311
+cat__purpose_other,-0.0233
+num__term_months,0.0132

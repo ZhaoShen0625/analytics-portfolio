@@ -1,0 +1,18 @@
+{
+  "title": "Volatility Model Validation",
+  "headline": "Validated three 99% VaR models on S&P 500 daily returns with Kupiec and Christoffersen tests.",
+  "metrics": {
+    "test_days": 1705.0,
+    "student_t_df": 4.92414,
+    "normal_exceptions": 42.0,
+    "normal_kupiec_p": 0.0,
+    "t_exceptions": 35.0,
+    "t_kupiec_p": 0.00013,
+    "fhs_exceptions": 16.0,
+    "fhs_kupiec_p": 0.79623,
+    "best_model": "Filtered HS"
+  },
+  "public_data_sources": {
+    "FRED": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}"
+  }
+}

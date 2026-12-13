@@ -1,0 +1,7 @@
+rule,injected,flagged,true_positives,precision,recall
+Missing field,100,103,100,0.971,1.0
+Impossible volume,50,52,50,0.962,1.0
+Arrival before departure,50,51,50,0.98,1.0
+Late record,150,237,150,0.633,1.0
+Duplicate,100,100,100,1.0,1.0
+Revision,75,75,75,1.0,1.0

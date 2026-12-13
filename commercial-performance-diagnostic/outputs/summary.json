@@ -1,0 +1,16 @@
+{
+  "title": "Commercial Performance Diagnostic",
+  "headline": "Split revenue per customer into order frequency and basket value for each international market.",
+  "metrics": {
+    "markets": 10.0,
+    "benchmark_orders_per_customer": 3.94427,
+    "benchmark_aov_gbp": 562.46534,
+    "markets_below_benchmark": 6.0,
+    "upside_gbp_if_lagging_markets_reach_benchmark": 59896.59511,
+    "lagging_driven_by_frequency": 5.0,
+    "lagging_driven_by_basket": 1.0
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  }
+}

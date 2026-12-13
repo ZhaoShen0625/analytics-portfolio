@@ -1,0 +1,78 @@
+# Zhao Shen – Analytics Portfolio
+
+Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
+
+26 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+
+### Markets, quant and model risk
+| Project | Data | Key result |
+|---|---|---|
+| [Multi-Asset Market Risk Engine](market-risk-engine) | FRED (real) | Oil was 25% of capital but ~60% of VaR; normal VaR failed its backtest |
+| [VaR Model Validation](var-model-validation) | FRED (real) | Filtered HS passed Kupiec (p = 0.80); EWMA-normal rejected |
+| [Factor Attribution and Regression Diagnostics](factor-attribution-diagnostics) | Fama–French (real) | Tech alpha 4.8% a year (NW t = 2.75); energy beta unstable (−0.07 to 1.31) |
+| [Factor Portfolio Construction](factor-portfolio-construction) | Fama–French (real) | Max drawdown −10.4% vs −16.5% equal weight; risk cut came from a value tilt |
+| [Commodity Options Risk](commodity-options-risk) | Simulated | Delta-normal VaR understates a short-gamma book |
+| [Counterparty Exposure and PFE](counterparty-exposure-pfe) | Simulated | Without netting the book breaches a £6m PFE limit; a CSA caps exposure |
+
+### Credit, lending and banking
+| Project | Data | Key result |
+|---|---|---|
+| [Credit Portfolio Stress Test](credit-portfolio-stress-test) | UCI, 30,000 accounts (real) | AUC 0.76; expected loss +85% in a severe stress |
+| [Credit Decisioning and IFRS 9 ECL](credit-decisioning-ifrs9) | Simulated | PD cut-off lifts NPV per applicant from £8 to £185; ECL 7.1% coverage |
+| [Private Credit Underwriting and Waterfall](private-credit-underwriting) | Simulated | Downside breaches a 2.0x ICR covenant; junior IRR 13.9% → 2.4% |
+| [DCM Funding Comparables](dcm-funding-comparables) | Simulated | 7-year GBP issue at ~MS+140, 15bp cheaper than EUR all-in |
+| [Liquidity and ALM Stress Lab](liquidity-and-alm) | Simulated | Liquidity ladder fixes WAM/WAL breaches; pension 95% rate-hedged |
+
+### Investment, valuation and real assets
+| Project | Data | Key result |
+|---|---|---|
+| [North Sea Asset DCF](north-sea-asset-dcf) | Case study | NPV10 $151m, IRR 21.2%; max bid $117m at a 12% hurdle |
+| [London Office Investment Model](cre-office-investment-model) | Case study | 7.5% levered IRR; 10% needs ~50bp yield compression or a 6% lower price |
+| [Portfolio and Fund Analytics](fund-analytics) | Simulated | Active fund IR only 0.08; low-vol fund captures 75% of falls |
+| [GB Power Market Model](gb-power-market-model) | Simulated | +10 GW wind cuts merchant wind revenue by 23% |
+
+### Operations, controls and compliance
+| Project | Data | Key result |
+|---|---|---|
+| [Reconciliation and Control Testing](reconciliation-and-controls) | Simulated | All 198 breaks found, 99.5% classified correctly; 25/25 control test |
+| [Trade Data Quality Rules in SQL](trade-data-quality-sql) | Simulated | 100% recall, 85% precision; one feed caused half the issues |
+| [Performance and Variance Analysis](insurance-performance-variance) | Simulated | Loss ratio +5.8 pts: 1.6 mix, 4.2 underlying |
+
+### Data, commercial and FP&A
+| Project | Data | Key result |
+|---|---|---|
+| [KPI and Forecasting Dashboard](kpi-and-forecasting-dashboard) | UCI Online Retail (real) | 27.5% of rows cleaned; 6 anomalies flagged; weekly WAPE 13% |
+| [Recurring Revenue and Cohort Retention](recurring-revenue-cohorts) | UCI Online Retail (real) | 129% NRR hid 37% customer churn; top 1% = 29% of revenue |
+| [Pricing and Discount Analysis](pricing-and-discount-analysis) | UCI Online Retail (real) | 4% of lines = 37% of revenue; naive elasticity is a tariff artefact |
+| [Customer Value Prioritisation](customer-value-prioritisation) | UCI Online Retail (real) | Top 20% by value at risk hold 51% of it |
+| [Commercial Performance Diagnostic](commercial-performance-diagnostic) | UCI Online Retail (real) | Order frequency explains the gap in 5 of 6 lagging markets; ~£60k upside |
+| [International Market Expansion](international-market-expansion) | UCI Online Retail (real) | France, Germany, Switzerland robust top 3; NL and Ireland concentrated |
+| [Workforce Capacity Plan](workforce-capacity-plan) | UCI Online Retail (real) | P80 staffing cuts understaffed days from 68% to 18% |
+| [Service Performance and Partner QBR](service-performance-qbr) | Simulated | Pilot cut peak cancellations from 10.0% to 6.7% |
+
+## Quick start
+```bash
+pip install -r requirements.txt
+python data/download_data.py              # downloads the two UCI datasets (FRED and Fama–French data are included)
+python market-risk-engine/analysis.py     # or any other project folder
+# credit-decisioning-ifrs9 has its own steps: see its README
+pytest -q                                 # checks key results
+```
+
+## Repository structure
+```
+common/              shared data loaders, statistical tests and chart helpers
+data/                FRED price files and a script that downloads the UCI datasets
+<project>/           analysis.py, README.md and outputs/ (summary.json, evidence.csv, charts)
+tests/               checks that key results are reproduced
+```
+
+## Data sources
+- FRED, Federal Reserve Bank of St. Louis: S&P 500, Nasdaq Composite, WTI crude oil, USD/GBP
+- Kenneth French Data Library: Fama–French 3 factors and 10 industry portfolios (daily)
+- UCI Machine Learning Repository: *Default of Credit Card Clients*; *Online Retail* (both CC BY 4.0)
+
+Projects marked *Simulated* or *Case study* use generated data with fixed random seeds or illustrative assumptions; each README says so. The others use real public data.
+
+## Contact
+Zhao Shen · London, UK · zhaoshen0625@gmail.com

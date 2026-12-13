@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+data/raw/uci_*
+gb-power-market-model/outputs/hourly_inputs.csv
+credit-decisioning-ifrs9/data/

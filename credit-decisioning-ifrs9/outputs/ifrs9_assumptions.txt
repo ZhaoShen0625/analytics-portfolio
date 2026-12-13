@@ -1,0 +1,6 @@
+Reporting date: month 6 after origination
+Book: out-of-time loans approved at PD <= 21%
+LGD: 65%; discounting at each loan's APR (effective interest rate)
+Stage 2 trigger: 30+ days past due at month 6 (backstop)
+Arrears hazard uplift (development cohort only): 1.02x
+Scenarios (weight, hazard multiplier): {'upside': (0.3, 0.8), 'base': (0.5, 1.0), 'downside': (0.2, 1.6)}

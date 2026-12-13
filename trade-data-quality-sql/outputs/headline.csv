@@ -1,0 +1,8 @@
+,value
+false_flags_on_clean_records,0.0
+records,5175.0
+issues_injected,525.0
+issues_flagged,618.0
+overall_precision,0.85
+overall_recall,1.0
+clean_record_rate,0.9

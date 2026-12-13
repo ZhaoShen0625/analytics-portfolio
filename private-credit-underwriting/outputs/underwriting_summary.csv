@@ -1,0 +1,8 @@
+,value
+opening_leverage_x,4.5
+base_min_headroom_pct,20.7
+base_leverage_y5_x,3.11
+down_peak_leverage_x,5.18
+down_min_icr_x,1.89
+down_min_headroom_pct,5.9
+down_covenant_breach,True

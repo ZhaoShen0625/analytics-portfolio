@@ -1,0 +1,7 @@
+rule,AIS feed,Customs,Port agent
+Arrival before departure,28,8,15
+Duplicate,45,21,34
+Impossible volume,32,7,13
+Late record,130,39,68
+Missing field,45,22,36
+Revision,39,15,21

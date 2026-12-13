@@ -1,0 +1,5 @@
+check,analytic,numerical,abs_diff
+put-call parity gap ($/bbl),0.0,0.0,0.0
+delta: analytic vs finite difference,0.393887376232252,0.39388737895824644,2.725994430186063e-09
+gamma: analytic vs finite difference,0.027282295440975945,0.027282294223773818,1.2172021272849332e-09
+vega: analytic vs finite difference,15.278085446946529,15.278085373127137,7.381939148842775e-08

@@ -1,0 +1,18 @@
+{
+ "metrics": {
+  "lines": 541909,
+  "cancel_lines": 9288,
+  "cancel_value": 896812.49,
+  "no_customer_share": 0.249266943342886,
+  "first_cohort_customers": 881,
+  "first_cohort_logo_retention": 0.4982973893303065,
+  "first_cohort_revenue_retention": 0.8885266334833959,
+  "q1_customers": 1769,
+  "q1_to_q4_logo_churn": 0.36630864895421145,
+  "nrr_q1_to_q4": 1.2882414885601545,
+  "grr_q1_to_q4": 0.6786153521737199,
+  "customers": 4291,
+  "top1pct_revenue_share": 0.2939167203938329,
+  "top20pct_revenue_share": 0.7329301683378421
+ }
+}

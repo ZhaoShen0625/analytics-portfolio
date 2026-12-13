@@ -1,0 +1,25 @@
+{
+  "title": "Factor Portfolio Construction",
+  "headline": "Long-only minimum-variance allocation across 10 US industries with shrinkage covariance, costs and factor exposures.",
+  "metrics": {
+    "train_days": 1560.0,
+    "test_days": 440.0,
+    "turnover": 0.66149,
+    "mv_return": 0.0998,
+    "mv_vol": 0.13142,
+    "mv_sharpe": 0.75937,
+    "mv_max_dd": -0.10431,
+    "ew_return": 0.12005,
+    "ew_vol": 0.14401,
+    "ew_sharpe": 0.83363,
+    "ew_max_dd": -0.16473,
+    "mv_market_beta": 0.41,
+    "mv_smb": 0.1249,
+    "mv_hml": 0.39488,
+    "test_start": "2024-12-27",
+    "test_end": "2026-09-30"
+  },
+  "public_data_sources": {
+    "Kenneth French": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Workforce Capacity Plan",
+  "headline": "Forecast UK order-line workload from real transactions and converted it into a staffing plan with explicit cover.",
+  "metrics": {
+    "forecast_days": 60.0,
+    "daily_wape_seasonal": 0.22738,
+    "daily_wape_naive": 0.26345,
+    "weekly_wape": 0.18919,
+    "mean_base_fte": 12.23333,
+    "mean_fte_p80": 17.16667,
+    "days_understaffed_base_pct": 68.33333,
+    "days_understaffed_p80_pct": 18.33333,
+    "mean_actual_to_forecast": 1.19009
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  },
+  "assumptions": {
+    "minutes_per_line": 2.7,
+    "productive_hours_per_fte": 6.25
+  }
+}

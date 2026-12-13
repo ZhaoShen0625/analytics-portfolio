@@ -1,0 +1,8 @@
+fund,share_class,OCF_pct,ann_return_pct,ann_vol_pct,sharpe,max_drawdown_pct,tracking_error_pct,information_ratio,downside_capture_pct,value_of_100k_gbp
+Index tracker,Retail,0.2,3.62,11.83,0.11,-20.98,0.62,-0.75,101.7,142766.14
+Index tracker,Institutional,0.12,3.71,11.83,0.11,-20.82,0.62,-0.62,101.45,143910.06
+Active global,Retail,0.85,4.44,13.7,0.17,-28.38,6.81,0.08,93.22,154395.56
+Active global,Institutional,0.65,4.65,13.7,0.18,-28.24,6.81,0.11,92.58,157505.35
+Low-volatility factor,Retail,0.35,2.56,9.35,-0.0,-16.96,5.1,-0.35,75.43,128739.18
+Low-volatility factor,Institutional,0.25,2.66,9.35,0.01,-16.6,5.1,-0.33,75.11,130030.71
+Benchmark,-,0.0,4.1,11.84,0.15,-19.74,,,,149523.3

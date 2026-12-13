@@ -1,0 +1,5 @@
+,baseload_price_gbp_mwh,wind_capture_price,wind_capture_rate_pct,solar_capture_price,zero_price_hours,scarcity_hours,ccgt_srmc,wind_revenue_gbp_per_mw_year
+Base,71.7,69.7,97.3,64.6,322.0,0.0,75.4,224072.1
+High gas (+50%),99.1,96.4,97.3,89.3,322.0,0.0,104.2,309814.0
+High carbon (GBP 90/t),85.1,82.8,97.3,76.7,322.0,0.0,89.5,266142.8
+More wind (+10 GW),60.8,53.8,88.6,51.2,1538.0,0.0,75.4,173019.2

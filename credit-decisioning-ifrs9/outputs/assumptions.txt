@@ -1,0 +1,4 @@
+base: {'lgd': 0.65, 'funding_cost': 0.06, 'acquisition_cost': 60.0, 'servicing_cost': 3.0, 'recovery_lag': 6}
+lower_risk: {'lgd': 0.55, 'funding_cost': 0.05, 'acquisition_cost': 60.0, 'servicing_cost': 3.0, 'recovery_lag': 6}
+higher_risk: {'lgd': 0.8, 'funding_cost': 0.08, 'acquisition_cost': 60.0, 'servicing_cost': 3.0, 'recovery_lag': 6}
+baseline rule: approve if bureau_score >= 600

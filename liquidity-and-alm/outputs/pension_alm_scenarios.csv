@@ -1,0 +1,6 @@
+scenario,rates_bp,inflation_bp,growth_return,funding_ratio_pct
+Base,0,0,0.0,94.0
+Rates -100bp,-100,0,0.0,94.2
+Rates +100bp,100,0,0.0,93.7
+Inflation +100bp,0,100,0.0,93.1
+Equity -25% and rates -50bp,-50,0,-0.25,86.6

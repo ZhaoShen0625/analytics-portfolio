@@ -1,0 +1,4 @@
+model,days,exceptions,expected,kupiec_p,christoffersen_p,zone,exceptions_high_vol,exceptions_low_vol
+EWMA normal,1705,42,17.1,3.081010621075464e-07,0.3861696076499236,yellow,17,25
+EWMA Student-t,1705,35,17.1,0.00013044020182884086,0.20191025748491986,yellow,14,21
+Filtered HS,1705,16,17.1,0.7962250980542434,0.1393786726259585,green,5,11

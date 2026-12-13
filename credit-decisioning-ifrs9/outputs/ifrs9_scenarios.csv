@@ -1,0 +1,6 @@
+scenario,weight,hazard_multiplier,total_ecl_gbp,coverage_pct
+upside,0.3,0.8,1920665.0087,6.227
+base,0.5,1.0,2138104.9049,6.932
+downside,0.2,1.6,2764398.6975,8.9625
+probability-weighted,1.0,,2198131.6946,7.1266
+sensitivity: Stage 2 on 12-month ECL (cliff effect removed),,,2184426.7687,7.0822

@@ -1,0 +1,52 @@
+{
+  "title": "Multi-Asset Market Risk Engine",
+  "headline": "One-day 99% VaR/ES for a $10m equal-weight S&P 500, Nasdaq, WTI and GBP portfolio, with a rolling backtest.",
+  "metrics": {
+    "return_days": 2205.0,
+    "historical_var_usd": 292007.56196,
+    "historical_es_usd": 512366.34738,
+    "parametric_var_usd": 280301.76078,
+    "es_to_var": 1.75463,
+    "worst_day_loss_usd": 1562680.5501,
+    "worst_day": "2020-04-21",
+    "backtest_days": 1705.0
+  },
+  "public_data_sources": {
+    "FRED": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}"
+  },
+  "data_quality": {
+    "raw_dates": 2329,
+    "common_trading_dates": 2206,
+    "non_positive_prices_removed": 1
+  },
+  "backtest": {
+    "var_hs": {
+      "exceptions": 21,
+      "expected": 17.1,
+      "kupiec_p": 0.3535,
+      "zone": "green",
+      "avg_var_usd": 358433
+    },
+    "var_normal": {
+      "exceptions": 37,
+      "expected": 17.1,
+      "kupiec_p": 0.0,
+      "zone": "yellow",
+      "avg_var_usd": 276029
+    },
+    "var_fhs": {
+      "exceptions": 22,
+      "expected": 17.1,
+      "kupiec_p": 0.2488,
+      "zone": "green",
+      "avg_var_usd": 313255
+    }
+  },
+  "historical_stress_pnl_usd": {
+    "COVID crash (20 Feb-23 Mar 2020)": -3721298,
+    "Oil collapse (6-21 Apr 2020)": -1763667,
+    "2022 rate shock (3 Jan-12 Oct 2022)": -1493485
+  },
+  "largest_var_contributor": "WTI Oil",
+  "largest_var_contribution_pct": 60.2
+}

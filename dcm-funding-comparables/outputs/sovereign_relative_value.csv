@@ -1,0 +1,4 @@
+sovereign,reserves_months_imports,external_debt_pct_gdp,current_account_pct_gdp,usd_10y_spread_bp,risk_score,fundamental_spread_bp,rich_cheap_bp,downside_spread_bp_if_reserves_-2m
+Sovereign A,7.5,38,1.2,210,-1.23,225.0,-15.0,276.0
+Sovereign B,3.2,72,-4.8,540,1.22,555.0,-15.0,606.0
+Sovereign C,5.1,55,-1.5,420,0.0,391.0,29.0,442.0

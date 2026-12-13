@@ -1,0 +1,3 @@
+stage,loans,predicted_6m_default_pct,observed_6m_default_pct
+1,4156,3.9,4.55
+2,112,4.38,7.14

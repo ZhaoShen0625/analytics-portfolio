@@ -1,0 +1,26 @@
+{
+  "title": "Executive KPI & Forecasting Cockpit",
+  "headline": "Built a daily KPI view on real retail data with a data-quality funnel, anomaly flags and a benchmark forecast.",
+  "metrics": {
+    "raw_rows": 541909.0,
+    "clean_rows": 392692.0,
+    "rows_removed_pct": 27.53543,
+    "missing_customer_id_rows": 135080.0,
+    "cancellation_rows": 9288.0,
+    "anomaly_days": 6.0,
+    "operating_days": 297.0,
+    "daily_revenue_wape": 0.29303,
+    "weekly_revenue_wape": 0.12909
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  },
+  "anomaly_dates": [
+    "2011-01-18",
+    "2011-05-12",
+    "2011-07-28",
+    "2011-08-04",
+    "2011-09-15",
+    "2011-09-20"
+  ]
+}

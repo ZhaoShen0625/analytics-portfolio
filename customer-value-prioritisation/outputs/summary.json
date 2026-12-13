@@ -1,0 +1,15 @@
+{
+  "title": "Customer Value Prioritisation",
+  "headline": "Ranked real wholesale customers by retention probability x value, tested on a later period.",
+  "metrics": {
+    "customers": 3196.0,
+    "test_customers": 959.0,
+    "auc": 0.74607,
+    "base_retention_pct": 62.45307,
+    "top20pct_share_of_value_at_risk": 50.99714,
+    "churn_only_top20pct_share": 11.49829
+  },
+  "public_data_sources": {
+    "UCI Online Retail": "https://archive.ics.uci.edu/dataset/352/online+retail"
+  }
+}

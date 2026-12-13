@@ -1,0 +1,4 @@
+,peak_PFE95_gbp_m,time_of_peak_years,EPE_gbp_m,peak_PFE_reduction_vs_gross_pct,within_6m_PFE_limit
+gross,9.16,1.96,1.75,0.0,False
+netted,5.94,5.98,0.78,35.0,True
+netted_csa,3.43,5.0,0.57,63.0,True

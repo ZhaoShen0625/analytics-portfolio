@@ -1,0 +1,5 @@
+,result
+"pd=0 and funding cost = APR, no costs -> NPV ~ 0",-0.0
+"pd=1 and LGD=1, no costs -> NPV = -amount",-10000.0
+post-origination fields excluded from features,True
+all labels have 12 months observed,True

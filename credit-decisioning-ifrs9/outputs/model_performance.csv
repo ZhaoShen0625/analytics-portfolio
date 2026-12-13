@@ -1,0 +1,4 @@
+,auc,ks,brier,observed_bad_rate,mean_predicted_pd,applications
+development,0.8161,0.4744,0.1028,0.1565,0.1565,12036
+validation,0.8228,0.4879,0.1041,0.1613,0.1567,6006
+out_of_time,0.8068,0.4686,0.1149,0.1774,0.1559,5958

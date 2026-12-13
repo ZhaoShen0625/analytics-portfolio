@@ -1,0 +1,42 @@
+{
+  "title": "Credit Portfolio Stress Test",
+  "headline": "PD model and model-based stress test on 30,000 real credit-card accounts (Taiwan, NT$).",
+  "metrics": {
+    "accounts": 30000.0,
+    "test_accounts": 9000.0,
+    "test_auc": 0.75737,
+    "gini": 0.51473,
+    "ks": 0.41669,
+    "brier": 0.13919,
+    "observed_default_rate": 0.22122,
+    "mean_pd": 0.22393,
+    "exposure_ntd": 994301449.5,
+    "base_el_ntd": 135888350.77327,
+    "base_el_pct": 13.66672,
+    "mild_el_ntd": 148450259.31059,
+    "mild_uplift_pct": 9.24429,
+    "severe_el_ntd": 251614603.47456,
+    "severe_uplift_pct": 85.16275,
+    "severe_mean_pd": 0.37794,
+    "gbm_auc": 0.78564,
+    "train_auc": 0.75481,
+    "psi_train_vs_test": 0.00084,
+    "calibration_slope": 1.0136
+  },
+  "public_data_sources": {
+    "UCI Default": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients"
+  },
+  "top_drivers": {
+    "months_delinquent_6m": 0.649,
+    "max_delinquency_6m": 0.383,
+    "PAY_0": 0.258,
+    "log_limit": -0.184,
+    "PAY_2": -0.14
+  },
+  "assumptions": {
+    "LGD": 0.75,
+    "CCF": 0.5,
+    "currency": "NT$",
+    "excluded_features": "SEX, MARRIAGE, EDUCATION, AGE (fair-lending reasons)"
+  }
+}
