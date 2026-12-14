@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-29 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+31 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -22,6 +22,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [Credit Portfolio Stress Test](credit-portfolio-stress-test) | UCI, 30,000 accounts (real) | AUC 0.76; expected loss +85% in a severe stress |
 | [Credit Decisioning and IFRS 9 ECL](credit-decisioning-ifrs9) | Simulated | PD cut-off lifts NPV per applicant from £8 to £185; ECL 7.1% coverage |
 | [Private Credit Underwriting and Waterfall](private-credit-underwriting) | Simulated | Downside breaches a 2.0x ICR covenant; junior IRR 13.9% → 2.4% |
+| [Leveraged Credit Research: Alder Diagnostics](leveraged-credit-research) | Case study | Credit memo: downside leverage peaks at 7.2x with €195m liquidity; TLB recovers 93% vs notes 0%; TLB 21bp cheap to comparables |
+| [LP Secondaries Pricing](lp-secondaries-pricing) | Case study | Bid of 86% of NAV gives 15% IRR; deferring half the price adds 4.7pts; the 2021 fund needs a 23% discount |
 | [DCM Funding Comparables](dcm-funding-comparables) | Simulated | 7-year GBP issue at ~MS+140, 15bp cheaper than EUR all-in |
 | [Liquidity and ALM Stress Lab](liquidity-and-alm) | Simulated | Liquidity ladder fixes WAM/WAL breaches; pension 95% rate-hedged |
 

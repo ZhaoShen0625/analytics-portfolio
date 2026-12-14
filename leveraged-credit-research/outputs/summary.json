@@ -1,0 +1,248 @@
+{
+  "title": "Leveraged Credit Research: Alder Diagnostics",
+  "headline": "Single-name credit memo on a fictional European leveraged-loan issuer: base and downside cases, covenant and liquidity, recovery waterfall and relative value.",
+  "metrics": {
+    "net_leverage_2025": 5.56291,
+    "interest_cover_2025": 2.51667,
+    "base_net_leverage_2028": 3.77517,
+    "down_peak_net_leverage": 7.19369,
+    "down_min_interest_cover": 1.71014,
+    "down_min_liquidity": 195.4045,
+    "down_peak_first_lien_leverage": 4.99539,
+    "covenant_tested_in_downside": 0.0,
+    "trough_ebitda": 113.724,
+    "tlb_recovery": 0.92767,
+    "notes_recovery": 0.0,
+    "tlb_recovery_severe": 0.66721,
+    "notes_recovery_severe": 0.0,
+    "tlb_dm3_bp": 475.0,
+    "notes_ytm": 0.08632,
+    "fair_dm_bp": 453.98975,
+    "tlb_cheap_bp": 21.01025,
+    "universe_resid_sd_bp": 15.09341,
+    "slope_bp_per_turn": 48.99496,
+    "cyclical_premium_bp": 48.59122,
+    "el_tlb_bp": 17.35936,
+    "el_notes_bp": 240.0,
+    "tlb_yield": 0.07,
+    "notes_pickup_bp": 163.19162,
+    "base_cum_fcf": 300.86457,
+    "down_cum_fcf": 123.69907
+  },
+  "public_data_sources": {},
+  "capital_structure": {
+    "cash": 60.0,
+    "rcf_size": 120.0,
+    "rcf_drawn": 0.0,
+    "tlb": 650.0,
+    "tlb_margin": 0.04,
+    "tlb_amort": 0.01,
+    "tlb_price": 97.75,
+    "tlb_maturity": 2031,
+    "notes": 250.0,
+    "notes_coupon": 0.0775,
+    "notes_price": 96.0,
+    "notes_maturity": 2032
+  },
+  "cases": {
+    "Base": {
+      "growth": [
+        0.05,
+        0.05,
+        0.045,
+        0.04,
+        0.04
+      ],
+      "margin": [
+        0.217,
+        0.22,
+        0.222,
+        0.224,
+        0.225
+      ],
+      "rate_shock": 0.0
+    },
+    "Downside": {
+      "growth": [
+        -0.1,
+        0.0,
+        0.03,
+        0.03,
+        0.03
+      ],
+      "margin": [
+        0.18,
+        0.185,
+        0.195,
+        0.2,
+        0.205
+      ],
+      "rate_shock": 0.01
+    }
+  },
+  "universe": [
+    {
+      "issuer": "Issuer A",
+      "sector": "Business services",
+      "rating": "CCC+",
+      "net_leverage": 7.0,
+      "cyclical": false,
+      "dm3_bp": 507.0,
+      "fair_bp": 526.0,
+      "rich_cheap_bp": -19.0
+    },
+    {
+      "issuer": "Issuer B",
+      "sector": "Healthcare",
+      "rating": "B+",
+      "net_leverage": 3.9,
+      "cyclical": false,
+      "dm3_bp": 376.0,
+      "fair_bp": 371.0,
+      "rich_cheap_bp": 5.0
+    },
+    {
+      "issuer": "Issuer C",
+      "sector": "Software",
+      "rating": "B-",
+      "net_leverage": 6.2,
+      "cyclical": false,
+      "dm3_bp": 486.0,
+      "fair_bp": 483.0,
+      "rich_cheap_bp": 3.0
+    },
+    {
+      "issuer": "Issuer D",
+      "sector": "Chemicals",
+      "rating": "B",
+      "net_leverage": 5.4,
+      "cyclical": true,
+      "dm3_bp": 503.0,
+      "fair_bp": 495.0,
+      "rich_cheap_bp": 8.0
+    },
+    {
+      "issuer": "Issuer E",
+      "sector": "Consumer",
+      "rating": "B-",
+      "net_leverage": 6.2,
+      "cyclical": true,
+      "dm3_bp": 541.0,
+      "fair_bp": 532.0,
+      "rich_cheap_bp": 9.0
+    },
+    {
+      "issuer": "Issuer F",
+      "sector": "Building materials",
+      "rating": "B+",
+      "net_leverage": 3.8,
+      "cyclical": true,
+      "dm3_bp": 396.0,
+      "fair_bp": 414.0,
+      "rich_cheap_bp": -18.0
+    },
+    {
+      "issuer": "Issuer G",
+      "sector": "Telecom",
+      "rating": "B+",
+      "net_leverage": 3.8,
+      "cyclical": false,
+      "dm3_bp": 357.0,
+      "fair_bp": 367.0,
+      "rich_cheap_bp": -10.0
+    },
+    {
+      "issuer": "Issuer H",
+      "sector": "Industrials",
+      "rating": "B+",
+      "net_leverage": 4.3,
+      "cyclical": false,
+      "dm3_bp": 387.0,
+      "fair_bp": 391.0,
+      "rich_cheap_bp": -4.0
+    },
+    {
+      "issuer": "Issuer I",
+      "sector": "Media",
+      "rating": "CCC+",
+      "net_leverage": 7.3,
+      "cyclical": true,
+      "dm3_bp": 585.0,
+      "fair_bp": 589.0,
+      "rich_cheap_bp": -4.0
+    },
+    {
+      "issuer": "Issuer J",
+      "sector": "Packaging",
+      "rating": "B",
+      "net_leverage": 4.8,
+      "cyclical": false,
+      "dm3_bp": 407.0,
+      "fair_bp": 414.0,
+      "rich_cheap_bp": -7.0
+    },
+    {
+      "issuer": "Issuer K",
+      "sector": "Education",
+      "rating": "B-",
+      "net_leverage": 5.8,
+      "cyclical": false,
+      "dm3_bp": 444.0,
+      "fair_bp": 468.0,
+      "rich_cheap_bp": -24.0
+    },
+    {
+      "issuer": "Issuer L",
+      "sector": "Leisure",
+      "rating": "CCC+",
+      "net_leverage": 7.3,
+      "cyclical": true,
+      "dm3_bp": 594.0,
+      "fair_bp": 590.0,
+      "rich_cheap_bp": 4.0
+    },
+    {
+      "issuer": "Issuer M",
+      "sector": "Food",
+      "rating": "B-",
+      "net_leverage": 6.3,
+      "cyclical": false,
+      "dm3_bp": 500.0,
+      "fair_bp": 489.0,
+      "rich_cheap_bp": 11.0
+    },
+    {
+      "issuer": "Issuer N",
+      "sector": "Logistics",
+      "rating": "B+",
+      "net_leverage": 4.4,
+      "cyclical": false,
+      "dm3_bp": 417.0,
+      "fair_bp": 397.0,
+      "rich_cheap_bp": 20.0
+    },
+    {
+      "issuer": "Issuer O",
+      "sector": "Insurance services",
+      "rating": "B",
+      "net_leverage": 5.2,
+      "cyclical": false,
+      "dm3_bp": 461.0,
+      "fair_bp": 437.0,
+      "rich_cheap_bp": 24.0
+    }
+  ],
+  "recovery_base": {
+    "distressed_ev": 702.246,
+    "secured_claims": 757.0,
+    "tlb_recovery": 0.928,
+    "notes_recovery": 0.0
+  },
+  "recovery_severe": {
+    "distressed_ev": 505.077,
+    "secured_claims": 757.0,
+    "tlb_recovery": 0.667,
+    "notes_recovery": 0.0
+  },
+  "data": "case study: fictional issuer and simulated comparables, seed 31"
+}

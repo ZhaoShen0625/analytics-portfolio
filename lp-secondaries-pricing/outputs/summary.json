@@ -1,0 +1,164 @@
+{
+  "title": "LP Secondaries Pricing",
+  "headline": "Prices a six-fund buyout LP portfolio as a secondary buyer, with Takahashi-Alexander cash flows and scenarios.",
+  "metrics": {
+    "nav_eur_m": 223.955,
+    "unfunded_eur_m": 49.5,
+    "portfolio_dpi": 0.57238,
+    "portfolio_tvpi": 1.58805,
+    "bid_pct_nav_15pct": 0.86572,
+    "bid_used": 0.86,
+    "price_eur_m": 192.6013,
+    "irr_base": 0.15342,
+    "irr_downside": -0.00398,
+    "irr_upside": 0.20586,
+    "moic_base": 1.40316,
+    "moic_downside": 0.98837,
+    "irr_with_half_deferred": 0.20011,
+    "bid_for_10pct_in_downside": 0.65075,
+    "breakeven_year_base": 3.0
+  },
+  "public_data_sources": {},
+  "funds": [
+    {
+      "fund": "Fund A",
+      "vintage": 2015,
+      "commitment": 40,
+      "called_pct": 0.97,
+      "dpi": 1.35,
+      "rvpi": 0.42,
+      "paid_in": 38.8,
+      "distributed": 52.38,
+      "nav": 16.296,
+      "unfunded": 1.2,
+      "tvpi": 1.77
+    },
+    {
+      "fund": "Fund B",
+      "vintage": 2017,
+      "commitment": 50,
+      "called_pct": 0.93,
+      "dpi": 0.88,
+      "rvpi": 0.95,
+      "paid_in": 46.5,
+      "distributed": 40.92,
+      "nav": 44.175,
+      "unfunded": 3.5,
+      "tvpi": 1.83
+    },
+    {
+      "fund": "Fund C",
+      "vintage": 2018,
+      "commitment": 30,
+      "called_pct": 0.9,
+      "dpi": 0.52,
+      "rvpi": 1.18,
+      "paid_in": 27.0,
+      "distributed": 14.04,
+      "nav": 31.86,
+      "unfunded": 3.0,
+      "tvpi": 1.7
+    },
+    {
+      "fund": "Fund D",
+      "vintage": 2019,
+      "commitment": 60,
+      "called_pct": 0.84,
+      "dpi": 0.3,
+      "rvpi": 1.27,
+      "paid_in": 50.4,
+      "distributed": 15.12,
+      "nav": 64.008,
+      "unfunded": 9.6,
+      "tvpi": 1.57
+    },
+    {
+      "fund": "Fund E",
+      "vintage": 2020,
+      "commitment": 40,
+      "called_pct": 0.72,
+      "dpi": 0.1,
+      "rvpi": 1.22,
+      "paid_in": 28.8,
+      "distributed": 2.88,
+      "nav": 35.136,
+      "unfunded": 11.2,
+      "tvpi": 1.32
+    },
+    {
+      "fund": "Fund F",
+      "vintage": 2021,
+      "commitment": 50,
+      "called_pct": 0.58,
+      "dpi": 0.03,
+      "rvpi": 1.12,
+      "paid_in": 29.0,
+      "distributed": 0.87,
+      "nav": 32.48,
+      "unfunded": 21.0,
+      "tvpi": 1.15
+    }
+  ],
+  "scenarios": {
+    "Base": {
+      "growth": 0.08,
+      "markdown": 0.0,
+      "bow": 2.5
+    },
+    "Downside": {
+      "growth": 0.0,
+      "markdown": 0.15,
+      "bow": 3.5
+    },
+    "Upside": {
+      "growth": 0.12,
+      "markdown": 0.0,
+      "bow": 2.0
+    }
+  },
+  "irr_grid_growth_by_price": {
+    "70%": {
+      "0%": 0.1719,
+      "4%": 0.2208,
+      "8%": 0.2696,
+      "12%": 0.3183
+    },
+    "75%": {
+      "0%": 0.1345,
+      "4%": 0.1815,
+      "8%": 0.2284,
+      "12%": 0.2752
+    },
+    "80%": {
+      "0%": 0.1015,
+      "4%": 0.1468,
+      "8%": 0.192,
+      "12%": 0.2371
+    },
+    "85%": {
+      "0%": 0.072,
+      "4%": 0.1158,
+      "8%": 0.1595,
+      "12%": 0.2032
+    },
+    "90%": {
+      "0%": 0.0456,
+      "4%": 0.088,
+      "8%": 0.1303,
+      "12%": 0.1727
+    },
+    "95%": {
+      "0%": 0.0217,
+      "4%": 0.0629,
+      "8%": 0.104,
+      "12%": 0.1451
+    },
+    "100%": {
+      "0%": 0.0,
+      "4%": 0.04,
+      "8%": 0.08,
+      "12%": 0.12
+    }
+  },
+  "data": "case study: fictional funds"
+}
