@@ -1,0 +1,31 @@
+partner_id,leads,opps,won,arr_won,won_cycle_days,last_lead,win_rate,arr_rank,country,tier,type,dormant_from,arr_share,days_since_last_lead
+P10,133,69,28,347800.0,63.393,2026-11-19,0.406,1,Ireland,Gold,Referral,,0.181,12
+P21,86,31,16,205100.0,46.875,2026-11-25,0.516,2,UK,Registered,Referral,,0.107,6
+P30,95,35,14,182300.0,65.929,2026-11-28,0.4,3,Norway,Gold,Referral,,0.095,3
+P14,104,38,13,154500.0,56.0,2026-11-29,0.342,4,UK,Gold,Referral,,0.08,2
+P15,70,24,12,114300.0,56.583,2026-04-20,0.5,5,UK,Silver,Reseller,2026-05-01,0.059,225
+P09,95,27,8,107200.0,76.875,2026-11-29,0.296,6,UK,Registered,Reseller,,0.056,2
+P24,85,32,11,105800.0,65.909,2026-12-01,0.344,7,UK,Registered,Referral,,0.055,0
+P22,84,23,8,74300.0,54.875,2026-11-16,0.348,8,Ireland,Silver,Referral,,0.039,15
+P19,67,14,6,70200.0,51.0,2026-10-26,0.429,9,Finland,Gold,Reseller,,0.037,36
+P05,50,13,7,65600.0,57.571,2026-04-19,0.538,10,Ireland,Silver,Tech integration,2026-05-01,0.034,226
+P04,37,8,5,57200.0,52.0,2026-10-26,0.625,11,UK,Registered,Referral,,0.03,36
+P29,40,9,3,54100.0,84.667,2026-11-15,0.333,12,UK,Registered,Tech integration,,0.028,16
+P01,53,17,6,53900.0,48.333,2026-11-30,0.353,13,Denmark,Silver,Referral,,0.028,1
+P07,25,4,2,47300.0,22.5,2026-11-30,0.5,14,Sweden,Silver,Referral,,0.025,1
+P20,60,13,3,37900.0,62.333,2026-11-27,0.231,15,UK,Gold,Reseller,,0.02,4
+P13,33,10,5,37000.0,37.0,2026-12-01,0.5,16,UK,Registered,Referral,,0.019,0
+P08,74,18,4,34800.0,63.25,2026-11-22,0.222,17,Finland,Registered,Reseller,,0.018,9
+P23,67,17,3,33800.0,37.0,2026-12-01,0.176,18,UK,Gold,Referral,,0.018,0
+P11,30,5,3,31900.0,43.0,2026-11-22,0.6,19,UK,Registered,Reseller,,0.017,9
+P18,35,3,2,26900.0,37.0,2026-11-15,0.667,20,Ireland,Registered,Reseller,,0.014,16
+P17,18,1,1,18700.0,65.0,2026-04-08,1.0,21,Ireland,Registered,Referral,2026-05-01,0.01,237
+P02,21,3,2,15600.0,58.5,2026-04-04,0.667,22,Denmark,Silver,Referral,2026-05-01,0.008,241
+P26,29,3,1,13100.0,64.0,2026-10-08,0.333,23,Ireland,Silver,Referral,,0.007,54
+P27,8,2,1,13000.0,77.0,2026-04-07,0.5,24,Ireland,Registered,Reseller,2026-05-01,0.007,238
+P25,17,7,1,9700.0,43.0,2026-04-14,0.143,25,UK,Registered,Tech integration,2026-05-01,0.005,231
+P12,20,4,1,7800.0,45.0,2026-11-17,0.25,26,Sweden,Registered,Reseller,,0.004,14
+P06,43,9,1,3300.0,66.0,2026-10-21,0.111,27,Norway,Registered,Referral,,0.002,41
+P03,27,4,0,0.0,,2026-11-18,0.0,28,UK,Silver,Reseller,,0.0,13
+P16,3,0,0,0.0,,2025-08-26,,28,Finland,Registered,Tech integration,,0.0,462
+P28,15,4,0,0.0,,2026-12-01,0.0,28,UK,Registered,Referral,,0.0,0

@@ -1,0 +1,827 @@
+cluster,category,city,lat,lon,first_seen,reports,sources,severity,asset,asset_type,distance_km,score,assets_within_10km,tier
+0,Terrorism,Nairobi,-1.301,36.853,2026-12-07 01:00:00,1,1,5.0,Traveller 25,Traveller,3.7,2.08,3,Alert
+1,Terrorism,Nairobi,-1.301,36.816,2026-12-07 01:18:00,1,1,3.0,Traveller 25,Traveller,1.4,2.08,4,Alert
+2,Health,Jakarta,-6.27,106.893,2026-12-07 01:19:00,1,1,1.0,Site 01,Data centre,11595.4,0.0,0,Log only
+3,Civil unrest,Beirut,33.921,35.522,2026-12-07 01:29:00,3,3,4.0,Site 09,Office,0.8,2.67,5,Alert
+4,Natural hazard,Cairo,30.019,31.226,2026-12-07 01:31:00,4,3,2.5,Traveller 08,Traveller,5.0,1.3,5,Daily brief
+5,Crime,Jakarta,-6.299,106.874,2026-12-07 01:31:00,2,2,2.0,Site 01,Data centre,11596.4,0.0,0,Log only
+6,Civil unrest,Warsaw,52.225,21.166,2026-12-07 01:34:00,2,2,4.0,Traveller 30,Traveller,1.4,3.47,3,Alert
+7,Armed conflict,Karachi,24.857,67.015,2026-12-07 01:42:00,5,3,3.0,Traveller 22,Traveller,1.3,2.6,2,Alert
+8,Civil unrest,Shanghai,31.221,121.469,2026-12-07 01:49:00,4,3,3.0,Traveller 33,Traveller,0.6,2.6,4,Alert
+9,Health,Dubai,25.135,55.241,2026-12-07 01:51:00,2,2,1.0,Traveller 18,Traveller,5.3,0.52,1,Log only
+10,Cyber,Johannesburg,-26.29,28.202,2026-12-07 02:02:00,2,2,2.0,Traveller 17,Traveller,10.9,0.43,0,Log only
+11,Civil unrest,London,51.491,-0.069,2026-12-07 02:07:00,4,3,3.0,Site 01,Data centre,337.8,0.0,0,Log only
+12,Cyber,Johannesburg,-26.225,28.017,2026-12-07 02:14:00,2,2,2.5,Site 19,Data centre,4.6,1.2,2,Daily brief
+13,Terrorism,Mexico City,19.52,-99.117,2026-12-07 02:24:00,4,3,5.0,Traveller 27,Traveller,7.1,2.6,2,Alert
+14,Civil unrest,Mumbai,19.19,72.966,2026-12-07 03:20:00,1,1,2.0,Traveller 38,Traveller,21.8,0.35,0,Log only
+15,Armed conflict,Sao Paulo,-23.589,-46.707,2026-12-07 03:24:00,1,1,5.0,Traveller 04,Traveller,4.7,2.08,1,Alert
+16,Cyber,London,51.537,-0.213,2026-12-07 03:33:00,2,1,2.5,Site 01,Data centre,347.4,0.0,0,Log only
+17,Crime,Beirut,33.881,35.588,2026-12-07 03:44:00,1,1,1.0,Traveller 15,Traveller,7.4,0.42,4,Log only
+18,Civil unrest,Sao Paulo,-23.499,-46.754,2026-12-07 03:54:00,3,3,2.0,Traveller 04,Traveller,6.7,1.04,1,Daily brief
+19,Cyber,Cairo,30.08,31.212,2026-12-07 04:03:00,4,4,2.0,Traveller 08,Traveller,7.8,1.04,5,Daily brief
+20,Civil unrest,Hong Kong,22.591,114.393,2026-12-07 04:08:00,3,2,5.0,Traveller 03,Traveller,45.3,1.08,0,Daily brief
+21,Cyber,London,51.552,-0.272,2026-12-07 04:25:00,1,1,3.0,Site 01,Data centre,351.0,0.0,0,Log only
+22,Cyber,Beirut,33.927,35.225,2026-12-07 04:26:00,4,4,3.0,Traveller 15,Traveller,26.5,0.65,0,Log only
+23,Crime,Beirut,33.828,35.551,2026-12-07 04:29:00,1,1,1.0,Traveller 15,Traveller,7.7,0.42,3,Log only
+24,Crime,Jakarta,-6.234,106.82,2026-12-07 04:31:00,1,1,2.0,Site 01,Data centre,11587.1,0.0,0,Log only
+25,Crime,Istanbul,41.025,29.036,2026-12-07 04:34:00,1,1,4.0,Traveller 20,Traveller,6.1,1.66,4,Daily brief
+26,Crime,Sao Paulo,-23.48,-46.772,2026-12-07 04:51:00,3,2,3.0,Traveller 04,Traveller,9.6,1.56,1,Daily brief
+27,Natural hazard,Hong Kong,22.303,114.096,2026-12-07 04:52:00,1,1,3.0,Traveller 03,Traveller,4.5,1.25,2,Daily brief
+28,Crime,Warsaw,52.299,21.339,2026-12-07 04:53:00,3,2,3.0,Traveller 02,Traveller,24.0,0.65,0,Log only
+29,Transport disruption,Paris,48.865,2.244,2026-12-07 04:57:00,2,2,3.0,Traveller 34,Traveller,6.2,1.56,2,Daily brief
+30,Crime,Istanbul,41.008,28.98,2026-12-07 04:58:00,2,2,4.5,Traveller 20,Traveller,1.1,3.9,4,Alert
+31,Crime,Bogota,4.784,-74.009,2026-12-07 05:16:00,3,3,3.0,Traveller 05,Traveller,9.1,1.56,3,Daily brief
+32,Crime,Johannesburg,-26.19,28.098,2026-12-07 05:17:00,7,5,3.0,Site 19,Data centre,6.9,1.44,2,Daily brief
+33,Armed conflict,Johannesburg,-26.198,28.039,2026-12-07 05:29:00,3,2,5.0,Site 19,Data centre,1.8,4.0,2,Flash
+34,Health,Lagos,6.53,3.396,2026-12-07 05:47:00,1,1,4.0,Traveller 01,Traveller,1.7,2.77,1,Alert
+35,Crime,Johannesburg,-26.179,28.124,2026-12-07 05:55:00,1,1,3.0,Site 19,Data centre,9.5,1.15,2,Daily brief
+36,Crime,Jakarta,-6.235,106.85,2026-12-07 06:05:00,1,1,2.0,Site 01,Data centre,11589.3,0.0,0,Log only
+37,Civil unrest,Warsaw,52.147,21.212,2026-12-07 06:10:00,1,1,3.0,Traveller 30,Traveller,9.2,1.25,1,Daily brief
+38,Civil unrest,Warsaw,52.163,21.03,2026-12-07 06:32:00,4,3,4.0,Traveller 24,Traveller,6.1,2.08,1,Alert
+39,Crime,Hong Kong,22.3,114.135,2026-12-07 07:08:00,3,2,2.0,Traveller 03,Traveller,8.2,1.04,2,Daily brief
+40,Transport disruption,Sao Paulo,-23.626,-46.823,2026-12-07 07:11:00,1,1,2.0,Traveller 04,Traveller,14.1,0.35,0,Log only
+41,Crime,Bogota,4.755,-73.821,2026-12-07 07:39:00,2,2,2.5,Traveller 05,Traveller,28.8,0.54,0,Log only
+42,Civil unrest,Manila,14.611,120.871,2026-12-07 07:44:00,1,1,1.0,Site 04,Office,13.1,0.13,0,Log only
+43,Civil unrest,Mexico City,19.354,-99.228,2026-12-07 07:51:00,1,1,1.0,Traveller 27,Traveller,25.3,0.17,0,Log only
+44,Natural hazard,Istanbul,41.125,29.118,2026-12-07 07:55:00,2,1,3.0,Traveller 14,Traveller,23.6,0.52,0,Log only
+45,Transport disruption,Paris,48.852,2.318,2026-12-07 08:16:00,3,2,3.0,Traveller 19,Traveller,5.9,1.56,4,Daily brief
+46,Crime,Istanbul,41.057,29.003,2026-12-07 08:25:00,2,1,2.0,Traveller 20,Traveller,6.4,0.83,4,Daily brief
+47,Natural hazard,Istanbul,41.103,29.156,2026-12-07 08:28:00,1,1,3.0,Traveller 14,Traveller,22.6,0.52,0,Log only
+48,Crime,Lagos,6.544,3.396,2026-12-07 08:31:00,1,1,3.0,Traveller 01,Traveller,1.8,2.08,1,Alert
+49,Health,Nairobi,-1.344,36.88,2026-12-07 08:34:00,2,2,3.0,Traveller 25,Traveller,8.9,1.56,3,Daily brief
+50,Crime,Lagos,6.579,3.403,2026-12-07 08:40:00,3,3,3.0,Traveller 01,Traveller,5.3,1.56,1,Daily brief
+51,Transport disruption,Jakarta,-6.395,107.064,2026-12-07 09:07:00,3,2,1.0,Site 01,Data centre,11618.3,0.0,0,Log only
+52,Natural hazard,Manila,14.594,121.014,2026-12-07 09:09:00,5,3,2.0,Site 04,Office,2.4,0.8,1,Daily brief
+53,Cyber,Warsaw,52.196,21.06,2026-12-07 09:19:00,3,2,2.0,Traveller 02,Traveller,9.9,1.04,4,Daily brief
+54,Crime,Karachi,24.893,67.002,2026-12-07 09:47:00,3,2,2.0,Traveller 22,Traveller,2.9,1.04,2,Daily brief
+55,Cyber,Istanbul,41.147,28.948,2026-12-07 09:48:00,3,3,3.0,Traveller 14,Traveller,25.7,0.65,0,Log only
+56,Crime,Nairobi,-1.298,36.823,2026-12-07 09:49:00,4,3,2.5,Traveller 25,Traveller,1.0,2.17,5,Alert
+57,Natural hazard,Beirut,34.119,35.607,2026-12-07 10:01:00,3,3,2.0,Traveller 15,Traveller,27.3,0.43,0,Log only
+58,Crime,Nairobi,-1.283,36.763,2026-12-07 11:07:00,2,2,2.0,Traveller 25,Traveller,6.5,1.04,3,Daily brief
+59,Crime,Manila,14.618,120.993,2026-12-07 11:10:00,3,2,2.0,Site 04,Office,2.5,0.8,1,Daily brief
+60,Cyber,Johannesburg,-26.197,28.065,2026-12-07 11:35:00,1,1,3.0,Site 06,Office,1.2,1.6,2,Daily brief
+61,Natural hazard,Bogota,4.69,-74.076,2026-12-07 11:52:00,1,1,3.0,Site 05,Office,2.0,1.6,8,Daily brief
+62,Natural hazard,Bogota,4.703,-74.102,2026-12-07 11:54:00,1,1,2.0,Traveller 29,Traveller,1.7,1.39,8,Daily brief
+63,Cyber,Warsaw,52.228,20.928,2026-12-07 12:12:00,1,1,2.0,Traveller 02,Traveller,6.6,0.83,3,Daily brief
+64,Transport disruption,Mexico City,19.381,-99.088,2026-12-07 12:18:00,2,2,1.0,Site 21,Office,4.3,0.4,2,Log only
+65,Civil unrest,Mumbai,19.067,72.903,2026-12-07 12:24:00,2,2,2.5,Traveller 38,Traveller,6.7,1.3,4,Daily brief
+66,Transport disruption,Bangkok,13.752,100.406,2026-12-07 13:29:00,3,2,2.0,Traveller 11,Traveller,11.8,0.43,0,Log only
+67,Armed conflict,Beirut,33.877,35.477,2026-12-07 13:32:00,4,2,5.0,Traveller 15,Traveller,3.1,2.6,5,Alert
+68,Armed conflict,Karachi,24.873,67.007,2026-12-07 13:40:00,3,3,3.0,Traveller 22,Traveller,0.7,2.6,2,Alert
+69,Transport disruption,Nairobi,-1.392,36.785,2026-12-07 14:59:00,2,1,1.0,Traveller 28,Traveller,3.3,0.42,2,Log only
+70,Armed conflict,Bogota,4.702,-74.119,2026-12-07 15:00:00,3,3,5.0,Site 02,Office,0.7,3.33,8,Alert
+71,Crime,London,51.624,0.047,2026-12-07 15:24:00,1,1,3.0,Site 01,Data centre,346.5,0.0,0,Log only
+72,Terrorism,Manila,14.6,120.97,2026-12-07 15:47:00,1,1,3.0,Site 04,Office,2.4,0.96,1,Daily brief
+73,Health,Cairo,30.141,31.392,2026-12-07 15:48:00,3,3,3.0,Traveller 08,Traveller,25.1,0.65,0,Log only
+74,Transport disruption,Johannesburg,-26.351,28.102,2026-12-07 15:57:00,4,4,1.0,Traveller 17,Traveller,5.4,0.52,1,Log only
+75,Transport disruption,Johannesburg,-26.139,28.033,2026-12-07 16:32:00,2,1,3.5,Site 19,Data centre,5.0,1.34,2,Daily brief
+76,Cyber,Istanbul,41.01,29.01,2026-12-07 16:35:00,2,2,5.0,Traveller 14,Traveller,9.7,2.6,5,Alert
+77,Health,Cairo,30.058,31.217,2026-12-07 16:52:00,4,2,1.5,Traveller 08,Traveller,6.2,0.78,6,Daily brief
+78,Natural hazard,Mexico City,19.545,-99.114,2026-12-07 17:35:00,1,1,4.0,Traveller 27,Traveller,7.7,1.66,2,Daily brief
+79,Transport disruption,Bogota,4.754,-74.034,2026-12-07 17:44:00,2,2,1.5,Traveller 05,Traveller,5.3,0.78,7,Daily brief
+80,Terrorism,Johannesburg,-26.214,28.112,2026-12-07 17:57:00,1,1,3.0,Site 19,Data centre,8.9,1.15,2,Daily brief
+81,Health,Cairo,30.083,31.25,2026-12-07 18:08:00,1,1,3.0,Site 07,Data centre,0.8,1.92,4,Daily brief
+82,Crime,Karachi,25.045,66.734,2026-12-07 18:10:00,3,3,3.0,Traveller 22,Traveller,34.2,0.65,0,Log only
+83,Crime,Paris,48.753,2.129,2026-12-07 18:15:00,6,3,4.0,Traveller 19,Traveller,23.6,0.87,0,Daily brief
+84,Cyber,Sao Paulo,-23.541,-46.645,2026-12-07 18:32:00,4,4,4.0,Traveller 04,Traveller,7.0,2.08,2,Alert
+85,Civil unrest,Bogota,4.822,-73.954,2026-12-07 18:41:00,2,2,3.0,Traveller 05,Traveller,16.6,0.65,0,Log only
+86,Natural hazard,Mexico City,19.573,-99.079,2026-12-07 18:45:00,1,1,3.0,Traveller 27,Traveller,7.8,1.25,1,Daily brief
+87,Civil unrest,Bogota,4.847,-73.957,2026-12-07 18:47:00,1,1,2.0,Traveller 05,Traveller,18.0,0.35,0,Log only
+88,Transport disruption,Mexico City,19.465,-99.047,2026-12-07 18:48:00,2,1,1.0,Traveller 27,Traveller,4.8,0.42,2,Log only
+89,Transport disruption,Shanghai,31.237,121.483,2026-12-07 18:49:00,3,2,2.0,Site 03,Office,1.5,1.33,4,Daily brief
+90,Cyber,Paris,48.838,2.369,2026-12-07 18:49:00,3,3,2.0,Traveller 19,Traveller,5.2,1.04,4,Daily brief
+91,Civil unrest,Bangkok,13.769,100.582,2026-12-07 19:07:00,3,2,3.0,Traveller 40,Traveller,9.0,1.56,1,Daily brief
+92,Cyber,Istanbul,41.103,28.818,2026-12-07 19:11:00,3,2,3.0,Traveller 14,Traveller,26.6,0.65,0,Log only
+93,Civil unrest,Istanbul,41.025,28.956,2026-12-07 19:12:00,1,1,3.0,Site 08,Office,1.9,1.6,4,Daily brief
+94,Civil unrest,London,51.415,-0.242,2026-12-07 19:16:00,1,1,2.0,Site 01,Data centre,337.1,0.0,0,Log only
+95,Terrorism,Karachi,24.808,66.965,2026-12-07 19:17:00,4,2,5.0,Traveller 22,Traveller,8.1,2.6,2,Alert
+96,Transport disruption,Bangkok,13.744,100.579,2026-12-07 19:18:00,3,2,2.0,Traveller 40,Traveller,8.8,1.04,1,Daily brief
+97,Transport disruption,Johannesburg,-26.211,28.036,2026-12-07 19:18:00,5,3,1.0,Site 19,Data centre,3.0,0.48,2,Log only
+98,Crime,Bangkok,13.658,100.647,2026-12-07 19:27:00,3,3,3.0,Traveller 11,Traveller,28.1,0.65,0,Log only
+99,Civil unrest,Lagos,6.522,3.49,2026-12-07 19:34:00,4,3,3.0,Traveller 01,Traveller,12.1,0.65,0,Log only
+100,Natural hazard,Nairobi,-1.281,36.88,2026-12-07 19:43:00,3,2,4.0,Traveller 25,Traveller,6.6,2.08,3,Alert
+101,Cyber,Paris,48.807,2.372,2026-12-07 19:46:00,1,1,4.0,Traveller 19,Traveller,8.7,1.66,4,Daily brief
+102,Crime,Mexico City,19.429,-99.151,2026-12-07 19:50:00,3,2,1.0,Site 21,Office,5.5,0.4,2,Log only
+103,Natural hazard,Sao Paulo,-23.548,-46.631,2026-12-07 19:52:00,4,3,4.0,Traveller 04,Traveller,8.4,2.08,2,Alert
+104,Crime,Mumbai,19.086,72.905,2026-12-07 19:55:00,2,2,4.0,Traveller 38,Traveller,8.6,2.08,4,Alert
+105,Civil unrest,Johannesburg,-26.097,28.043,2026-12-07 20:07:00,1,1,2.0,Site 19,Data centre,9.9,0.77,1,Daily brief
+106,Civil unrest,London,51.384,-0.227,2026-12-07 20:10:00,1,1,2.0,Site 01,Data centre,333.6,0.0,0,Log only
+107,Natural hazard,Nairobi,-1.276,36.91,2026-12-07 20:33:00,1,1,4.0,Traveller 25,Traveller,10.0,1.66,2,Daily brief
+108,Civil unrest,Bangkok,13.748,100.521,2026-12-07 21:06:00,2,1,3.0,Traveller 40,Traveller,2.6,1.25,1,Daily brief
+109,Health,Karachi,24.867,67.007,2026-12-07 21:08:00,1,1,1.0,Traveller 22,Traveller,0.5,0.69,2,Log only
+110,Transport disruption,Karachi,24.851,67.01,2026-12-07 21:34:00,1,1,1.0,Traveller 22,Traveller,1.9,0.69,2,Log only
+111,Crime,Jakarta,-6.205,106.843,2026-12-07 21:36:00,3,2,2.0,Site 01,Data centre,11586.3,0.0,0,Log only
+112,Natural hazard,Beirut,33.953,35.589,2026-12-07 21:43:00,3,2,3.0,Site 09,Office,7.7,1.2,1,Daily brief
+113,Terrorism,Mexico City,19.349,-99.192,2026-12-07 21:47:00,4,2,5.0,Site 21,Office,7.5,2.0,1,Alert
+114,Natural hazard,Beirut,33.87,35.319,2026-12-07 22:11:00,1,1,3.0,Traveller 15,Traveller,17.6,0.52,0,Log only
+115,Civil unrest,Mumbai,19.128,72.975,2026-12-07 22:23:00,2,1,4.0,Site 18,Office,9.6,1.28,1,Daily brief
+116,Civil unrest,Manila,14.592,121.015,2026-12-07 22:40:00,1,1,1.0,Site 04,Office,2.5,0.32,1,Log only
+117,Cyber,Beirut,33.841,35.531,2026-12-07 22:42:00,3,3,4.0,Traveller 15,Traveller,5.6,2.08,4,Alert
+118,Transport disruption,Lagos,6.547,3.351,2026-12-07 22:56:00,2,2,1.0,Traveller 01,Traveller,3.6,0.52,2,Log only
+119,Health,Beirut,33.888,35.449,2026-12-07 23:16:00,4,2,2.0,Traveller 15,Traveller,5.5,1.04,5,Daily brief
+120,Crime,Johannesburg,-26.209,28.074,2026-12-07 23:17:00,1,1,3.0,Site 19,Data centre,5.3,1.15,2,Daily brief
+121,Armed conflict,Cairo,30.072,31.321,2026-12-07 23:53:00,3,2,4.0,Traveller 12,Traveller,8.3,2.08,3,Alert
+122,Crime,Johannesburg,-26.18,28.08,2026-12-07 23:55:00,1,1,2.0,Site 19,Data centre,5.2,0.77,2,Daily brief
+123,Civil unrest,Beirut,33.953,35.45,2026-12-08 00:01:00,2,2,4.0,Traveller 15,Traveller,9.0,2.08,4,Alert
+124,Cyber,Nairobi,-1.395,36.842,2026-12-08 00:27:00,2,1,2.5,Traveller 28,Traveller,3.5,1.04,2,Daily brief
+125,Civil unrest,Sao Paulo,-23.54,-46.588,2026-12-08 01:13:00,3,3,1.0,Site 14,Office,1.1,0.67,1,Log only
+126,Transport disruption,Manila,14.604,120.927,2026-12-08 01:17:00,2,2,1.0,Site 04,Office,7.0,0.4,1,Log only
+127,Natural hazard,Istanbul,41.001,28.943,2026-12-08 01:20:00,4,3,1.0,Site 13,Data centre,0.7,0.8,4,Daily brief
+128,Civil unrest,Manila,14.601,120.981,2026-12-08 01:49:00,5,3,2.0,Site 04,Office,1.3,1.33,1,Daily brief
+129,Civil unrest,Karachi,24.823,67.133,2026-12-08 02:00:00,1,1,3.0,Traveller 22,Traveller,13.3,0.52,0,Log only
+130,Transport disruption,Beirut,33.864,35.512,2026-12-08 02:05:00,1,1,2.0,Traveller 16,Traveller,1.1,1.39,5,Daily brief
+131,Crime,Karachi,24.842,67.019,2026-12-08 02:30:00,1,1,3.0,Traveller 22,Traveller,3.0,1.25,2,Daily brief
+132,Transport disruption,Cairo,30.061,31.248,2026-12-08 02:54:00,2,2,1.5,Traveller 08,Traveller,8.6,0.78,6,Daily brief
+133,Crime,Karachi,24.876,67.09,2026-12-08 03:01:00,2,2,3.0,Traveller 22,Traveller,8.0,1.56,1,Daily brief
+134,Transport disruption,Nairobi,-1.228,36.933,2026-12-08 03:15:00,1,1,3.0,Traveller 25,Traveller,14.2,0.52,0,Log only
+135,Crime,Bangkok,13.756,100.502,2026-12-08 03:44:00,3,3,3.0,Traveller 40,Traveller,0.4,2.6,1,Alert
+136,Cyber,Lagos,6.271,3.311,2026-12-08 03:56:00,4,3,3.0,Traveller 01,Traveller,30.6,0.65,0,Log only
+137,Crime,Beirut,33.865,35.673,2026-12-08 04:33:00,1,1,2.0,Traveller 15,Traveller,15.4,0.35,0,Log only
+138,Civil unrest,Nairobi,-1.241,36.879,2026-12-08 04:37:00,2,2,3.5,Traveller 25,Traveller,8.4,1.82,2,Daily brief
+139,Terrorism,Mexico City,19.431,-99.184,2026-12-08 04:54:00,4,3,5.0,Site 21,Office,7.7,2.0,2,Alert
+140,Cyber,Paris,48.859,2.343,2026-12-08 05:33:00,3,2,3.0,Traveller 34,Traveller,2.0,2.6,4,Alert
+141,Crime,Mexico City,19.434,-99.149,2026-12-08 05:59:00,3,2,4.0,Site 21,Office,6.0,1.6,2,Daily brief
+142,Crime,Mexico City,19.465,-99.137,2026-12-08 06:00:00,5,4,5.0,Site 21,Office,9.1,2.0,2,Alert
+143,Transport disruption,Hong Kong,22.323,114.163,2026-12-08 06:05:00,1,1,2.0,Traveller 23,Traveller,0.8,1.39,1,Daily brief
+144,Health,Shanghai,31.196,121.551,2026-12-08 06:37:00,1,1,2.0,Traveller 33,Traveller,8.8,0.83,2,Daily brief
+145,Crime,Mumbai,19.096,72.823,2026-12-08 06:45:00,1,1,1.0,Site 11,Office,4.9,0.32,3,Log only
+146,Transport disruption,Paris,48.75,2.138,2026-12-08 06:53:00,2,1,1.5,Traveller 19,Traveller,23.3,0.26,0,Log only
+147,Crime,Bogota,4.716,-74.082,2026-12-08 07:36:00,2,1,2.0,Traveller 05,Traveller,3.0,0.83,8,Daily brief
+148,Civil unrest,Sao Paulo,-23.507,-46.625,2026-12-08 07:36:00,2,2,3.0,Site 14,Office,5.9,1.2,1,Daily brief
+149,Cyber,Dubai,25.126,55.381,2026-12-08 07:49:00,2,2,2.5,Traveller 06,Traveller,20.8,0.54,0,Log only
+150,Crime,Bogota,4.683,-74.069,2026-12-08 07:50:00,1,1,2.0,Site 05,Office,1.8,1.07,8,Daily brief
+151,Crime,Mumbai,19.067,72.844,2026-12-08 08:00:00,1,1,1.0,Traveller 38,Traveller,6.6,0.42,4,Log only
+152,Health,Sao Paulo,-23.821,-46.728,2026-12-08 08:13:00,2,2,3.0,Traveller 04,Traveller,30.5,0.65,0,Log only
+153,Crime,Shanghai,31.232,121.494,2026-12-08 08:18:00,2,2,2.0,Traveller 33,Traveller,2.8,1.04,4,Daily brief
+154,Cyber,Sao Paulo,-23.585,-46.646,2026-12-08 08:25:00,3,1,3.0,Traveller 04,Traveller,8.1,1.25,2,Daily brief
+155,Civil unrest,Beirut,33.881,35.652,2026-12-08 08:44:00,3,3,5.0,Traveller 15,Traveller,13.3,1.08,0,Daily brief
+156,Health,Sao Paulo,-23.562,-46.639,2026-12-08 09:01:00,1,1,1.0,Traveller 04,Traveller,7.7,0.42,2,Log only
+157,Cyber,Karachi,24.922,67.082,2026-12-08 09:06:00,5,3,3.0,Traveller 22,Traveller,9.3,1.56,1,Daily brief
+158,Transport disruption,Lagos,6.474,3.426,2026-12-08 09:35:00,1,1,1.0,Traveller 01,Traveller,8.5,0.42,1,Log only
+159,Civil unrest,Nairobi,-1.444,36.884,2026-12-08 09:36:00,4,3,3.5,Traveller 36,Traveller,9.0,1.82,1,Daily brief
+160,Crime,Sao Paulo,-23.446,-46.708,2026-12-08 09:58:00,1,1,2.0,Traveller 04,Traveller,11.3,0.35,0,Log only
+161,Civil unrest,Shanghai,31.267,121.503,2026-12-08 10:21:00,1,1,3.0,Traveller 33,Traveller,5.9,1.25,3,Daily brief
+162,Crime,Nairobi,-1.164,36.865,2026-12-08 10:24:00,2,2,2.5,Traveller 25,Traveller,14.8,0.54,0,Log only
+163,Crime,Lagos,6.52,3.377,2026-12-08 10:27:00,5,3,2.0,Traveller 01,Traveller,1.9,1.73,2,Daily brief
+164,Terrorism,Mumbai,19.079,72.843,2026-12-08 10:38:00,5,3,5.0,Traveller 38,Traveller,7.8,2.6,4,Alert
+165,Transport disruption,Warsaw,52.261,21.042,2026-12-08 10:38:00,2,2,1.0,Site 17,Office,0.8,0.67,3,Log only
+166,Crime,Beirut,33.946,35.318,2026-12-08 10:42:00,1,1,2.0,Traveller 15,Traveller,18.7,0.35,0,Log only
+167,Civil unrest,Lagos,6.527,3.214,2026-12-08 10:46:00,3,3,4.0,Traveller 37,Traveller,8.5,2.08,1,Alert
+168,Crime,Nairobi,-1.298,36.823,2026-12-08 10:50:00,2,2,1.5,Traveller 25,Traveller,1.0,1.3,5,Daily brief
+169,Crime,Lagos,6.517,3.331,2026-12-08 10:51:00,6,3,3.0,Traveller 01,Traveller,6.0,1.56,2,Daily brief
+170,Civil unrest,Karachi,24.853,66.978,2026-12-08 11:02:00,2,2,3.5,Traveller 22,Traveller,3.7,1.82,2,Daily brief
+171,Crime,Paris,48.943,2.445,2026-12-08 11:06:00,3,2,4.0,Traveller 19,Traveller,8.0,2.08,2,Alert
+172,Civil unrest,Shanghai,31.214,121.598,2026-12-08 11:08:00,3,3,3.0,Traveller 33,Traveller,12.7,0.65,0,Log only
+173,Transport disruption,Johannesburg,-26.068,28.053,2026-12-08 11:12:00,4,3,1.5,Traveller 17,Traveller,26.4,0.32,0,Log only
+174,Crime,London,51.461,-0.313,2026-12-08 11:15:00,2,2,2.0,Site 01,Data centre,344.1,0.0,0,Log only
+175,Civil unrest,Lagos,6.558,3.225,2026-12-08 11:29:00,1,1,4.0,Traveller 37,Traveller,8.1,1.66,1,Daily brief
+176,Armed conflict,Paris,48.47,2.074,2026-12-08 11:29:00,1,1,2.0,Traveller 34,Traveller,48.6,0.35,0,Log only
+177,Health,Mumbai,19.039,72.878,2026-12-08 11:49:00,1,1,2.0,Traveller 38,Traveller,2.8,0.83,4,Daily brief
+178,Transport disruption,Jakarta,-6.212,106.845,2026-12-08 12:00:00,2,2,2.0,Site 01,Data centre,11587.1,0.0,0,Log only
+179,Health,Mumbai,19.076,72.871,2026-12-08 12:01:00,1,1,1.0,Site 11,Office,0.6,0.53,4,Log only
+180,Transport disruption,Bangkok,13.748,100.486,2026-12-08 12:04:00,4,2,3.0,Traveller 40,Traveller,1.8,2.6,1,Alert
+181,Crime,Nairobi,-1.295,36.873,2026-12-08 12:27:00,2,2,1.0,Traveller 25,Traveller,5.8,0.52,3,Log only
+182,Crime,Nairobi,-1.199,36.877,2026-12-08 12:30:00,1,1,2.0,Site 15,Office,8.2,0.64,1,Log only
+183,Civil unrest,Karachi,24.858,67.073,2026-12-08 12:45:00,1,1,3.0,Traveller 22,Traveller,6.3,1.25,1,Daily brief
+184,Crime,Lagos,6.48,3.453,2026-12-08 12:45:00,1,1,2.0,Traveller 01,Traveller,10.0,0.35,0,Log only
+185,Civil unrest,Karachi,24.799,66.976,2026-12-08 12:48:00,3,3,3.0,Traveller 22,Traveller,8.5,1.56,2,Daily brief
+186,Terrorism,Nairobi,-1.39,36.872,2026-12-08 13:18:00,4,4,4.0,Traveller 28,Traveller,6.6,2.08,2,Alert
+187,Transport disruption,Bogota,4.709,-74.079,2026-12-08 13:52:00,2,2,1.0,Traveller 05,Traveller,3.8,0.52,8,Log only
+188,Civil unrest,Cairo,30.033,31.257,2026-12-08 14:04:00,3,2,5.0,Traveller 12,Traveller,1.8,4.33,6,Flash
+189,Armed conflict,Karachi,25.018,66.934,2026-12-08 14:12:00,1,1,3.0,Traveller 22,Traveller,18.4,0.52,0,Log only
+190,Transport disruption,Karachi,24.875,67.132,2026-12-08 14:12:00,2,2,1.5,Traveller 22,Traveller,12.2,0.32,0,Log only
+191,Terrorism,Paris,48.871,2.337,2026-12-08 14:34:00,3,2,4.0,Traveller 34,Traveller,0.8,3.47,4,Alert
+192,Terrorism,Johannesburg,-26.221,28.034,2026-12-08 14:36:00,3,2,5.0,Site 19,Data centre,4.1,2.4,2,Alert
+193,Civil unrest,Warsaw,52.203,21.014,2026-12-08 14:39:00,2,2,3.5,Traveller 02,Traveller,8.1,1.82,3,Daily brief
+194,Cyber,Mexico City,19.266,-99.014,2026-12-08 14:39:00,4,3,3.0,Traveller 27,Traveller,27.2,0.65,0,Log only
+195,Transport disruption,Bogota,4.718,-74.105,2026-12-08 14:41:00,1,1,1.0,Traveller 29,Traveller,0.4,0.69,8,Log only
+196,Transport disruption,Beirut,33.952,35.381,2026-12-08 14:48:00,1,1,1.0,Traveller 21,Traveller,6.4,0.42,1,Log only
+197,Health,Mumbai,19.112,72.852,2026-12-08 14:48:00,1,1,1.0,Site 11,Office,3.8,0.32,3,Log only
+198,Civil unrest,Lagos,6.541,3.52,2026-12-08 14:49:00,2,2,2.0,Traveller 01,Traveller,15.3,0.43,0,Log only
+199,Health,Sao Paulo,-23.608,-46.682,2026-12-08 14:57:00,1,1,1.0,Traveller 04,Traveller,7.5,0.42,1,Log only
+200,Health,Lagos,6.497,3.402,2026-12-08 14:57:00,3,3,1.0,Traveller 01,Traveller,4.9,0.52,1,Log only
+201,Cyber,Mexico City,19.449,-99.119,2026-12-08 15:04:00,1,1,2.0,Traveller 27,Traveller,9.7,0.83,3,Daily brief
+202,Civil unrest,Sao Paulo,-23.582,-46.604,2026-12-08 15:05:00,2,2,3.5,Site 14,Office,5.7,1.4,1,Daily brief
+203,Crime,Mexico City,19.41,-99.137,2026-12-08 15:14:00,2,2,1.0,Site 21,Office,3.1,0.4,2,Log only
+204,Civil unrest,Sao Paulo,-23.564,-46.61,2026-12-08 15:17:00,2,2,4.0,Site 14,Office,4.5,1.6,1,Daily brief
+205,Transport disruption,Beirut,33.974,35.353,2026-12-08 15:33:00,1,1,2.0,Traveller 21,Traveller,9.8,0.83,1,Daily brief
+206,Civil unrest,Istanbul,41.007,28.989,2026-12-08 15:46:00,1,1,4.0,Traveller 20,Traveller,1.9,2.77,5,Alert
+207,Crime,Paris,48.817,2.328,2026-12-08 15:47:00,3,2,2.0,Traveller 19,Traveller,8.5,1.04,4,Daily brief
+208,Civil unrest,Cairo,30.028,31.336,2026-12-08 16:03:00,1,1,4.0,Traveller 09,Traveller,9.3,1.66,3,Daily brief
+209,Cyber,Warsaw,52.282,20.938,2026-12-08 16:23:00,3,3,2.0,Traveller 02,Traveller,3.6,1.04,3,Daily brief
+210,Civil unrest,Lagos,6.576,3.556,2026-12-08 16:28:00,1,1,1.0,Traveller 01,Traveller,19.7,0.17,0,Log only
+211,Transport disruption,Nairobi,-1.403,36.734,2026-12-08 16:50:00,1,1,2.0,Traveller 28,Traveller,9.1,0.83,2,Daily brief
+212,Natural hazard,Mumbai,19.076,72.783,2026-12-08 17:27:00,1,1,2.0,Site 11,Office,8.9,0.64,2,Log only
+213,Civil unrest,Lagos,6.548,3.559,2026-12-08 17:44:00,2,2,1.5,Traveller 01,Traveller,19.6,0.32,0,Log only
+214,Transport disruption,Lagos,6.524,3.386,2026-12-08 17:47:00,3,2,1.0,Traveller 01,Traveller,1.5,0.87,1,Daily brief
+215,Terrorism,Manila,14.581,120.916,2026-12-08 17:58:00,2,2,4.5,Site 04,Office,8.3,1.8,1,Daily brief
+216,Natural hazard,Nairobi,-1.299,36.771,2026-12-08 18:18:00,2,2,4.5,Traveller 25,Traveller,5.7,2.34,3,Alert
+217,Natural hazard,Paris,48.725,2.489,2026-12-08 18:19:00,2,2,3.0,Traveller 19,Traveller,19.4,0.65,0,Log only
+218,Civil unrest,Karachi,24.855,67.015,2026-12-08 18:19:00,1,1,3.0,Traveller 22,Traveller,1.5,2.08,2,Alert
+219,Civil unrest,Sao Paulo,-23.641,-46.693,2026-12-08 18:29:00,1,1,3.0,Traveller 04,Traveller,10.6,0.52,0,Log only
+220,Natural hazard,Paris,48.904,2.384,2026-12-08 18:29:00,2,2,3.5,Traveller 19,Traveller,2.1,1.82,4,Daily brief
+221,Natural hazard,Beirut,34.01,35.446,2026-12-08 18:49:00,2,2,3.5,Traveller 21,Traveller,9.6,1.82,1,Daily brief
+222,Natural hazard,Bogota,4.715,-74.072,2026-12-08 18:50:00,2,2,2.5,Site 22,Office,1.4,1.67,8,Daily brief
+223,Crime,Jakarta,-6.212,106.904,2026-12-08 18:52:00,2,2,2.5,Site 01,Data centre,11591.3,0.0,0,Log only
+224,Transport disruption,Lagos,6.577,3.421,2026-12-08 19:10:00,1,1,1.0,Traveller 01,Traveller,6.3,0.42,1,Log only
+225,Transport disruption,Lagos,6.471,3.349,2026-12-08 19:36:00,1,1,1.0,Traveller 01,Traveller,8.1,0.42,2,Log only
+226,Transport disruption,Paris,48.84,2.337,2026-12-08 19:38:00,2,2,1.0,Traveller 19,Traveller,6.0,0.52,4,Log only
+227,Natural hazard,Karachi,24.907,67.005,2026-12-08 19:51:00,1,1,4.0,Traveller 22,Traveller,4.4,1.66,2,Daily brief
+228,Terrorism,Hong Kong,22.265,114.21,2026-12-08 19:55:00,4,4,4.0,Traveller 23,Traveller,7.7,2.08,1,Alert
+229,Civil unrest,Mumbai,19.083,72.981,2026-12-08 20:14:00,5,3,4.0,Site 18,Office,9.8,1.6,1,Daily brief
+230,Civil unrest,Lagos,6.646,3.818,2026-12-08 20:21:00,1,1,2.0,Traveller 01,Traveller,49.6,0.35,0,Log only
+231,Transport disruption,Bogota,4.659,-74.079,2026-12-08 20:23:00,3,2,3.0,Site 20,Office,2.0,2.0,8,Alert
+232,Natural hazard,Warsaw,52.249,20.99,2026-12-08 20:25:00,2,2,2.5,Traveller 02,Traveller,2.8,1.3,3,Daily brief
+233,Cyber,Mumbai,19.056,72.913,2026-12-08 20:28:00,3,2,3.0,Traveller 38,Traveller,6.3,1.56,4,Daily brief
+234,Civil unrest,Lagos,6.355,3.269,2026-12-08 20:35:00,3,3,4.0,Traveller 01,Traveller,23.7,0.87,0,Daily brief
+235,Crime,Bogota,4.78,-74.004,2026-12-08 20:41:00,2,2,1.5,Traveller 05,Traveller,9.4,0.78,3,Daily brief
+236,Civil unrest,Warsaw,52.299,21.156,2026-12-08 20:51:00,1,1,3.0,Traveller 30,Traveller,8.2,1.25,2,Daily brief
+237,Natural hazard,Beirut,33.898,35.544,2026-12-08 20:54:00,3,3,4.0,Traveller 15,Traveller,3.5,2.08,4,Alert
+238,Crime,Bangkok,13.766,100.503,2026-12-08 21:11:00,2,1,4.0,Traveller 40,Traveller,0.9,2.77,2,Alert
+239,Health,Nairobi,-1.286,36.739,2026-12-08 21:23:00,1,1,2.0,Traveller 25,Traveller,9.2,0.83,2,Daily brief
+240,Transport disruption,Mumbai,19.111,72.806,2026-12-08 21:59:00,4,3,4.0,Site 11,Office,7.3,1.6,3,Daily brief
+241,Terrorism,London,51.588,-0.032,2026-12-08 22:00:00,4,2,3.0,Site 01,Data centre,345.7,0.0,0,Log only
+242,Transport disruption,London,51.528,-0.039,2026-12-08 22:14:00,2,2,1.0,Site 01,Data centre,340.2,0.0,0,Log only
+243,Armed conflict,Manila,14.538,121.019,2026-12-08 22:21:00,1,1,4.0,Site 04,Office,7.0,1.28,1,Daily brief
+244,Terrorism,Cairo,30.108,31.283,2026-12-08 22:46:00,4,3,4.0,Traveller 10,Traveller,9.8,2.08,4,Alert
+245,Civil unrest,Mumbai,19.043,72.902,2026-12-08 22:52:00,1,1,2.0,Traveller 38,Traveller,4.5,0.83,4,Daily brief
+246,Transport disruption,Nairobi,-1.318,36.805,2026-12-08 22:59:00,1,1,2.0,Traveller 25,Traveller,3.6,0.83,5,Daily brief
+247,Civil unrest,Mumbai,19.013,72.917,2026-12-08 23:02:00,1,1,2.0,Traveller 38,Traveller,4.7,0.83,4,Daily brief
+248,Cyber,Karachi,24.858,67.011,2026-12-08 23:11:00,3,2,3.0,Traveller 22,Traveller,1.1,2.6,2,Alert
+249,Civil unrest,Johannesburg,-26.215,28.066,2026-12-08 23:16:00,1,1,1.0,Site 06,Office,2.0,0.53,2,Log only
+250,Transport disruption,Hong Kong,22.361,114.057,2026-12-08 23:26:00,1,1,2.0,Traveller 03,Traveller,4.0,0.83,1,Daily brief
+251,Transport disruption,Cairo,30.056,31.237,2026-12-08 23:26:00,3,1,3.0,Traveller 12,Traveller,1.5,2.08,6,Alert
+252,Civil unrest,Mumbai,19.089,72.865,2026-12-08 23:43:00,1,1,3.0,Site 11,Office,1.0,1.6,4,Daily brief
+253,Cyber,Sao Paulo,-23.554,-46.586,2026-12-08 23:48:00,1,1,2.0,Site 14,Office,2.0,0.64,1,Log only
+254,Crime,Mexico City,19.444,-99.059,2026-12-09 00:20:00,3,1,3.0,Traveller 27,Traveller,7.3,1.25,3,Daily brief
+255,Natural hazard,Dubai,25.049,55.392,2026-12-09 00:37:00,2,2,2.5,Traveller 06,Traveller,29.1,0.54,0,Log only
+256,Civil unrest,Beirut,33.949,35.552,2026-12-09 00:56:00,2,2,3.0,Traveller 15,Traveller,7.9,1.56,3,Daily brief
+257,Natural hazard,Sao Paulo,-23.504,-46.6,2026-12-09 01:33:00,5,3,4.0,Site 14,Office,4.4,1.6,1,Daily brief
+258,Civil unrest,Cairo,29.817,31.349,2026-12-09 01:54:00,4,3,3.0,Traveller 08,Traveller,27.9,0.65,0,Log only
+259,Transport disruption,Mumbai,19.068,72.98,2026-12-09 02:00:00,1,1,1.0,Traveller 38,Traveller,12.8,0.17,0,Log only
+260,Civil unrest,London,51.607,-0.27,2026-12-09 02:01:00,3,1,2.0,Site 01,Data centre,356.1,0.0,0,Log only
+261,Transport disruption,Paris,48.845,2.369,2026-12-09 02:33:00,3,3,2.0,Traveller 19,Traveller,4.5,1.04,4,Daily brief
+262,Civil unrest,Jakarta,-6.292,106.878,2026-12-09 02:53:00,2,1,2.0,Site 01,Data centre,11596.1,0.0,0,Log only
+263,Natural hazard,Mexico City,19.522,-99.252,2026-12-09 03:35:00,2,2,2.0,Traveller 27,Traveller,21.1,0.43,0,Log only
+264,Crime,Mumbai,19.04,72.963,2026-12-09 03:39:00,1,1,1.0,Traveller 38,Traveller,9.9,0.42,1,Log only
+265,Crime,Sao Paulo,-23.441,-46.727,2026-12-09 03:46:00,2,2,2.5,Traveller 04,Traveller,11.9,0.54,0,Log only
+266,Crime,Shanghai,31.228,121.471,2026-12-09 03:48:00,1,1,1.0,Traveller 33,Traveller,0.6,0.69,4,Log only
+267,Crime,Manila,14.618,120.942,2026-12-09 04:12:00,3,3,3.0,Site 04,Office,5.9,1.2,1,Daily brief
+268,Natural hazard,Bogota,4.742,-73.969,2026-12-09 04:14:00,1,1,4.0,Traveller 07,Traveller,9.9,1.66,2,Daily brief
+269,Crime,Paris,48.867,2.375,2026-12-09 04:16:00,3,3,3.0,Site 16,Office,0.8,2.0,4,Alert
+270,Armed conflict,Lagos,6.516,3.391,2026-12-09 04:27:00,3,3,4.0,Traveller 01,Traveller,2.5,2.08,1,Alert
+271,Crime,Mumbai,19.098,72.855,2026-12-09 04:45:00,2,2,2.5,Traveller 38,Traveller,9.5,1.3,4,Daily brief
+272,Armed conflict,Cairo,30.08,31.251,2026-12-09 04:47:00,1,1,4.0,Site 07,Data centre,0.6,2.56,4,Alert
+273,Transport disruption,Nairobi,-1.26,36.832,2026-12-09 04:53:00,1,1,2.0,Site 15,Office,0.8,1.07,2,Daily brief
+274,Crime,London,51.442,-0.304,2026-12-09 04:55:00,1,1,1.0,Site 01,Data centre,342.0,0.0,0,Log only
+275,Natural hazard,Hong Kong,22.286,114.18,2026-12-09 04:58:00,2,2,2.5,Traveller 23,Traveller,3.9,1.3,1,Daily brief
+276,Transport disruption,Cairo,29.998,31.201,2026-12-09 05:01:00,1,1,1.0,Traveller 08,Traveller,3.4,0.42,4,Log only
+277,Crime,Johannesburg,-26.287,28.002,2026-12-09 05:27:00,1,1,4.0,Traveller 17,Traveller,9.3,1.66,1,Daily brief
+278,Crime,Sao Paulo,-23.558,-46.685,2026-12-09 05:30:00,3,2,2.0,Traveller 04,Traveller,3.2,1.04,1,Daily brief
+279,Armed conflict,Cairo,30.093,31.202,2026-12-09 06:02:00,1,1,4.0,Traveller 10,Traveller,2.0,2.77,5,Alert
+280,Civil unrest,Bogota,4.729,-74.084,2026-12-09 06:03:00,2,2,3.5,Traveller 05,Traveller,1.6,3.03,8,Alert
+281,Health,Shanghai,31.228,121.485,2026-12-09 06:04:00,2,2,2.0,Traveller 33,Traveller,1.9,1.73,4,Daily brief
+282,Health,Istanbul,41.005,29.023,2026-12-09 06:10:00,2,2,2.5,Traveller 14,Traveller,9.1,1.3,5,Daily brief
+283,Cyber,Nairobi,-1.4,36.862,2026-12-09 06:23:00,3,3,2.0,Traveller 28,Traveller,5.8,1.04,2,Daily brief
+284,Civil unrest,Bogota,4.73,-74.122,2026-12-09 06:45:00,1,1,4.0,Traveller 05,Traveller,4.8,1.66,8,Daily brief
+285,Crime,Bangkok,13.71,100.614,2026-12-09 06:57:00,1,1,3.0,Traveller 11,Traveller,21.5,0.52,0,Log only
+286,Cyber,Jakarta,-6.199,106.747,2026-12-09 07:00:00,2,2,3.0,Site 01,Data centre,11578.9,0.0,0,Log only
+287,Natural hazard,Beirut,33.791,35.43,2026-12-09 07:00:00,5,3,4.0,Traveller 15,Traveller,13.0,0.87,0,Daily brief
+288,Transport disruption,London,51.491,0.084,2026-12-09 07:25:00,3,3,3.0,Site 01,Data centre,332.4,0.0,0,Log only
+289,Transport disruption,Jakarta,-6.168,106.837,2026-12-09 08:12:00,1,1,3.0,Site 01,Data centre,11582.8,0.0,0,Log only
+290,Crime,Johannesburg,-26.204,27.927,2026-12-09 08:13:00,2,2,1.5,Traveller 17,Traveller,19.9,0.32,0,Log only
+291,Transport disruption,Paris,48.832,2.39,2026-12-09 08:21:00,4,3,4.5,Traveller 19,Traveller,5.9,2.34,4,Alert
+292,Transport disruption,Bogota,4.734,-74.1,2026-12-09 08:23:00,1,1,2.0,Traveller 29,Traveller,1.8,1.39,8,Daily brief
+293,Cyber,Jakarta,-6.171,106.758,2026-12-09 08:31:00,1,1,2.0,Site 01,Data centre,11577.3,0.0,0,Log only
+294,Transport disruption,Manila,14.63,120.974,2026-12-09 08:34:00,3,2,3.0,Site 04,Office,4.3,1.2,1,Daily brief
+295,Health,Mumbai,19.074,72.874,2026-12-09 08:57:00,1,1,2.0,Site 11,Office,0.9,1.07,4,Daily brief
+296,Natural hazard,Jakarta,-6.157,106.786,2026-12-09 09:04:00,2,2,3.5,Site 01,Data centre,11578.1,0.0,0,Log only
+297,Health,London,51.478,-0.14,2026-12-09 09:14:00,3,3,3.0,Site 01,Data centre,339.2,0.0,0,Log only
+298,Civil unrest,Hong Kong,22.331,114.136,2026-12-09 09:27:00,5,3,4.0,Traveller 03,Traveller,7.9,2.08,2,Alert
+299,Crime,Mumbai,19.189,72.941,2026-12-09 09:38:00,2,2,2.0,Traveller 38,Traveller,20.7,0.43,0,Log only
+300,Civil unrest,Hong Kong,22.393,114.27,2026-12-09 09:43:00,1,1,2.0,Traveller 03,Traveller,23.0,0.35,0,Log only
+301,Civil unrest,Beirut,33.961,36.087,2026-12-09 10:01:00,4,3,1.5,Site 01,Data centre,3228.1,0.0,0,Log only
+302,Civil unrest,Sao Paulo,-23.494,-46.671,2026-12-09 10:16:00,1,1,2.0,Traveller 04,Traveller,7.4,0.83,1,Daily brief
+303,Natural hazard,Karachi,24.968,67.081,2026-12-09 10:16:00,4,2,3.0,Traveller 22,Traveller,13.2,0.65,0,Log only
+304,Civil unrest,Paris,48.891,2.31,2026-12-09 10:27:00,2,2,2.0,Traveller 19,Traveller,5.2,1.04,4,Daily brief
+305,Transport disruption,Johannesburg,-26.203,28.03,2026-12-09 10:29:00,2,2,1.0,Site 19,Data centre,2.0,0.48,2,Log only
+306,Transport disruption,London,51.527,-0.198,2026-12-09 10:33:00,2,2,2.0,Site 01,Data centre,345.9,0.0,0,Log only
+307,Civil unrest,Johannesburg,-26.199,28.047,2026-12-09 10:34:00,1,1,2.0,Site 06,Office,0.7,1.07,2,Daily brief
+308,Transport disruption,Manila,14.598,120.98,2026-12-09 10:48:00,4,4,3.0,Site 04,Office,1.3,2.0,1,Alert
+309,Transport disruption,London,51.508,-0.244,2026-12-09 11:04:00,1,1,3.0,Site 01,Data centre,345.8,0.0,0,Log only
+310,Civil unrest,Johannesburg,-26.254,28.074,2026-12-09 11:11:00,1,1,2.0,Traveller 17,Traveller,5.7,0.83,3,Daily brief
+311,Transport disruption,Warsaw,52.287,20.966,2026-12-09 11:17:00,3,3,2.0,Traveller 02,Traveller,2.1,1.04,3,Daily brief
+312,Armed conflict,Bogota,4.72,-74.024,2026-12-09 11:39:00,3,2,5.0,Traveller 05,Traveller,6.8,2.6,7,Alert
+313,Civil unrest,Paris,48.855,2.389,2026-12-09 11:53:00,3,3,2.0,Site 16,Office,1.8,1.33,4,Daily brief
+314,Transport disruption,Sao Paulo,-23.504,-46.691,2026-12-09 11:58:00,3,3,1.0,Traveller 04,Traveller,5.4,0.52,1,Log only
+315,Cyber,Bogota,4.717,-74.065,2026-12-09 12:03:00,3,3,3.0,Site 22,Office,0.5,2.0,8,Alert
+316,Civil unrest,Paris,48.815,2.374,2026-12-09 12:05:00,1,1,2.0,Traveller 19,Traveller,7.8,0.83,4,Daily brief
+317,Crime,Mumbai,19.055,72.898,2026-12-09 12:09:00,1,1,2.0,Traveller 38,Traveller,5.2,0.83,4,Daily brief
+318,Civil unrest,Cairo,29.983,31.195,2026-12-09 12:29:00,3,2,2.0,Traveller 08,Traveller,4.4,1.04,3,Daily brief
+319,Transport disruption,Mumbai,19.088,72.929,2026-12-09 12:33:00,4,2,3.0,Site 11,Office,6.5,1.2,3,Daily brief
+320,Crime,Sao Paulo,-23.556,-46.645,2026-12-09 13:02:00,3,2,2.0,Traveller 04,Traveller,7.0,1.04,2,Daily brief
+321,Cyber,Lagos,6.552,3.308,2026-12-09 13:05:00,1,1,5.0,Traveller 01,Traveller,8.3,2.08,2,Alert
+322,Transport disruption,Dubai,25.206,55.267,2026-12-09 13:15:00,2,2,1.5,Traveller 06,Traveller,10.0,0.78,2,Daily brief
+323,Crime,Hong Kong,22.285,114.275,2026-12-09 13:24:00,1,1,2.0,Traveller 03,Traveller,22.6,0.35,0,Log only
+324,Crime,Karachi,24.885,67.014,2026-12-09 13:50:00,5,3,4.0,Traveller 22,Traveller,2.0,3.47,2,Alert
+325,Transport disruption,Hong Kong,22.331,114.168,2026-12-09 14:06:00,2,2,2.5,Traveller 23,Traveller,1.9,2.17,1,Alert
+326,Natural hazard,London,51.554,-0.065,2026-12-09 14:41:00,1,1,5.0,Site 01,Data centre,343.6,0.0,0,Log only
+327,Transport disruption,Manila,14.638,121.011,2026-12-09 14:50:00,3,1,1.0,Site 04,Office,5.2,0.32,1,Log only
+328,Transport disruption,Cairo,30.05,31.234,2026-12-09 14:53:00,3,2,4.0,Traveller 12,Traveller,1.1,3.47,6,Alert
+329,Crime,London,51.52,-0.093,2026-12-09 15:06:00,5,4,5.0,Site 01,Data centre,341.4,0.0,0,Log only
+330,Crime,Warsaw,52.279,20.972,2026-12-09 15:17:00,2,2,1.5,Traveller 02,Traveller,1.3,1.3,3,Daily brief
+331,Civil unrest,Warsaw,52.227,20.979,2026-12-09 15:22:00,2,2,3.0,Traveller 02,Traveller,5.4,1.56,3,Daily brief
+332,Crime,Beirut,33.875,35.46,2026-12-09 15:25:00,2,2,2.5,Traveller 15,Traveller,4.7,1.3,5,Daily brief
+333,Health,Dubai,25.209,55.282,2026-12-09 15:37:00,2,2,1.5,Traveller 06,Traveller,9.4,0.78,2,Daily brief
+334,Cyber,Cairo,30.144,31.158,2026-12-09 15:42:00,2,2,1.0,Traveller 10,Traveller,7.4,0.52,1,Log only
+335,Civil unrest,Mexico City,19.238,-99.197,2026-12-09 15:46:00,1,1,2.0,Traveller 27,Traveller,33.8,0.35,0,Log only
+336,Civil unrest,Sao Paulo,-23.544,-46.63,2026-12-09 15:53:00,1,1,4.0,Traveller 04,Traveller,8.5,1.66,2,Daily brief
+337,Cyber,Sao Paulo,-23.657,-46.669,2026-12-09 16:06:00,5,2,2.0,Traveller 04,Traveller,13.0,0.43,0,Log only
+338,Crime,Paris,48.874,2.373,2026-12-09 16:08:00,1,1,2.0,Traveller 19,Traveller,1.4,1.39,4,Daily brief
+339,Transport disruption,Manila,14.668,121.002,2026-12-09 16:17:00,1,1,1.0,Site 04,Office,8.1,0.32,1,Log only
+340,Civil unrest,Mexico City,19.258,-99.158,2026-12-09 16:24:00,1,1,2.0,Traveller 27,Traveller,30.1,0.35,0,Log only
+341,Crime,Paris,48.846,2.371,2026-12-09 16:41:00,1,1,2.0,Traveller 19,Traveller,4.4,0.83,4,Daily brief
+342,Crime,Jakarta,-6.207,106.768,2026-12-09 16:47:00,2,2,2.0,Site 01,Data centre,11581.0,0.0,0,Log only
+343,Crime,Beirut,33.864,35.43,2026-12-09 16:50:00,1,1,3.0,Traveller 15,Traveller,7.7,1.25,5,Daily brief
+344,Crime,Paris,49.17,2.477,2026-12-09 17:05:00,3,2,2.0,Traveller 19,Traveller,32.5,0.43,0,Log only
+345,Civil unrest,Johannesburg,-26.27,28.339,2026-12-09 17:09:00,2,2,2.5,Traveller 17,Traveller,24.7,0.54,0,Log only
+346,Terrorism,London,51.5,-0.125,2026-12-09 17:13:00,5,3,3.0,Site 01,Data centre,340.6,0.0,0,Log only
+347,Crime,Jakarta,-6.21,106.796,2026-12-09 17:20:00,1,1,2.0,Site 01,Data centre,11583.3,0.0,0,Log only
+348,Transport disruption,Beirut,34.061,35.416,2026-12-09 17:28:00,1,1,2.0,Traveller 15,Traveller,21.1,0.35,0,Log only
+349,Crime,Bangkok,13.525,100.623,2026-12-09 17:32:00,2,2,2.0,Traveller 11,Traveller,38.9,0.43,0,Log only
+350,Transport disruption,Johannesburg,-26.164,28.078,2026-12-09 17:33:00,3,2,2.0,Site 19,Data centre,5.5,0.96,2,Daily brief
+351,Health,Paris,48.741,2.234,2026-12-09 18:03:00,1,1,3.0,Traveller 19,Traveller,19.3,0.52,0,Log only
+352,Health,Cairo,30.095,31.198,2026-12-09 18:24:00,1,1,3.0,Traveller 10,Traveller,1.8,2.08,5,Alert
+353,Cyber,Mumbai,19.4,72.854,2026-12-09 18:25:00,3,2,2.0,Traveller 38,Traveller,42.9,0.43,0,Log only
+354,Civil unrest,London,51.322,0.354,2026-12-09 18:31:00,4,4,3.0,Site 01,Data centre,306.9,0.0,0,Log only
+355,Crime,Johannesburg,-26.202,28.038,2026-12-09 18:33:00,4,3,2.0,Site 06,Office,1.5,1.33,2,Daily brief
+356,Cyber,Cairo,30.053,31.234,2026-12-09 18:53:00,4,3,1.0,Traveller 12,Traveller,1.3,0.87,6,Daily brief
+357,Transport disruption,Nairobi,-1.315,36.802,2026-12-09 19:23:00,3,3,3.0,Traveller 25,Traveller,3.5,1.56,4,Daily brief
+358,Civil unrest,Istanbul,41.071,28.965,2026-12-09 19:31:00,2,2,1.5,Traveller 20,Traveller,7.2,0.78,4,Daily brief
+359,Health,Warsaw,52.16,20.76,2026-12-09 19:51:00,4,2,2.0,Traveller 02,Traveller,20.2,0.43,0,Log only
+360,Armed conflict,Mexico City,19.475,-99.005,2026-12-09 19:56:00,3,3,3.0,Traveller 27,Traveller,6.1,1.56,2,Daily brief
+361,Cyber,Johannesburg,-26.206,28.054,2026-12-09 20:13:00,1,1,1.0,Site 06,Office,0.6,0.53,2,Log only
+362,Health,Karachi,24.787,67.068,2026-12-09 20:27:00,1,1,2.0,Traveller 22,Traveller,10.7,0.35,0,Log only
+363,Health,Karachi,24.793,67.099,2026-12-09 20:29:00,1,1,3.0,Traveller 22,Traveller,12.1,0.52,0,Log only
+364,Transport disruption,Jakarta,-6.231,106.891,2026-12-09 20:32:00,4,2,2.0,Site 01,Data centre,11592.0,0.0,0,Log only
+365,Natural hazard,Bogota,4.79,-74.16,2026-12-09 20:40:00,3,2,4.0,Traveller 05,Traveller,10.3,0.87,0,Daily brief
+366,Transport disruption,London,51.518,-0.091,2026-12-09 21:21:00,2,2,1.5,Site 01,Data centre,341.2,0.0,0,Log only
+367,Crime,Karachi,24.891,67.13,2026-12-09 21:26:00,5,3,4.0,Traveller 22,Traveller,12.3,0.87,0,Daily brief
+368,Transport disruption,Mumbai,18.998,73.112,2026-12-09 21:39:00,5,3,3.0,Traveller 38,Traveller,25.3,0.65,0,Log only
+369,Health,Sao Paulo,-23.453,-46.83,2026-12-09 21:52:00,1,1,1.0,Traveller 04,Traveller,15.9,0.17,0,Log only
+370,Health,Nairobi,-1.331,36.901,2026-12-09 22:06:00,1,1,3.0,Traveller 25,Traveller,10.0,1.25,2,Daily brief
+371,Health,Sao Paulo,-23.46,-46.861,2026-12-09 22:35:00,1,1,3.0,Traveller 04,Traveller,17.8,0.52,0,Log only
+372,Transport disruption,Beirut,34.004,35.525,2026-12-09 22:36:00,2,2,1.5,Site 09,Office,9.8,0.6,1,Log only
+373,Civil unrest,Sao Paulo,-23.444,-46.611,2026-12-09 22:51:00,1,1,3.0,Traveller 04,Traveller,15.5,0.52,0,Log only
+374,Civil unrest,Sao Paulo,-23.475,-46.633,2026-12-09 22:57:00,1,1,2.0,Site 14,Office,8.9,0.64,1,Log only
+375,Transport disruption,Karachi,24.881,67.212,2026-12-09 22:59:00,2,2,1.5,Traveller 22,Traveller,20.2,0.32,0,Log only
+376,Health,Mumbai,19.046,72.72,2026-12-09 23:03:00,3,2,3.0,Traveller 38,Traveller,16.4,0.65,0,Log only
+377,Crime,Warsaw,52.295,20.885,2026-12-09 23:15:00,3,2,3.0,Traveller 02,Traveller,7.4,1.56,1,Daily brief
+378,Crime,Nairobi,-1.287,36.811,2026-12-09 23:26:00,4,4,2.5,Traveller 25,Traveller,1.2,2.17,3,Alert
+379,Transport disruption,Cairo,30.035,31.274,2026-12-09 23:34:00,1,1,1.0,Traveller 08,Traveller,9.9,0.42,5,Log only
+380,Transport disruption,Karachi,24.839,67.219,2026-12-09 23:49:00,1,1,2.0,Traveller 22,Traveller,21.2,0.35,0,Log only
+381,Crime,Nairobi,-1.352,36.808,2026-12-09 23:53:00,2,2,2.5,Traveller 25,Traveller,7.1,1.3,4,Daily brief
+382,Civil unrest,Jakarta,-6.176,106.855,2026-12-10 00:06:00,2,2,2.5,Site 01,Data centre,11584.8,0.0,0,Log only
+383,Transport disruption,Karachi,24.856,67.188,2026-12-10 01:16:00,1,1,2.0,Traveller 22,Traveller,17.9,0.35,0,Log only
+384,Transport disruption,Jakarta,-6.208,106.843,2026-12-10 01:46:00,4,3,1.0,Site 01,Data centre,11586.5,0.0,0,Log only
+385,Crime,Istanbul,41.004,28.959,2026-12-10 02:06:00,3,3,3.0,Traveller 20,Traveller,0.8,2.6,4,Alert
+386,Cyber,Shanghai,31.251,121.425,2026-12-10 02:08:00,6,4,5.0,Site 24,Office,1.7,3.33,5,Alert
+387,Crime,Manila,14.667,121.043,2026-12-10 02:20:00,1,1,3.0,Site 04,Office,9.7,0.96,1,Daily brief
+388,Armed conflict,Manila,14.573,120.992,2026-12-10 02:46:00,3,2,5.0,Site 04,Office,2.5,2.0,1,Alert
+389,Terrorism,Lagos,6.457,3.342,2026-12-10 02:49:00,3,2,5.0,Traveller 01,Traveller,9.9,2.6,2,Alert
+390,Civil unrest,Mumbai,19.108,72.859,2026-12-10 02:50:00,2,1,1.0,Site 11,Office,3.2,0.32,3,Log only
+391,Civil unrest,Jakarta,-6.156,106.829,2026-12-10 02:56:00,3,3,2.0,Site 01,Data centre,11581.1,0.0,0,Log only
+392,Civil unrest,Mexico City,19.393,-99.287,2026-12-10 03:05:00,3,2,2.0,Traveller 27,Traveller,27.9,0.43,0,Log only
+393,Terrorism,Sao Paulo,-23.566,-46.558,2026-12-10 03:24:00,3,3,5.0,Site 14,Office,3.8,2.0,1,Alert
+394,Crime,Cairo,30.229,31.33,2026-12-10 03:25:00,2,2,4.5,Traveller 08,Traveller,27.9,0.98,0,Daily brief
+395,Crime,Lagos,6.524,3.409,2026-12-10 03:38:00,1,1,1.0,Traveller 01,Traveller,3.3,0.42,1,Log only
+396,Transport disruption,Lagos,6.531,3.377,2026-12-10 03:40:00,2,2,2.0,Traveller 01,Traveller,0.8,1.73,2,Daily brief
+397,Transport disruption,Nairobi,-1.307,36.872,2026-12-10 04:04:00,1,1,2.0,Traveller 25,Traveller,6.0,0.83,3,Daily brief
+398,Cyber,Shanghai,31.22,121.482,2026-12-10 04:14:00,1,1,1.0,Traveller 33,Traveller,1.7,0.69,4,Log only
+399,Crime,Jakarta,-6.205,106.834,2026-12-10 04:25:00,4,2,2.0,Site 01,Data centre,11585.6,0.0,0,Log only
+400,Transport disruption,Karachi,24.965,67.03,2026-12-10 05:03:00,1,1,2.0,Traveller 22,Traveller,11.0,0.35,0,Log only
+401,Transport disruption,Bogota,4.704,-74.086,2026-12-10 05:44:00,2,1,1.5,Traveller 05,Traveller,4.4,0.62,8,Log only
+402,Health,Sao Paulo,-23.563,-46.679,2026-12-10 07:10:00,1,1,3.0,Traveller 04,Traveller,4.0,1.25,1,Daily brief
+403,Cyber,Manila,14.627,120.989,2026-12-10 07:14:00,1,1,3.0,Site 04,Office,3.5,0.96,1,Daily brief
+404,Crime,Dubai,25.227,55.294,2026-12-10 07:29:00,3,3,4.0,Traveller 06,Traveller,7.5,2.08,2,Alert
+405,Crime,Bogota,4.709,-74.164,2026-12-10 07:49:00,2,2,2.5,Traveller 05,Traveller,10.0,1.3,3,Daily brief
+406,Transport disruption,Mumbai,19.06,72.881,2026-12-10 07:58:00,3,3,2.0,Traveller 38,Traveller,5.1,1.04,4,Daily brief
+407,Civil unrest,Manila,14.55,120.96,2026-12-10 08:11:00,2,2,4.0,Site 04,Office,6.1,1.6,1,Daily brief
+408,Health,Karachi,24.868,67.01,2026-12-10 08:26:00,3,3,1.0,Traveller 22,Traveller,0.2,0.87,2,Daily brief
+409,Natural hazard,Hong Kong,22.302,114.113,2026-12-10 08:26:00,1,1,2.0,Traveller 03,Traveller,6.1,0.83,2,Daily brief
+410,Civil unrest,Hong Kong,22.285,114.191,2026-12-10 08:37:00,2,2,3.0,Traveller 23,Traveller,4.7,1.56,1,Daily brief
+411,Health,Jakarta,-6.193,106.819,2026-12-10 08:40:00,2,2,1.5,Site 01,Data centre,11583.6,0.0,0,Log only
+412,Crime,Nairobi,-1.33,36.917,2026-12-10 08:40:00,1,1,1.0,Traveller 36,Traveller,5.4,0.42,1,Log only
+413,Crime,Mumbai,19.007,73.008,2026-12-10 08:53:00,3,3,3.0,Traveller 38,Traveller,14.3,0.65,0,Log only
+414,Armed conflict,Karachi,24.859,67.026,2026-12-10 09:05:00,2,2,3.5,Traveller 22,Traveller,1.8,3.03,2,Alert
+415,Civil unrest,Mexico City,19.433,-99.133,2026-12-10 09:32:00,2,2,3.5,Site 21,Office,5.5,1.4,2,Daily brief
+416,Transport disruption,Mumbai,19.14,72.859,2026-12-10 09:44:00,2,2,1.0,Site 11,Office,6.7,0.4,3,Log only
+417,Natural hazard,Hong Kong,22.314,114.189,2026-12-10 10:13:00,1,1,2.0,Traveller 23,Traveller,3.0,0.83,1,Daily brief
+418,Terrorism,Bogota,4.705,-74.099,2026-12-10 10:15:00,5,4,4.0,Traveller 29,Traveller,1.4,3.47,8,Alert
+419,Civil unrest,Cairo,30.067,31.22,2026-12-10 10:25:00,4,3,5.0,Traveller 08,Traveller,7.1,2.6,6,Alert
+420,Crime,Lagos,6.551,3.462,2026-12-10 10:31:00,2,2,1.5,Traveller 01,Traveller,9.0,0.78,1,Daily brief
+421,Cyber,London,51.524,-0.054,2026-12-10 10:44:00,2,2,1.5,Site 01,Data centre,340.3,0.0,0,Log only
+422,Crime,Istanbul,41.005,28.99,2026-12-10 10:44:00,1,1,1.0,Traveller 20,Traveller,1.9,0.69,5,Log only
+423,Crime,Mexico City,19.35,-99.189,2026-12-10 10:48:00,2,2,3.5,Site 21,Office,7.2,1.4,1,Daily brief
+424,Civil unrest,Sao Paulo,-23.544,-46.631,2026-12-10 10:50:00,2,2,2.0,Traveller 04,Traveller,8.4,1.04,2,Daily brief
+425,Civil unrest,Sao Paulo,-23.555,-46.66,2026-12-10 11:37:00,4,2,2.5,Traveller 04,Traveller,5.5,1.3,2,Daily brief
+426,Civil unrest,Beirut,33.955,35.332,2026-12-10 11:38:00,1,1,2.0,Traveller 15,Traveller,17.9,0.35,0,Log only
+427,Civil unrest,Nairobi,-1.295,36.834,2026-12-10 11:49:00,2,2,4.5,Traveller 25,Traveller,1.5,3.9,4,Alert
+428,Terrorism,Mumbai,19.094,72.868,2026-12-10 12:32:00,2,2,5.0,Site 11,Office,1.5,3.33,4,Alert
+429,Health,Mumbai,18.985,72.737,2026-12-10 12:33:00,2,1,3.0,Traveller 38,Traveller,14.6,0.52,0,Log only
+430,Natural hazard,Paris,48.777,2.197,2026-12-10 12:38:00,2,2,3.5,Traveller 19,Traveller,18.1,0.76,0,Daily brief
+431,Crime,Mexico City,19.406,-99.067,2026-12-10 12:45:00,1,1,4.0,Site 21,Office,7.0,1.28,2,Daily brief
+432,Natural hazard,Manila,14.602,120.987,2026-12-10 12:49:00,2,2,4.0,Site 04,Office,0.9,2.67,1,Alert
+433,Crime,Sao Paulo,-23.635,-46.585,2026-12-10 12:50:00,1,1,4.0,Traveller 04,Traveller,16.3,0.69,0,Log only
+434,Crime,Sao Paulo,-23.614,-46.594,2026-12-10 12:57:00,2,2,3.0,Site 14,Office,8.7,1.2,1,Daily brief
+435,Crime,Beirut,33.766,35.639,2026-12-10 13:04:00,3,2,1.0,Traveller 15,Traveller,18.1,0.22,0,Log only
+436,Transport disruption,Sao Paulo,-23.51,-46.62,2026-12-10 13:16:00,2,2,2.0,Site 14,Office,5.3,0.8,1,Daily brief
+437,Crime,Mexico City,19.427,-99.036,2026-12-10 13:34:00,1,1,3.0,Traveller 27,Traveller,9.2,1.25,2,Daily brief
+438,Crime,Bogota,4.757,-74.075,2026-12-10 13:38:00,1,1,3.0,Traveller 05,Traveller,1.7,2.08,8,Alert
+439,Civil unrest,Nairobi,-1.319,36.787,2026-12-10 14:22:00,1,1,3.0,Traveller 25,Traveller,5.0,1.25,4,Daily brief
+440,Civil unrest,Paris,48.83,2.314,2026-12-10 14:32:00,3,3,2.0,Traveller 19,Traveller,7.8,1.04,4,Daily brief
+441,Civil unrest,Nairobi,-1.045,36.964,2026-12-10 15:03:00,4,3,2.0,Traveller 25,Traveller,31.5,0.43,0,Log only
+442,Crime,Karachi,24.855,67.012,2026-12-10 15:14:00,1,1,2.0,Traveller 22,Traveller,1.5,1.39,2,Daily brief
+443,Terrorism,Manila,14.55,120.884,2026-12-10 16:00:00,3,3,5.0,Site 04,Office,12.6,0.83,0,Daily brief
+444,Crime,London,51.571,-0.348,2026-12-10 16:00:00,4,3,1.5,Site 01,Data centre,355.7,0.0,0,Log only
+445,Crime,Jakarta,-6.146,106.741,2026-12-10 16:28:00,2,2,4.0,Site 01,Data centre,11574.0,0.0,0,Log only
+446,Cyber,Mexico City,19.374,-99.164,2026-12-10 16:57:00,4,3,2.0,Site 21,Office,3.7,0.8,1,Daily brief
+447,Terrorism,Johannesburg,-26.209,28.016,2026-12-10 17:02:00,5,3,2.0,Site 19,Data centre,3.0,0.96,2,Daily brief
+448,Civil unrest,Lagos,6.438,3.249,2026-12-10 17:02:00,2,2,3.0,Traveller 01,Traveller,18.3,0.65,0,Log only
+449,Crime,Dubai,25.169,55.267,2026-12-10 17:19:00,3,2,3.0,Traveller 18,Traveller,1.3,2.6,1,Alert
+450,Transport disruption,Mexico City,19.33,-98.756,2026-12-10 17:23:00,3,3,4.0,Traveller 27,Traveller,36.7,0.87,0,Daily brief
+451,Armed conflict,Beirut,33.817,35.49,2026-12-10 17:26:00,1,1,2.0,Traveller 15,Traveller,8.0,0.83,3,Daily brief
+452,Transport disruption,Istanbul,41.013,28.961,2026-12-10 17:28:00,4,3,2.0,Traveller 20,Traveller,0.9,1.73,4,Daily brief
+453,Civil unrest,Lagos,6.529,3.386,2026-12-10 17:29:00,3,2,4.0,Traveller 01,Traveller,0.9,3.47,1,Alert
+454,Crime,Jakarta,-6.215,106.836,2026-12-10 17:36:00,2,2,1.0,Site 01,Data centre,11586.7,0.0,0,Log only
+455,Civil unrest,Beirut,33.94,35.418,2026-12-10 18:32:00,2,2,4.0,Traveller 21,Traveller,2.8,2.08,3,Alert
+456,Crime,London,51.505,-0.142,2026-12-10 18:38:00,2,1,4.0,Site 01,Data centre,341.7,0.0,0,Log only
+457,Civil unrest,Jakarta,-6.172,106.849,2026-12-10 19:10:00,3,3,2.0,Site 01,Data centre,11584.0,0.0,0,Log only
+458,Armed conflict,Karachi,24.841,66.878,2026-12-10 19:19:00,4,3,5.0,Traveller 26,Traveller,7.1,2.6,1,Alert
+459,Natural hazard,Jakarta,-6.304,106.833,2026-12-10 19:42:00,3,3,1.0,Site 01,Data centre,11593.9,0.0,0,Log only
+460,Civil unrest,Istanbul,41.026,28.962,2026-12-10 19:59:00,1,1,2.0,Site 08,Office,1.4,1.07,4,Daily brief
+461,Health,Karachi,25.003,67.021,2026-12-10 19:59:00,4,3,3.0,Traveller 22,Traveller,15.1,0.65,0,Log only
+462,Crime,Sao Paulo,-23.576,-46.658,2026-12-10 20:58:00,6,5,4.0,Traveller 04,Traveller,6.5,2.08,2,Alert
+463,Civil unrest,Sao Paulo,-23.507,-46.67,2026-12-10 21:00:00,3,2,5.0,Traveller 04,Traveller,6.3,2.6,2,Alert
+464,Civil unrest,Jakarta,-6.208,106.855,2026-12-10 21:32:00,6,4,4.0,Site 01,Data centre,11587.5,0.0,0,Log only
+465,Cyber,Sao Paulo,-23.569,-46.615,2026-12-10 21:44:00,3,2,3.0,Site 14,Office,5.2,1.2,1,Daily brief
+466,Transport disruption,Lagos,6.515,3.334,2026-12-10 21:49:00,7,4,2.0,Traveller 01,Traveller,5.8,1.04,2,Daily brief
+467,Transport disruption,London,51.548,-0.045,2026-12-10 22:16:00,1,1,2.0,Site 01,Data centre,342.3,0.0,0,Log only
+468,Civil unrest,Jakarta,-6.223,106.828,2026-12-10 22:17:00,3,3,3.0,Site 01,Data centre,11586.8,0.0,0,Log only
+469,Transport disruption,Bangkok,13.828,100.602,2026-12-10 22:28:00,3,3,2.0,Traveller 11,Traveller,14.7,0.43,0,Log only
+470,Civil unrest,Jakarta,-6.246,106.815,2026-12-10 22:29:00,1,1,3.0,Site 01,Data centre,11587.8,0.0,0,Log only
+471,Cyber,Karachi,24.716,67.193,2026-12-10 22:51:00,1,1,2.0,Traveller 22,Traveller,24.9,0.35,0,Log only
+472,Natural hazard,Karachi,24.918,67.037,2026-12-10 23:08:00,2,2,4.0,Traveller 22,Traveller,6.1,2.08,1,Alert
+473,Crime,Manila,14.6,120.985,2026-12-10 23:30:00,2,2,3.5,Site 04,Office,0.8,2.33,1,Alert
+474,Cyber,Beirut,33.69,35.552,2026-12-11 00:39:00,3,3,2.0,Traveller 15,Traveller,22.3,0.43,0,Log only
+475,Crime,Beirut,33.88,35.508,2026-12-11 00:42:00,1,1,4.0,Traveller 15,Traveller,0.8,2.77,5,Alert
+476,Terrorism,Karachi,24.848,67.043,2026-12-11 01:15:00,7,4,4.0,Traveller 22,Traveller,3.9,2.08,1,Alert
+477,Crime,Johannesburg,-26.279,28.137,2026-12-11 01:17:00,3,3,5.0,Traveller 17,Traveller,5.0,2.6,1,Alert
+478,Crime,Mumbai,18.977,72.693,2026-12-11 01:31:00,2,1,2.5,Traveller 38,Traveller,19.3,0.43,0,Log only
+479,Crime,Nairobi,-0.99,36.708,2026-12-11 01:36:00,2,2,1.0,Traveller 25,Traveller,35.7,0.22,0,Log only
+480,Health,London,51.532,-0.087,2026-12-11 01:53:00,4,3,1.5,Site 01,Data centre,342.3,0.0,0,Log only
+481,Armed conflict,Johannesburg,-26.219,28.251,2026-12-11 01:56:00,1,1,4.0,Traveller 17,Traveller,18.2,0.69,0,Log only
+482,Transport disruption,Johannesburg,-26.175,28.013,2026-12-11 02:40:00,4,2,2.5,Site 19,Data centre,1.9,2.0,2,Alert
+483,Armed conflict,Johannesburg,-26.219,28.212,2026-12-11 02:47:00,2,2,4.0,Traveller 17,Traveller,15.0,0.87,0,Daily brief
+484,Transport disruption,Johannesburg,-26.176,27.931,2026-12-11 02:48:00,2,1,1.5,Site 19,Data centre,9.8,0.58,1,Log only
+485,Transport disruption,Jakarta,-6.244,106.85,2026-12-11 02:53:00,1,1,3.0,Site 01,Data centre,11590.1,0.0,0,Log only
+486,Crime,Bogota,4.844,-74.113,2026-12-11 03:04:00,3,3,1.0,Traveller 05,Traveller,11.8,0.22,0,Log only
+487,Civil unrest,Karachi,24.889,66.936,2026-12-11 03:36:00,4,3,5.0,Traveller 26,Traveller,1.3,4.33,2,Flash
+488,Transport disruption,Jakarta,-6.188,106.835,2026-12-11 03:46:00,3,2,3.0,Site 01,Data centre,11584.3,0.0,0,Log only
+489,Civil unrest,Mexico City,19.433,-99.13,2026-12-11 03:49:00,4,3,2.5,Site 21,Office,5.6,1.0,2,Daily brief
+490,Crime,Nairobi,-1.307,36.834,2026-12-11 04:11:00,3,3,1.0,Traveller 25,Traveller,2.4,0.52,4,Log only
+491,Transport disruption,Jakarta,-6.181,106.868,2026-12-11 04:46:00,1,1,3.0,Site 01,Data centre,11586.1,0.0,0,Log only
+492,Health,Johannesburg,-26.191,28.021,2026-12-11 05:11:00,2,2,2.5,Site 19,Data centre,1.0,2.0,2,Alert
+493,Crime,Paris,48.864,2.3,2026-12-11 05:28:00,1,1,2.0,Traveller 19,Traveller,6.4,0.83,4,Daily brief
+494,Civil unrest,Mexico City,19.518,-99.082,2026-12-11 05:28:00,3,3,2.0,Traveller 27,Traveller,3.4,1.04,2,Daily brief
+495,Crime,Bogota,4.745,-74.054,2026-12-11 05:34:00,1,1,1.0,Traveller 13,Traveller,1.3,0.69,8,Log only
+496,Civil unrest,Mexico City,19.399,-99.14,2026-12-11 05:36:00,1,1,3.0,Site 21,Office,2.1,0.96,2,Daily brief
+497,Transport disruption,Hong Kong,22.379,114.228,2026-12-11 05:40:00,2,2,2.5,Traveller 23,Traveller,9.9,1.3,1,Daily brief
+498,Transport disruption,Paris,48.612,2.873,2026-12-11 06:01:00,1,1,1.0,Traveller 19,Traveller,47.1,0.17,0,Log only
+499,Transport disruption,Mexico City,19.431,-99.172,2026-12-11 06:34:00,3,3,2.0,Site 21,Office,6.9,0.8,2,Daily brief
+500,Transport disruption,Lagos,6.58,3.411,2026-12-11 06:44:00,2,1,1.0,Traveller 01,Traveller,5.8,0.42,1,Log only
+501,Transport disruption,Jakarta,-6.212,106.821,2026-12-11 07:49:00,1,1,3.0,Site 01,Data centre,11585.3,0.0,0,Log only
+502,Health,Karachi,24.874,66.957,2026-12-11 08:25:00,2,2,1.0,Traveller 22,Traveller,5.5,0.52,2,Log only
+503,Crime,Karachi,24.844,66.982,2026-12-11 08:28:00,3,2,1.0,Traveller 22,Traveller,4.0,0.52,2,Log only
+504,Health,Mexico City,19.342,-99.095,2026-12-11 08:46:00,4,4,1.5,Site 21,Office,5.9,0.6,1,Log only
+505,Crime,London,51.498,-0.143,2026-12-11 08:46:00,7,5,4.0,Site 01,Data centre,341.1,0.0,0,Log only
+506,Health,Shanghai,31.2,121.5,2026-12-11 08:55:00,3,2,1.0,Traveller 33,Traveller,4.3,0.52,4,Log only
+507,Crime,Mumbai,19.13,72.897,2026-12-11 09:30:00,1,1,2.0,Site 11,Office,6.4,0.64,3,Log only
+508,Terrorism,Lagos,6.666,3.453,2026-12-11 09:34:00,5,3,2.0,Traveller 01,Traveller,16.4,0.43,0,Log only
+509,Transport disruption,Nairobi,-1.298,36.839,2026-12-11 09:40:00,2,2,2.0,Traveller 25,Traveller,2.1,1.04,4,Daily brief
+510,Civil unrest,Beirut,33.91,35.486,2026-12-11 09:59:00,2,1,2.0,Site 25,Data centre,1.8,1.28,5,Daily brief
+511,Armed conflict,Bogota,4.701,-74.035,2026-12-11 10:01:00,2,2,3.5,Traveller 07,Traveller,1.4,3.03,8,Alert
+512,Civil unrest,Jakarta,-6.207,106.838,2026-12-11 10:20:00,1,1,3.0,Site 01,Data centre,11586.1,0.0,0,Log only
+513,Transport disruption,Lagos,6.485,3.39,2026-12-11 10:20:00,2,2,2.5,Traveller 01,Traveller,5.8,1.3,1,Daily brief
+514,Cyber,Bangkok,13.739,100.45,2026-12-11 10:40:00,3,2,2.0,Traveller 40,Traveller,5.7,1.04,1,Daily brief
+515,Armed conflict,Bogota,4.721,-74.071,2026-12-11 10:53:00,1,1,3.0,Site 22,Office,1.1,1.6,8,Daily brief
+516,Transport disruption,Beirut,33.963,35.532,2026-12-11 11:01:00,3,1,2.0,Traveller 15,Traveller,8.6,0.83,4,Daily brief
+517,Civil unrest,Nairobi,-1.288,36.822,2026-12-11 11:13:00,5,4,3.0,Traveller 25,Traveller,0.2,2.6,3,Alert
+518,Transport disruption,Beirut,33.864,35.451,2026-12-11 11:38:00,4,3,1.0,Traveller 15,Traveller,5.9,0.52,5,Log only
+519,Transport disruption,Karachi,24.9,66.992,2026-12-11 11:47:00,2,1,1.0,Traveller 22,Traveller,4.0,0.42,2,Log only
+520,Armed conflict,Beirut,33.81,35.544,2026-12-11 11:51:00,5,4,5.0,Traveller 15,Traveller,9.2,2.6,2,Alert
+521,Cyber,Shanghai,31.228,121.452,2026-12-11 11:52:00,2,2,1.5,Traveller 33,Traveller,1.3,1.3,5,Daily brief
+522,Transport disruption,Lagos,6.44,3.368,2026-12-11 11:52:00,1,1,2.0,Traveller 01,Traveller,10.8,0.35,0,Log only
+523,Health,Sao Paulo,-23.541,-46.601,2026-12-11 12:52:00,5,3,2.0,Site 14,Office,2.5,0.8,1,Daily brief
+524,Transport disruption,Beirut,34.045,35.397,2026-12-11 13:10:00,1,1,3.0,Traveller 15,Traveller,20.3,0.52,0,Log only
+525,Crime,Dubai,25.208,55.272,2026-12-11 13:10:00,4,2,3.0,Traveller 06,Traveller,9.7,1.56,2,Daily brief
+526,Crime,Johannesburg,-26.024,28.065,2026-12-11 14:05:00,1,1,2.0,Traveller 17,Traveller,31.1,0.35,0,Log only
+527,Transport disruption,Shanghai,31.237,121.43,2026-12-11 14:07:00,2,2,2.0,Traveller 33,Traveller,3.6,1.04,5,Daily brief
+528,Crime,Jakarta,-6.199,106.83,2026-12-11 14:08:00,2,2,2.5,Site 01,Data centre,11584.9,0.0,0,Log only
+529,Crime,Bogota,4.449,-73.965,2026-12-11 14:25:00,2,2,2.5,Traveller 05,Traveller,35.1,0.54,0,Log only
+530,Transport disruption,Lagos,6.513,3.269,2026-12-11 14:34:00,1,1,1.0,Traveller 37,Traveller,2.9,0.42,1,Log only
+531,Crime,Mexico City,19.453,-99.136,2026-12-11 14:39:00,2,2,1.5,Site 21,Office,7.7,0.6,2,Log only
+532,Natural hazard,Sao Paulo,-23.669,-46.506,2026-12-11 15:05:00,3,3,4.0,Traveller 04,Traveller,25.1,0.87,0,Daily brief
+533,Transport disruption,Istanbul,41.111,28.847,2026-12-11 15:08:00,2,2,1.5,Traveller 14,Traveller,25.8,0.32,0,Log only
+534,Civil unrest,Mexico City,19.462,-99.203,2026-12-11 15:21:00,1,1,2.0,Traveller 27,Traveller,16.8,0.35,0,Log only
+535,Transport disruption,Johannesburg,-26.242,28.011,2026-12-11 15:43:00,2,1,1.5,Site 19,Data centre,6.6,0.58,2,Log only
+536,Transport disruption,Bogota,4.742,-74.053,2026-12-11 15:45:00,1,1,1.0,Traveller 13,Traveller,0.9,0.69,8,Log only
+537,Natural hazard,Jakarta,-6.29,106.98,2026-12-11 15:51:00,2,2,2.0,Site 01,Data centre,11603.4,0.0,0,Log only
+538,Civil unrest,Karachi,24.9,66.911,2026-12-11 16:24:00,5,4,2.0,Traveller 26,Traveller,3.5,1.04,1,Daily brief
+539,Transport disruption,Jakarta,-6.205,106.867,2026-12-11 16:25:00,3,3,1.0,Site 01,Data centre,11588.1,0.0,0,Log only
+540,Transport disruption,Bogota,4.707,-74.067,2026-12-11 16:47:00,1,1,2.0,Site 05,Office,1.5,1.07,8,Daily brief
+541,Transport disruption,Mexico City,19.368,-99.205,2026-12-11 16:53:00,4,3,3.0,Site 21,Office,8.1,1.2,1,Daily brief
+542,Transport disruption,Lagos,6.415,3.296,2026-12-11 17:08:00,3,3,3.0,Traveller 01,Traveller,16.5,0.65,0,Log only
+543,Transport disruption,Mumbai,19.195,72.85,2026-12-11 17:11:00,1,1,1.0,Traveller 38,Traveller,20.2,0.17,0,Log only
+544,Civil unrest,Beirut,33.676,35.347,2026-12-11 17:41:00,3,2,1.0,Traveller 15,Traveller,27.9,0.22,0,Log only
+545,Transport disruption,Bogota,4.726,-74.087,2026-12-11 17:47:00,1,1,3.0,Traveller 05,Traveller,1.9,2.08,8,Alert
+546,Natural hazard,Cairo,29.898,31.276,2026-12-11 17:57:00,3,2,4.0,Traveller 08,Traveller,16.6,0.87,0,Daily brief
+547,Crime,Nairobi,-1.02,36.95,2026-12-11 18:12:00,5,3,1.0,Traveller 25,Traveller,33.2,0.22,0,Log only
+548,Crime,Karachi,24.861,67.027,2026-12-11 18:41:00,3,3,4.0,Traveller 22,Traveller,1.8,3.47,2,Alert
+549,Transport disruption,Mumbai,18.905,73.136,2026-12-11 18:44:00,3,2,3.0,Traveller 38,Traveller,30.4,0.65,0,Log only
+550,Civil unrest,Beirut,33.664,35.377,2026-12-11 19:19:00,1,1,1.0,Traveller 15,Traveller,27.7,0.17,0,Log only
+551,Transport disruption,Cairo,30.197,31.137,2026-12-11 19:19:00,1,1,1.0,Traveller 08,Traveller,20.2,0.17,0,Log only
+552,Cyber,Shanghai,31.266,121.424,2026-12-11 19:21:00,5,3,2.0,Traveller 33,Traveller,6.0,1.04,5,Daily brief
+553,Civil unrest,Cairo,30.027,31.229,2026-12-11 19:32:00,4,4,3.5,Traveller 08,Traveller,5.4,1.82,5,Daily brief
+554,Crime,Karachi,24.942,67.141,2026-12-11 19:34:00,2,2,1.0,Traveller 22,Traveller,15.5,0.22,0,Log only
+555,Civil unrest,Karachi,24.75,66.868,2026-12-11 20:04:00,1,1,1.0,Traveller 22,Traveller,19.5,0.17,0,Log only
+556,Civil unrest,Karachi,24.848,67.021,2026-12-11 20:11:00,5,4,3.0,Traveller 22,Traveller,2.4,1.56,2,Daily brief
+557,Civil unrest,Karachi,24.923,66.927,2026-12-11 21:05:00,1,1,2.0,Traveller 26,Traveller,5.1,0.83,1,Daily brief
+558,Civil unrest,Lagos,6.531,3.367,2026-12-11 21:09:00,2,1,3.0,Traveller 01,Traveller,1.8,2.08,2,Alert
+559,Civil unrest,Johannesburg,-26.108,27.891,2026-12-11 21:24:00,1,1,1.0,Traveller 17,Traveller,29.7,0.17,0,Log only
+560,Crime,Bangkok,13.744,100.466,2026-12-11 21:24:00,2,1,3.0,Traveller 40,Traveller,3.9,1.25,1,Daily brief
+561,Civil unrest,Lagos,6.422,3.401,2026-12-11 21:42:00,1,1,1.0,Traveller 01,Traveller,12.9,0.17,0,Log only
+562,Civil unrest,Jakarta,-6.181,106.998,2026-12-11 22:11:00,2,2,2.0,Site 01,Data centre,11595.5,0.0,0,Log only
+563,Transport disruption,Lagos,6.499,3.428,2026-12-11 22:14:00,2,2,2.5,Traveller 01,Traveller,6.6,1.3,1,Daily brief
+564,Crime,Manila,14.581,120.979,2026-12-11 23:01:00,2,1,3.0,Site 04,Office,2.1,0.96,1,Daily brief
+565,Crime,Shanghai,31.37,121.445,2026-12-11 23:20:00,1,1,3.0,Traveller 33,Traveller,16.2,0.52,0,Log only
+566,Health,Jakarta,-6.164,106.788,2026-12-11 23:32:00,1,1,1.0,Site 01,Data centre,11578.8,0.0,0,Log only
+567,Crime,Cairo,30.122,31.203,2026-12-11 23:42:00,2,2,4.5,Traveller 10,Traveller,4.7,2.34,4,Alert
+568,Health,Mumbai,19.06,72.847,2026-12-12 00:03:00,2,2,3.5,Traveller 38,Traveller,5.7,1.82,4,Daily brief
+569,Transport disruption,Nairobi,-1.282,36.845,2026-12-12 00:09:00,1,1,1.0,Traveller 25,Traveller,2.7,0.42,3,Log only
+570,Cyber,Bogota,4.702,-74.091,2026-12-12 00:25:00,1,1,1.0,Traveller 05,Traveller,4.7,0.42,8,Log only
+571,Civil unrest,Johannesburg,-26.588,28.229,2026-12-12 01:13:00,6,4,3.0,Traveller 17,Traveller,34.5,0.65,0,Log only
+572,Cyber,Karachi,24.756,67.051,2026-12-12 01:19:00,1,1,3.0,Traveller 22,Traveller,13.1,0.52,0,Log only
+573,Crime,Bogota,4.71,-74.022,2026-12-12 01:22:00,2,2,3.0,Traveller 05,Traveller,7.4,1.56,7,Daily brief
+574,Transport disruption,Johannesburg,-26.206,28.042,2026-12-12 01:28:00,8,3,3.0,Site 06,Office,1.2,2.0,2,Alert
+575,Crime,Lagos,6.347,3.473,2026-12-12 01:50:00,2,1,2.0,Traveller 01,Traveller,23.3,0.35,0,Log only
+576,Natural hazard,Lagos,6.535,3.377,2026-12-12 01:55:00,2,2,3.5,Traveller 01,Traveller,0.6,3.03,2,Alert
+577,Transport disruption,Karachi,24.916,66.905,2026-12-12 01:56:00,2,2,1.0,Traveller 26,Traveller,5.3,0.52,1,Log only
+578,Crime,Manila,14.646,121.102,2026-12-12 02:00:00,6,4,3.0,Site 04,Office,13.1,0.5,0,Log only
+579,Civil unrest,Shanghai,31.188,121.45,2026-12-12 02:20:00,2,2,3.0,Traveller 39,Traveller,1.1,2.6,4,Alert
+580,Crime,Sao Paulo,-23.657,-46.637,2026-12-12 02:23:00,1,1,3.0,Traveller 04,Traveller,14.5,0.52,0,Log only
+581,Crime,Bangkok,13.735,100.549,2026-12-12 02:32:00,5,4,4.0,Traveller 40,Traveller,6.0,2.08,1,Alert
+582,Transport disruption,London,51.578,-0.105,2026-12-12 02:52:00,3,3,1.0,Site 01,Data centre,347.3,0.0,0,Log only
+583,Civil unrest,Hong Kong,22.318,114.191,2026-12-12 02:53:00,3,2,2.0,Traveller 23,Traveller,3.2,1.04,1,Daily brief
+584,Transport disruption,Lagos,6.49,3.348,2026-12-12 03:09:00,1,1,2.0,Traveller 01,Traveller,6.4,0.83,2,Daily brief
+585,Civil unrest,Manila,14.679,120.911,2026-12-12 03:41:00,4,4,4.5,Site 04,Office,12.8,0.75,0,Daily brief
+586,Crime,Karachi,24.864,67.009,2026-12-12 03:57:00,2,2,1.0,Traveller 22,Traveller,0.5,0.87,2,Daily brief
+587,Transport disruption,Karachi,24.745,67.075,2026-12-12 04:24:00,1,1,1.0,Traveller 22,Traveller,15.1,0.17,0,Log only
+588,Transport disruption,Mumbai,19.076,72.868,2026-12-12 04:34:00,3,2,2.0,Site 11,Office,0.5,1.33,4,Daily brief
+589,Transport disruption,London,51.593,-0.171,2026-12-12 04:55:00,1,1,1.0,Site 01,Data centre,351.1,0.0,0,Log only
+590,Crime,Johannesburg,-26.254,28.097,2026-12-12 04:57:00,2,2,2.0,Traveller 17,Traveller,5.4,1.04,2,Daily brief
+591,Crime,Paris,48.762,2.346,2026-12-12 04:58:00,1,1,1.0,Traveller 19,Traveller,13.9,0.17,0,Log only
+592,Civil unrest,Jakarta,-6.206,106.852,2026-12-12 04:59:00,1,1,1.0,Site 01,Data centre,11587.0,0.0,0,Log only
+593,Transport disruption,Lagos,6.542,3.391,2026-12-12 05:02:00,3,2,3.0,Traveller 01,Traveller,1.2,2.6,1,Alert
+594,Crime,Mumbai,19.094,72.893,2026-12-12 05:14:00,4,3,5.0,Site 18,Office,0.5,3.33,4,Alert
+595,Transport disruption,Nairobi,-1.381,36.842,2026-12-12 05:23:00,3,3,2.0,Traveller 28,Traveller,3.2,1.04,2,Daily brief
+596,Crime,Mumbai,19.086,72.924,2026-12-12 05:40:00,1,1,5.0,Traveller 38,Traveller,9.6,2.08,4,Alert
+597,Natural hazard,Bogota,4.827,-73.885,2026-12-12 05:41:00,3,2,4.0,Traveller 05,Traveller,23.6,0.87,0,Daily brief
+598,Cyber,Sao Paulo,-23.542,-46.624,2026-12-12 05:48:00,4,4,5.0,Traveller 04,Traveller,9.1,2.6,2,Alert
+599,Transport disruption,Bogota,4.781,-74.055,2026-12-12 05:50:00,1,1,2.0,Traveller 05,Traveller,5.1,0.83,6,Daily brief
+600,Crime,Mexico City,19.431,-99.134,2026-12-12 06:02:00,4,3,2.0,Site 21,Office,5.4,0.8,2,Daily brief
+601,Transport disruption,Cairo,30.053,31.156,2026-12-12 06:02:00,1,1,2.0,Traveller 08,Traveller,4.3,0.83,3,Daily brief
+602,Natural hazard,Nairobi,-1.292,36.842,2026-12-12 06:04:00,3,3,5.0,Traveller 25,Traveller,2.3,2.6,3,Alert
+603,Civil unrest,Nairobi,-1.342,36.835,2026-12-12 06:12:00,1,1,3.0,Traveller 25,Traveller,6.0,1.25,5,Daily brief
+604,Civil unrest,Manila,14.569,121.004,2026-12-12 06:17:00,6,3,4.0,Site 04,Office,3.2,1.6,1,Daily brief
+605,Cyber,Jakarta,-6.197,106.842,2026-12-12 06:22:00,5,4,3.0,Site 01,Data centre,11585.5,0.0,0,Log only
+606,Civil unrest,Nairobi,-1.293,36.82,2026-12-12 06:29:00,3,3,3.0,Traveller 25,Traveller,0.3,2.6,3,Alert
+607,Armed conflict,Karachi,24.92,66.975,2026-12-12 06:32:00,1,1,5.0,Traveller 22,Traveller,6.8,2.08,2,Alert
+608,Crime,Jakarta,-6.209,107.109,2026-12-12 06:34:00,2,2,3.0,Site 01,Data centre,11606.0,0.0,0,Log only
+609,Civil unrest,Bangkok,13.761,100.454,2026-12-12 06:37:00,2,2,2.5,Traveller 11,Traveller,8.9,1.3,2,Daily brief
+610,Cyber,Jakarta,-6.199,106.816,2026-12-12 06:54:00,1,1,3.0,Site 01,Data centre,11583.8,0.0,0,Log only
+611,Armed conflict,Karachi,24.895,66.999,2026-12-12 06:54:00,2,1,4.0,Traveller 22,Traveller,3.3,1.66,2,Daily brief
+612,Crime,Beirut,33.961,35.504,2026-12-12 06:58:00,4,4,2.0,Traveller 15,Traveller,8.2,1.04,4,Daily brief
+613,Crime,Istanbul,41.015,28.957,2026-12-12 07:11:00,1,1,4.0,Traveller 20,Traveller,1.2,2.77,4,Alert
+614,Civil unrest,Lagos,6.622,3.479,2026-12-12 07:18:00,2,2,3.5,Traveller 01,Traveller,14.4,0.76,0,Daily brief
+615,Transport disruption,Istanbul,41.06,28.907,2026-12-12 07:39:00,2,2,1.5,Traveller 20,Traveller,7.8,0.78,4,Daily brief
+616,Crime,Beirut,33.846,35.38,2026-12-12 07:44:00,4,2,2.0,Traveller 15,Traveller,12.7,0.43,0,Log only
+617,Crime,Johannesburg,-26.143,27.921,2026-12-12 08:14:00,3,2,2.0,Traveller 17,Traveller,24.8,0.43,0,Log only
+618,Transport disruption,Sao Paulo,-23.53,-46.647,2026-12-12 08:43:00,4,4,1.0,Traveller 04,Traveller,7.1,0.52,2,Log only
+619,Natural hazard,Manila,14.544,120.996,2026-12-12 09:26:00,2,2,3.0,Site 04,Office,5.8,1.2,1,Daily brief
+620,Crime,Lagos,6.644,3.26,2026-12-12 09:28:00,3,2,3.0,Traveller 01,Traveller,18.1,0.65,0,Log only
+621,Natural hazard,Lagos,6.552,3.374,2026-12-12 09:28:00,3,2,3.0,Traveller 01,Traveller,1.9,2.6,2,Alert
+622,Crime,Istanbul,40.97,29.126,2026-12-12 09:53:00,1,1,3.0,Traveller 14,Traveller,9.7,1.25,1,Daily brief
+623,Terrorism,Paris,48.873,2.163,2026-12-12 10:00:00,1,1,5.0,Traveller 19,Traveller,16.0,0.87,0,Daily brief
+624,Terrorism,Paris,48.871,2.21,2026-12-12 10:09:00,4,2,5.0,Traveller 34,Traveller,8.6,2.6,2,Alert
+625,Crime,London,51.502,-0.089,2026-12-12 10:10:00,3,3,3.0,Site 01,Data centre,339.6,0.0,0,Log only
+626,Health,Karachi,24.963,67.038,2026-12-12 10:13:00,2,2,2.0,Traveller 22,Traveller,10.9,0.43,0,Log only
+627,Civil unrest,Dubai,25.067,55.194,2026-12-12 10:52:00,2,1,2.5,Traveller 06,Traveller,27.0,0.43,0,Log only
+628,Crime,Johannesburg,-26.201,28.086,2026-12-12 10:53:00,2,2,3.0,Site 19,Data centre,6.0,1.44,2,Daily brief
+629,Crime,Johannesburg,-26.279,28.07,2026-12-12 11:07:00,1,1,2.0,Traveller 17,Traveller,3.5,0.83,2,Daily brief
+630,Transport disruption,Mexico City,19.463,-99.105,2026-12-12 11:08:00,4,3,1.0,Site 23,Office,1.2,0.67,3,Log only
+631,Crime,Karachi,24.86,66.998,2026-12-12 11:39:00,2,1,1.0,Traveller 22,Traveller,1.6,0.69,2,Log only
+632,Crime,Johannesburg,-26.305,28.203,2026-12-12 11:42:00,2,1,1.0,Traveller 17,Traveller,10.8,0.17,0,Log only
+633,Cyber,Karachi,25.013,66.839,2026-12-12 11:47:00,1,1,4.0,Traveller 22,Traveller,23.7,0.69,0,Log only
+634,Armed conflict,Nairobi,-1.261,36.836,2026-12-12 11:48:00,2,2,4.0,Site 15,Office,0.3,2.67,2,Alert
+635,Civil unrest,Istanbul,41.077,28.93,2026-12-12 12:04:00,2,1,2.5,Traveller 20,Traveller,8.4,1.04,4,Daily brief
+636,Civil unrest,Cairo,30.185,31.267,2026-12-12 12:07:00,1,1,2.0,Traveller 32,Traveller,7.8,0.83,1,Daily brief
+637,Transport disruption,Bangkok,13.752,100.5,2026-12-12 12:13:00,2,2,1.5,Traveller 40,Traveller,0.7,1.3,1,Daily brief
+638,Health,Bogota,4.71,-74.066,2026-12-12 12:28:00,2,1,1.5,Site 05,Office,1.6,0.8,8,Daily brief
+639,Transport disruption,London,51.512,-0.198,2026-12-12 12:31:00,3,3,2.0,Site 01,Data centre,344.4,0.0,0,Log only
+640,Crime,Nairobi,-1.323,36.793,2026-12-12 12:36:00,5,4,4.0,Traveller 25,Traveller,4.8,2.08,4,Alert
+641,Civil unrest,Nairobi,-1.286,36.925,2026-12-12 12:46:00,6,4,2.0,Traveller 36,Traveller,9.9,1.04,2,Daily brief
+642,Civil unrest,Warsaw,52.214,21.003,2026-12-12 12:53:00,1,1,3.0,Traveller 02,Traveller,6.8,1.25,3,Daily brief
+643,Crime,Bogota,4.66,-73.995,2026-12-12 13:02:00,3,3,4.0,Traveller 07,Traveller,7.4,2.08,4,Alert
+644,Cyber,Beirut,33.901,35.503,2026-12-12 13:06:00,2,1,3.0,Traveller 15,Traveller,1.5,2.08,5,Alert
+645,Civil unrest,Sao Paulo,-23.463,-46.565,2026-12-12 13:09:00,3,3,3.0,Site 14,Office,8.3,1.2,1,Daily brief
+646,Health,London,51.523,-0.028,2026-12-12 13:10:00,2,1,2.5,Site 01,Data centre,339.3,0.0,0,Log only
+647,Transport disruption,Warsaw,52.226,21.025,2026-12-12 13:23:00,2,1,2.0,Traveller 24,Traveller,1.0,1.39,3,Daily brief
+648,Natural hazard,Dubai,25.325,55.436,2026-12-12 13:56:00,3,2,2.0,Traveller 06,Traveller,15.1,0.43,0,Log only
+649,Health,Lagos,6.547,3.412,2026-12-12 14:16:00,5,4,3.0,Traveller 01,Traveller,3.5,1.56,1,Daily brief
+650,Armed conflict,Lagos,6.48,3.325,2026-12-12 14:25:00,1,1,4.0,Traveller 01,Traveller,8.9,1.66,2,Daily brief
+651,Cyber,Manila,14.573,121.059,2026-12-12 14:44:00,1,1,1.0,Site 04,Office,7.7,0.32,1,Log only
+652,Civil unrest,London,51.235,0.154,2026-12-12 14:47:00,4,3,4.5,Site 01,Data centre,305.4,0.0,0,Log only
+653,Transport disruption,Jakarta,-6.216,106.904,2026-12-12 14:55:00,4,3,3.0,Site 01,Data centre,11591.6,0.0,0,Log only
+654,Crime,Sao Paulo,-23.543,-46.618,2026-12-12 15:24:00,3,3,3.0,Traveller 04,Traveller,9.7,1.56,2,Daily brief
+655,Natural hazard,Lagos,6.528,3.194,2026-12-12 15:27:00,1,1,2.0,Traveller 01,Traveller,20.7,0.35,0,Log only
+656,Transport disruption,Sao Paulo,-23.595,-46.679,2026-12-12 15:48:00,1,1,1.0,Traveller 04,Traveller,6.4,0.42,1,Log only
+657,Health,Sao Paulo,-23.455,-46.449,2026-12-12 15:54:00,3,3,1.0,Traveller 04,Traveller,28.9,0.22,0,Log only
+658,Crime,Warsaw,52.239,21.014,2026-12-12 16:46:00,1,1,2.0,Traveller 02,Traveller,4.3,0.83,3,Daily brief
+659,Civil unrest,Nairobi,-1.192,36.836,2026-12-12 16:49:00,1,1,3.0,Site 15,Office,7.9,0.96,1,Daily brief
+660,Crime,Istanbul,41.161,28.863,2026-12-12 17:01:00,3,2,2.0,Traveller 14,Traveller,29.8,0.43,0,Log only
+661,Civil unrest,Lagos,6.521,3.376,2026-12-12 17:21:00,4,3,3.0,Traveller 01,Traveller,1.8,2.6,2,Alert
+662,Transport disruption,Warsaw,52.22,20.903,2026-12-12 17:31:00,4,3,3.5,Traveller 02,Traveller,8.4,1.82,2,Daily brief
+663,Crime,Mumbai,19.143,72.961,2026-12-12 17:43:00,4,3,2.0,Site 18,Office,9.1,0.8,1,Daily brief
+664,Civil unrest,Nairobi,-1.281,36.825,2026-12-12 18:14:00,2,2,2.5,Traveller 25,Traveller,1.0,2.17,2,Alert
+665,Civil unrest,Johannesburg,-26.212,28.067,2026-12-12 18:25:00,4,2,3.5,Site 06,Office,1.8,2.33,2,Alert
+666,Armed conflict,Johannesburg,-26.229,28.074,2026-12-12 18:42:00,3,2,3.0,Traveller 17,Traveller,8.4,1.56,3,Daily brief
+667,Crime,Manila,14.596,120.99,2026-12-12 19:03:00,3,3,2.0,Site 04,Office,0.2,1.33,1,Daily brief
+668,Health,Mumbai,19.247,73.041,2026-12-12 19:14:00,1,1,1.0,Traveller 38,Traveller,31.4,0.17,0,Log only
+669,Civil unrest,Mexico City,19.442,-99.134,2026-12-12 19:16:00,3,2,3.0,Site 21,Office,6.5,1.2,2,Daily brief
+670,Natural hazard,Sao Paulo,-23.486,-46.664,2026-12-12 19:17:00,2,2,5.0,Traveller 04,Traveller,8.4,2.6,1,Alert
+671,Natural hazard,Sao Paulo,-23.468,-46.642,2026-12-12 19:25:00,1,1,3.0,Traveller 04,Traveller,11.5,0.52,0,Log only
+672,Crime,Warsaw,52.115,21.383,2026-12-12 19:28:00,5,3,2.0,Traveller 02,Traveller,32.2,0.43,0,Log only
+673,Transport disruption,Bogota,4.668,-74.096,2026-12-12 19:32:00,3,3,4.0,Traveller 05,Traveller,8.5,2.08,8,Alert
+674,Transport disruption,Beirut,33.938,35.515,2026-12-12 19:38:00,2,2,1.0,Traveller 15,Traveller,5.6,0.52,5,Log only
+675,Armed conflict,Mumbai,19.065,72.901,2026-12-12 19:53:00,3,1,5.0,Traveller 38,Traveller,6.4,2.08,4,Alert
+676,Crime,Mumbai,19.092,72.866,2026-12-12 20:00:00,2,2,2.0,Site 11,Office,1.4,1.33,4,Daily brief
+677,Crime,Mumbai,19.097,72.67,2026-12-12 20:01:00,3,2,2.0,Traveller 38,Traveller,23.2,0.43,0,Log only
+678,Crime,Nairobi,-1.261,36.862,2026-12-12 20:41:00,3,3,2.0,Traveller 25,Traveller,5.5,1.04,2,Daily brief
+679,Civil unrest,Johannesburg,-26.097,28.033,2026-12-12 20:55:00,2,1,2.5,Site 19,Data centre,9.7,0.96,1,Daily brief
+680,Crime,Mumbai,19.078,72.641,2026-12-12 21:01:00,1,1,3.0,Traveller 38,Traveller,25.3,0.52,0,Log only
+681,Armed conflict,Johannesburg,-26.197,28.087,2026-12-12 21:05:00,2,2,4.0,Site 19,Data centre,6.0,1.92,2,Daily brief
+682,Crime,Cairo,30.139,31.523,2026-12-12 21:16:00,2,1,1.0,Traveller 08,Traveller,36.2,0.17,0,Log only
+683,Transport disruption,Lagos,6.525,3.39,2026-12-12 21:19:00,1,1,4.0,Traveller 01,Traveller,1.6,2.77,1,Alert
+684,Crime,Karachi,24.86,67.01,2026-12-12 21:30:00,1,1,2.0,Traveller 22,Traveller,0.9,1.39,2,Daily brief
+685,Armed conflict,Warsaw,52.27,21.25,2026-12-12 21:56:00,1,1,3.0,Traveller 30,Traveller,6.4,1.25,1,Daily brief
+686,Civil unrest,Mexico City,19.41,-99.133,2026-12-12 22:15:00,1,1,3.0,Site 21,Office,3.0,0.96,2,Daily brief
+687,Transport disruption,Dubai,25.132,55.268,2026-12-12 22:24:00,3,3,1.0,Traveller 18,Traveller,4.0,0.52,1,Log only
+688,Transport disruption,Bangkok,13.724,100.61,2026-12-12 22:38:00,2,2,2.5,Traveller 11,Traveller,20.2,0.54,0,Log only
+689,Cyber,Nairobi,-1.301,36.842,2026-12-12 23:07:00,2,2,3.0,Traveller 25,Traveller,2.6,1.56,4,Daily brief
+690,Transport disruption,Shanghai,31.362,121.431,2026-12-12 23:29:00,1,1,2.0,Traveller 33,Traveller,15.5,0.35,0,Log only
+691,Armed conflict,Lagos,6.523,3.357,2026-12-12 23:34:00,1,1,5.0,Traveller 01,Traveller,3.2,2.08,2,Alert
+692,Civil unrest,Nairobi,-1.286,36.802,2026-12-12 23:44:00,3,3,3.0,Traveller 25,Traveller,2.3,1.56,3,Daily brief
+693,Crime,Cairo,30.16,31.336,2026-12-12 23:48:00,3,3,3.0,Traveller 32,Traveller,8.8,1.56,1,Daily brief
+694,Crime,Jakarta,-6.194,107.071,2026-12-12 23:52:00,2,2,3.0,Site 01,Data centre,11601.9,0.0,0,Log only
+695,Crime,Mexico City,19.348,-99.05,2026-12-12 23:54:00,3,2,3.0,Site 21,Office,9.2,1.2,1,Daily brief
+696,Cyber,Istanbul,41.004,28.986,2026-12-13 00:11:00,6,3,3.0,Traveller 20,Traveller,1.7,2.6,5,Alert
+697,Civil unrest,Mexico City,19.423,-99.041,2026-12-13 00:13:00,5,3,4.0,Traveller 27,Traveller,9.6,2.08,2,Alert
+698,Terrorism,Nairobi,-1.276,36.817,2026-12-13 00:32:00,1,1,2.0,Traveller 25,Traveller,1.6,1.39,2,Daily brief
+699,Transport disruption,Shanghai,31.318,121.442,2026-12-13 00:33:00,2,2,2.0,Traveller 35,Traveller,9.9,1.04,3,Daily brief
+700,Health,Bogota,4.734,-74.099,2026-12-13 00:51:00,2,2,1.5,Traveller 29,Traveller,1.8,1.3,8,Daily brief
+701,Transport disruption,Beirut,33.893,35.503,2026-12-13 01:04:00,4,2,2.0,Traveller 15,Traveller,0.8,1.73,5,Daily brief
+702,Civil unrest,Karachi,24.751,66.932,2026-12-13 01:13:00,2,2,3.0,Traveller 22,Traveller,15.3,0.65,0,Log only
+703,Civil unrest,Mexico City,19.375,-99.149,2026-12-13 01:38:00,2,2,2.0,Site 21,Office,2.2,0.8,1,Daily brief
+704,Crime,Beirut,33.917,35.444,2026-12-13 01:40:00,4,4,3.0,Traveller 21,Traveller,0.8,2.6,5,Alert
+705,Transport disruption,London,51.455,0.112,2026-12-13 01:40:00,1,1,2.0,Site 01,Data centre,327.9,0.0,0,Log only
+706,Crime,London,51.529,-0.106,2026-12-13 01:54:00,2,1,1.5,Site 01,Data centre,342.7,0.0,0,Log only
+707,Transport disruption,Karachi,24.889,66.973,2026-12-13 01:58:00,3,3,2.0,Traveller 22,Traveller,4.6,1.04,2,Daily brief
+708,Civil unrest,Mumbai,19.063,72.874,2026-12-13 02:03:00,6,2,3.0,Site 11,Office,2.0,2.0,4,Alert
+709,Crime,Paris,48.863,2.355,2026-12-13 02:12:00,4,3,1.0,Site 01,Data centre,2.0,0.8,4,Daily brief
+710,Crime,Jakarta,-6.177,106.882,2026-12-13 02:16:00,3,3,2.0,Site 01,Data centre,11586.8,0.0,0,Log only
+711,Health,Manila,14.673,121.056,2026-12-13 02:20:00,1,1,3.0,Site 04,Office,11.1,0.4,0,Log only
+712,Civil unrest,Johannesburg,-26.041,28.047,2026-12-13 02:23:00,3,2,1.0,Traveller 17,Traveller,29.5,0.22,0,Log only
+713,Crime,Istanbul,40.973,29.022,2026-12-13 02:43:00,3,3,4.0,Traveller 14,Traveller,5.5,2.08,5,Alert
+714,Transport disruption,Karachi,25.014,66.982,2026-12-13 02:46:00,1,1,2.0,Traveller 22,Traveller,16.5,0.35,0,Log only
+715,Transport disruption,Nairobi,-1.308,36.843,2026-12-13 03:33:00,4,3,2.0,Traveller 25,Traveller,3.1,1.04,4,Daily brief
+716,Transport disruption,Lagos,6.527,3.329,2026-12-13 03:37:00,4,3,1.0,Traveller 01,Traveller,5.9,0.52,2,Log only
+717,Crime,Paris,48.844,2.409,2026-12-13 03:37:00,1,1,1.0,Traveller 19,Traveller,5.0,0.42,4,Log only
+718,Health,Karachi,24.866,66.999,2026-12-13 03:39:00,4,4,1.5,Traveller 22,Traveller,1.3,1.3,2,Daily brief
+719,Transport disruption,Nairobi,-1.339,36.842,2026-12-13 04:00:00,1,1,1.0,Traveller 25,Traveller,6.0,0.42,4,Log only
+720,Crime,Mumbai,18.939,72.608,2026-12-13 04:13:00,2,2,2.0,Traveller 38,Traveller,29.0,0.43,0,Log only
+721,Crime,Mumbai,18.859,72.84,2026-12-13 04:21:00,2,2,2.5,Traveller 38,Traveller,17.7,0.54,0,Log only
+722,Crime,Mumbai,19.112,72.889,2026-12-13 04:26:00,3,1,3.0,Site 18,Office,1.6,1.6,3,Daily brief
+723,Transport disruption,Johannesburg,-26.176,28.08,2026-12-13 04:31:00,2,2,2.5,Site 19,Data centre,5.2,1.2,2,Daily brief
+724,Health,Bangkok,13.77,100.497,2026-12-13 04:33:00,1,1,2.0,Traveller 40,Traveller,1.3,1.39,2,Daily brief
+725,Transport disruption,Karachi,24.809,67.055,2026-12-13 04:39:00,1,1,1.0,Traveller 22,Traveller,7.9,0.42,1,Log only
+726,Civil unrest,Beirut,33.704,35.388,2026-12-13 04:48:00,3,2,3.0,Traveller 15,Traveller,23.2,0.65,0,Log only
+727,Transport disruption,Istanbul,40.992,28.995,2026-12-13 04:58:00,1,1,1.0,Traveller 14,Traveller,8.0,0.42,5,Log only
+728,Civil unrest,Jakarta,-6.254,106.88,2026-12-13 05:10:00,1,1,2.0,Site 01,Data centre,11593.1,0.0,0,Log only
+729,Civil unrest,Karachi,24.809,67.008,2026-12-13 05:23:00,4,3,3.0,Traveller 22,Traveller,6.5,1.56,1,Daily brief
+730,Transport disruption,Sao Paulo,-23.561,-46.619,2026-12-13 05:30:00,4,3,2.0,Traveller 04,Traveller,9.7,1.04,2,Daily brief
+731,Crime,Nairobi,-1.291,36.933,2026-12-13 05:32:00,1,1,1.0,Traveller 36,Traveller,9.9,0.42,1,Log only
+732,Crime,Nairobi,-1.276,36.904,2026-12-13 05:42:00,1,1,1.0,Traveller 25,Traveller,9.3,0.42,2,Log only
+733,Transport disruption,Jakarta,-6.199,106.846,2026-12-13 05:42:00,6,3,3.0,Site 01,Data centre,11586.0,0.0,0,Log only
+734,Civil unrest,Mumbai,19.092,72.876,2026-12-13 05:45:00,1,1,1.0,Site 11,Office,1.6,0.53,4,Log only
+735,Crime,Paris,48.904,2.355,2026-12-13 05:59:00,1,1,3.0,Traveller 19,Traveller,2.9,1.25,4,Daily brief
+736,Civil unrest,Manila,14.591,120.979,2026-12-13 06:04:00,2,2,2.5,Site 04,Office,1.5,1.67,1,Daily brief
+737,Health,Istanbul,41.037,29.047,2026-12-13 06:18:00,3,3,2.0,Traveller 20,Traveller,7.5,1.04,4,Daily brief
+738,Natural hazard,London,51.48,-0.097,2026-12-13 06:35:00,3,2,3.0,Site 01,Data centre,337.7,0.0,0,Log only
+739,Crime,Lagos,6.373,3.583,2026-12-13 06:54:00,2,2,2.5,Traveller 01,Traveller,28.7,0.54,0,Log only
+740,Civil unrest,Beirut,33.988,35.492,2026-12-13 07:09:00,1,1,1.0,Traveller 21,Traveller,8.7,0.42,2,Log only
+741,Transport disruption,Cairo,30.086,31.224,2026-12-13 07:12:00,4,2,1.0,Traveller 08,Traveller,9.0,0.52,5,Log only
+742,Civil unrest,Bogota,4.676,-74.092,2026-12-13 07:13:00,3,3,3.0,Traveller 05,Traveller,7.5,1.56,8,Daily brief
+743,Civil unrest,Beirut,33.855,35.276,2026-12-13 07:13:00,2,2,3.0,Traveller 15,Traveller,21.7,0.65,0,Log only
+744,Health,Manila,14.603,120.976,2026-12-13 07:24:00,2,2,2.5,Site 04,Office,1.8,1.67,1,Daily brief
+745,Transport disruption,Mumbai,18.993,72.841,2026-12-13 07:59:00,1,1,1.0,Traveller 38,Traveller,4.1,0.42,1,Log only
+746,Transport disruption,Beirut,33.864,35.521,2026-12-13 08:15:00,4,4,2.0,Traveller 16,Traveller,1.2,1.73,5,Daily brief
+747,Civil unrest,Lagos,6.547,3.375,2026-12-13 08:23:00,3,3,3.0,Traveller 01,Traveller,1.4,2.6,2,Alert
+748,Health,Paris,48.893,2.347,2026-12-13 08:24:00,3,2,1.0,Traveller 19,Traveller,2.7,0.52,4,Log only
+749,Transport disruption,Lagos,6.491,3.336,2026-12-13 08:25:00,1,1,2.0,Traveller 01,Traveller,7.2,0.83,2,Daily brief
+750,Civil unrest,Bogota,4.684,-74.064,2026-12-13 08:30:00,1,1,4.0,Site 05,Office,1.5,2.13,8,Alert
+751,Crime,Lagos,6.611,3.349,2026-12-13 08:35:00,1,1,1.0,Traveller 01,Traveller,9.0,0.42,1,Log only
+752,Civil unrest,Bogota,4.61,-74.004,2026-12-13 08:48:00,1,1,1.0,Site 20,Office,9.5,0.32,1,Log only
+753,Transport disruption,Bangkok,13.809,100.434,2026-12-13 08:48:00,1,1,2.0,Traveller 11,Traveller,5.0,0.83,2,Daily brief
+754,Crime,Sao Paulo,-23.404,-46.616,2026-12-13 08:50:00,3,3,3.0,Traveller 04,Traveller,18.8,0.65,0,Log only
+755,Crime,Lagos,6.57,3.352,2026-12-13 09:01:00,4,4,3.0,Traveller 01,Traveller,4.9,1.56,2,Daily brief
+756,Natural hazard,Karachi,24.829,66.996,2026-12-13 09:11:00,2,2,3.5,Traveller 22,Traveller,4.6,1.82,2,Daily brief
+757,Civil unrest,Jakarta,-6.071,106.942,2026-12-13 09:17:00,2,2,1.5,Site 01,Data centre,11582.3,0.0,0,Log only
+758,Health,Mumbai,19.239,72.957,2026-12-13 09:18:00,3,3,2.0,Traveller 38,Traveller,26.5,0.43,0,Log only
+759,Civil unrest,Paris,48.858,2.363,2026-12-13 09:49:00,11,4,3.0,Traveller 19,Traveller,3.3,1.56,4,Daily brief
+760,Health,Bogota,4.703,-74.06,2026-12-13 10:12:00,4,3,1.0,Traveller 07,Traveller,1.4,0.87,8,Daily brief
+761,Civil unrest,London,51.503,-0.146,2026-12-13 10:13:00,1,1,1.0,Site 01,Data centre,341.7,0.0,0,Log only
+762,Civil unrest,Johannesburg,-26.101,27.977,2026-12-13 10:38:00,1,1,1.0,Traveller 17,Traveller,25.3,0.17,0,Log only
+763,Terrorism,Cairo,30.038,31.195,2026-12-13 10:45:00,3,3,3.0,Traveller 08,Traveller,3.1,1.56,5,Daily brief
+764,Health,Mexico City,19.337,-99.164,2026-12-13 10:48:00,2,2,2.0,Site 21,Office,6.3,0.8,1,Daily brief
+765,Crime,Manila,14.655,121.132,2026-12-13 10:52:00,1,1,3.0,Site 04,Office,16.5,0.4,0,Log only
+766,Crime,London,51.666,-0.409,2026-12-13 10:55:00,4,3,4.0,Site 01,Data centre,366.7,0.0,0,Log only
+767,Terrorism,Shanghai,31.186,121.503,2026-12-13 10:59:00,3,3,5.0,Traveller 33,Traveller,5.6,2.6,4,Alert
+768,Crime,Cairo,30.185,31.254,2026-12-13 11:13:00,3,3,3.0,Traveller 32,Traveller,7.7,1.56,1,Daily brief
+769,Armed conflict,Beirut,34.021,35.335,2026-12-13 11:17:00,4,3,3.0,Traveller 15,Traveller,21.8,0.65,0,Log only
+770,Cyber,Manila,14.525,120.954,2026-12-13 11:58:00,2,2,1.5,Site 04,Office,8.8,0.6,1,Log only
+771,Crime,Lagos,6.64,3.356,2026-12-13 12:13:00,1,1,2.0,Traveller 01,Traveller,11.9,0.35,0,Log only
+772,Transport disruption,Lagos,6.496,3.418,2026-12-13 12:28:00,3,2,2.0,Traveller 01,Traveller,6.1,1.04,1,Daily brief
+773,Transport disruption,Cairo,30.157,31.319,2026-12-13 12:43:00,1,1,3.0,Traveller 32,Traveller,7.3,1.25,1,Daily brief
+774,Civil unrest,Lagos,6.587,3.333,2026-12-13 12:53:00,1,1,3.0,Traveller 01,Traveller,7.8,1.25,2,Daily brief
+775,Crime,London,51.638,-0.398,2026-12-13 13:07:00,1,1,4.0,Site 01,Data centre,363.7,0.0,0,Log only
+776,Transport disruption,Cairo,30.189,31.321,2026-12-13 13:10:00,1,1,4.0,Traveller 08,Traveller,23.8,0.69,0,Log only
+777,Natural hazard,Lagos,6.561,3.414,2026-12-13 13:25:00,2,2,2.5,Traveller 01,Traveller,4.5,1.3,1,Daily brief
+778,Civil unrest,Mexico City,19.343,-99.224,2026-12-13 13:58:00,3,2,4.0,Traveller 27,Traveller,25.8,0.87,0,Daily brief
+779,Transport disruption,Warsaw,52.274,20.967,2026-12-13 14:42:00,1,1,1.0,Traveller 02,Traveller,1.5,0.69,3,Log only
+780,Civil unrest,Jakarta,-6.249,106.841,2026-12-13 15:03:00,1,1,2.0,Site 01,Data centre,11589.9,0.0,0,Log only
+781,Crime,Manila,14.611,120.952,2026-12-13 15:06:00,1,1,1.0,Site 04,Office,4.6,0.32,1,Log only
+782,Crime,Cairo,30.044,31.243,2026-12-13 15:06:00,4,4,1.0,Traveller 12,Traveller,0.2,0.87,6,Daily brief
+783,Cyber,Mumbai,18.994,72.961,2026-12-13 15:10:00,2,1,3.0,Traveller 38,Traveller,9.6,1.25,1,Daily brief
+784,Armed conflict,Jakarta,-6.2,106.842,2026-12-13 15:23:00,6,4,3.0,Site 01,Data centre,11585.9,0.0,0,Log only
+785,Civil unrest,Istanbul,41.019,28.96,2026-12-13 15:32:00,3,1,2.0,Traveller 20,Traveller,1.5,1.39,4,Daily brief
+786,Natural hazard,Cairo,30.096,31.295,2026-12-13 15:48:00,2,2,4.0,Traveller 12,Traveller,7.8,2.08,3,Alert
+787,Cyber,Sao Paulo,-23.591,-46.793,2026-12-13 15:49:00,3,3,5.0,Traveller 04,Traveller,9.5,2.6,1,Alert
+788,Transport disruption,Nairobi,-1.315,36.918,2026-12-13 15:54:00,2,2,1.5,Traveller 36,Traveller,6.7,0.78,1,Daily brief
+789,Transport disruption,Dubai,25.229,55.28,2026-12-13 16:00:00,3,3,2.0,Traveller 06,Traveller,7.3,1.04,2,Daily brief
+790,Civil unrest,Mexico City,19.372,-99.233,2026-12-13 16:03:00,1,1,4.0,Traveller 27,Traveller,24.4,0.69,0,Log only
+791,Civil unrest,Jakarta,-6.222,106.85,2026-12-13 16:03:00,1,1,3.0,Site 01,Data centre,11588.2,0.0,0,Log only
+792,Transport disruption,London,51.551,-0.126,2026-12-13 16:12:00,2,2,2.5,Site 01,Data centre,345.5,0.0,0,Log only
+793,Transport disruption,Hong Kong,22.108,114.321,2026-12-13 16:19:00,1,1,3.0,Traveller 03,Traveller,36.0,0.52,0,Log only
+794,Crime,Johannesburg,-26.076,27.849,2026-12-13 16:26:00,2,2,2.0,Traveller 17,Traveller,35.2,0.43,0,Log only
+795,Civil unrest,Dubai,25.289,55.106,2026-12-13 16:39:00,5,3,4.0,Traveller 06,Traveller,18.5,0.87,0,Daily brief
+796,Health,Sao Paulo,-23.49,-46.566,2026-12-13 17:00:00,1,1,2.0,Site 14,Office,5.4,0.64,1,Log only
+797,Natural hazard,Bogota,4.966,-73.72,2026-12-13 17:00:00,5,3,2.0,Traveller 05,Traveller,47.0,0.43,0,Log only
+798,Cyber,Bangkok,13.735,100.529,2026-12-13 17:10:00,1,1,3.0,Traveller 40,Traveller,4.2,1.25,1,Daily brief
+799,Transport disruption,Beirut,33.734,35.508,2026-12-13 17:11:00,2,2,2.5,Traveller 15,Traveller,17.1,0.54,0,Log only
+800,Crime,Sao Paulo,-23.523,-46.65,2026-12-13 17:13:00,9,5,1.0,Traveller 04,Traveller,7.0,0.52,2,Log only
+801,Transport disruption,Paris,48.886,2.458,2026-12-13 17:40:00,2,1,2.0,Traveller 19,Traveller,5.6,0.83,4,Daily brief
+802,Civil unrest,Warsaw,52.238,20.949,2026-12-13 18:18:00,1,1,3.0,Traveller 02,Traveller,4.9,1.25,3,Daily brief
+803,Terrorism,Mexico City,19.541,-99.117,2026-12-13 18:20:00,3,3,4.0,Traveller 27,Traveller,7.8,2.08,2,Alert
+804,Transport disruption,Beirut,33.801,35.6,2026-12-13 18:40:00,4,2,3.0,Traveller 16,Traveller,9.9,1.56,1,Daily brief
+805,Crime,Johannesburg,-26.153,27.937,2026-12-13 18:55:00,2,2,2.0,Site 19,Data centre,9.8,0.96,1,Daily brief
+806,Armed conflict,Mexico City,19.453,-99.167,2026-12-13 19:03:00,2,2,3.5,Site 21,Office,8.7,1.4,2,Daily brief
+807,Transport disruption,Mumbai,19.04,72.56,2026-12-13 19:24:00,4,3,2.0,Traveller 38,Traveller,33.0,0.43,0,Log only
+808,Terrorism,Lagos,6.605,3.328,2026-12-13 19:25:00,2,1,5.0,Traveller 01,Traveller,9.7,2.08,2,Alert
+809,Transport disruption,Jakarta,-6.219,106.858,2026-12-13 19:58:00,4,1,2.5,Site 01,Data centre,11588.6,0.0,0,Log only
+810,Civil unrest,Bangkok,13.823,100.57,2026-12-13 20:08:00,2,2,3.5,Traveller 11,Traveller,11.3,0.76,0,Daily brief
+811,Civil unrest,Johannesburg,-26.208,28.032,2026-12-13 20:12:00,3,2,4.0,Site 19,Data centre,2.7,1.92,2,Daily brief
+812,Transport disruption,Hong Kong,22.09,114.198,2026-12-13 20:51:00,1,1,2.0,Traveller 03,Traveller,29.6,0.35,0,Log only
+813,Transport disruption,Sao Paulo,-23.566,-46.665,2026-12-13 20:53:00,2,2,1.0,Traveller 04,Traveller,5.4,0.52,2,Log only
+814,Cyber,Bogota,4.769,-74.091,2026-12-13 20:58:00,3,3,3.0,Traveller 05,Traveller,3.1,1.56,7,Daily brief
+815,Health,Bogota,4.574,-74.094,2026-12-13 21:10:00,4,3,2.5,Traveller 05,Traveller,18.8,0.54,0,Log only
+816,Crime,Manila,14.613,120.992,2026-12-13 21:47:00,2,2,4.0,Site 04,Office,1.9,2.67,1,Alert
+817,Armed conflict,Lagos,6.501,3.396,2026-12-13 21:48:00,2,2,3.5,Traveller 01,Traveller,4.2,1.82,1,Daily brief
+818,Civil unrest,Johannesburg,-26.258,28.039,2026-12-13 21:49:00,2,2,2.0,Traveller 17,Traveller,7.4,1.04,3,Daily brief
+819,Health,Paris,48.876,2.375,2026-12-13 22:00:00,1,1,2.0,Traveller 19,Traveller,1.0,1.39,4,Daily brief
+820,Crime,Warsaw,52.226,21.035,2026-12-13 22:04:00,2,2,4.0,Traveller 24,Traveller,1.0,3.47,3,Alert
+821,Natural hazard,Warsaw,52.299,21.003,2026-12-13 22:17:00,1,1,4.0,Traveller 02,Traveller,2.8,1.66,3,Daily brief
+822,Terrorism,Istanbul,41.067,29.19,2026-12-13 22:32:00,1,1,5.0,Traveller 14,Traveller,20.9,0.87,0,Daily brief
+823,Crime,Warsaw,52.249,21.082,2026-12-13 22:44:00,1,1,4.0,Traveller 02,Traveller,6.9,1.66,4,Daily brief
+824,Crime,Nairobi,-1.269,36.879,2026-12-13 23:19:00,2,2,3.0,Traveller 25,Traveller,6.9,1.56,2,Daily brief
+825,Crime,Karachi,24.826,67.038,2026-12-13 23:53:00,2,1,3.5,Traveller 22,Traveller,5.4,1.46,1,Daily brief

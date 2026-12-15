@@ -1,0 +1,31 @@
+{
+  "title": "Risk Alert Triage",
+  "headline": "Deduplicates multi-source incident reports, measures distance to client sites and travellers, and escalates by severity and proximity.",
+  "metrics": {
+    "raw_reports": 1947.0,
+    "true_incidents": 767.0,
+    "clusters": 826.0,
+    "pair_precision": 0.92984,
+    "pair_recall": 0.91489,
+    "assets": 65.0,
+    "naive_alerts": 952.0,
+    "triage_alerts": 139.0,
+    "alert_reduction": 0.85399,
+    "flash": 3.0,
+    "alert": 136.0,
+    "daily_brief": 333.0,
+    "log_only": 354.0,
+    "serious_nearby_incidents": 24.0,
+    "serious_caught": 1.0,
+    "brief_items_example_day": 42.0
+  },
+  "public_data_sources": {},
+  "escalation_rules": {
+    "Flash": "score >= 4 (call within 15 minutes)",
+    "Alert": "2 <= score < 4 (message within 1 hour)",
+    "Daily brief": "0.75 <= score < 2",
+    "Log only": "score < 0.75"
+  },
+  "score": "reported severity x proximity weight (<=2km 1.0, <=10km 0.6, <=50km 0.25) x asset criticality (office 1.0, data centre 1.2, traveller 1.3) x 0.8 if single source, / 1.5",
+  "data": "simulated reports around real city coordinates, seed 77"
+}

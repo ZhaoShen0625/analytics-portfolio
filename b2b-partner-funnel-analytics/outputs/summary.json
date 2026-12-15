@@ -1,0 +1,203 @@
+{
+  "title": "B2B Partner Funnel and CRM Analytics",
+  "headline": "CRM hygiene checks in SQL, funnel conversion by source and region, a partner scorecard, campaign ROI and a backtested bookings forecast.",
+  "metrics": {
+    "raw_records": 6007.0,
+    "clean_records": 5917.0,
+    "check_duplicate_records": 90.0,
+    "check_partner_source_without_partner": 98.0,
+    "check_won_without_arr": 12.0,
+    "check_campaign_source_without_campaign": 0.0,
+    "partners": 30.0,
+    "top20pct_partner_arr_share": 0.57782,
+    "dormant_partners": 7.0,
+    "dormant_partner_arr_last_year": 236900.0,
+    "partner_lead_to_won": 0.11365,
+    "inbound_lead_to_won": 0.05204,
+    "partner_share_of_leads": 0.27362,
+    "partner_share_of_arr": 0.58065,
+    "nordics_opp_win_rate": 0.3129,
+    "uki_opp_win_rate": 0.32192,
+    "event_arr_per_gbp": 0.29048,
+    "webinar_arr_per_gbp": 5.51613,
+    "paid_social_arr_per_gbp": 1.40545,
+    "cosell_arr_per_gbp": 4.69167,
+    "forecast_mape_rep": 0.95864,
+    "forecast_mape_hist": 0.29159,
+    "forecast_bias_rep": 0.95864,
+    "forecast_bias_hist": 0.15769
+  },
+  "public_data_sources": {},
+  "funnel_by_source": [
+    {
+      "source": "Campaign",
+      "leads": 959.0,
+      "to_sql": 0.189,
+      "to_opp": 0.091,
+      "lead_to_won": 0.024,
+      "opp_win_rate": 0.264,
+      "arr_won": 305900.0
+    },
+    {
+      "source": "Inbound",
+      "leads": 2037.0,
+      "to_sql": 0.291,
+      "to_opp": 0.184,
+      "lead_to_won": 0.052,
+      "opp_win_rate": 0.283,
+      "arr_won": 1029600.0
+    },
+    {
+      "source": "Outbound",
+      "leads": 1302.0,
+      "to_sql": 0.159,
+      "to_opp": 0.088,
+      "lead_to_won": 0.018,
+      "opp_win_rate": 0.202,
+      "arr_won": 198700.0
+    },
+    {
+      "source": "Partner",
+      "leads": 1619.0,
+      "to_sql": 0.439,
+      "to_opp": 0.298,
+      "lead_to_won": 0.114,
+      "opp_win_rate": 0.382,
+      "arr_won": 2124300.0
+    }
+  ],
+  "funnel_by_region": [
+    {
+      "region": "Nordics",
+      "leads": 2365.0,
+      "to_sql": 0.307,
+      "to_opp": 0.2,
+      "lead_to_won": 0.063,
+      "opp_win_rate": 0.313,
+      "arr_won": 1565200.0
+    },
+    {
+      "region": "UKI",
+      "leads": 3552.0,
+      "to_sql": 0.272,
+      "to_opp": 0.164,
+      "lead_to_won": 0.053,
+      "opp_win_rate": 0.322,
+      "arr_won": 2093300.0
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "Gold",
+      "partners": 6,
+      "arr_won": 826500.0,
+      "win_rate": 0.331
+    },
+    {
+      "tier": "Registered",
+      "partners": 16,
+      "arr_won": 712500.0,
+      "win_rate": 0.407
+    },
+    {
+      "tier": "Silver",
+      "partners": 8,
+      "arr_won": 384100.0,
+      "win_rate": 0.405
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Event",
+      "cost_gbp": 105000,
+      "leads": 172,
+      "opps": 13,
+      "won": 3,
+      "arr": 30500.0,
+      "cost_per_opp": 8076.92,
+      "cac": 35000.0,
+      "arr_per_gbp": 0.29
+    },
+    {
+      "channel": "Paid social",
+      "cost_gbp": 55000,
+      "leads": 293,
+      "opps": 26,
+      "won": 6,
+      "arr": 77300.0,
+      "cost_per_opp": 2115.38,
+      "cac": 9166.67,
+      "arr_per_gbp": 1.41
+    },
+    {
+      "channel": "Partner co-marketing",
+      "cost_gbp": 24000,
+      "leads": 164,
+      "opps": 21,
+      "won": 7,
+      "arr": 112600.0,
+      "cost_per_opp": 1142.86,
+      "cac": 3428.57,
+      "arr_per_gbp": 4.69
+    },
+    {
+      "channel": "Webinar",
+      "cost_gbp": 15500,
+      "leads": 330,
+      "opps": 27,
+      "won": 7,
+      "arr": 85500.0,
+      "cost_per_opp": 574.07,
+      "cac": 2214.29,
+      "arr_per_gbp": 5.52
+    }
+  ],
+  "forecast_backtest": [
+    {
+      "quarter": "2025Q3",
+      "actual": 376800.0,
+      "rep_weighted": 843468.0,
+      "historical_rate": 558158.0
+    },
+    {
+      "quarter": "2025Q4",
+      "actual": 479100.0,
+      "rep_weighted": 885040.0,
+      "historical_rate": 488679.0
+    },
+    {
+      "quarter": "2026Q1",
+      "actual": 636500.0,
+      "rep_weighted": 764570.0,
+      "historical_rate": 423432.0
+    },
+    {
+      "quarter": "2026Q2",
+      "actual": 443200.0,
+      "rep_weighted": 793840.0,
+      "historical_rate": 448363.0
+    },
+    {
+      "quarter": "2026Q3",
+      "actual": 263000.0,
+      "rep_weighted": 714047.0,
+      "historical_rate": 423489.0
+    }
+  ],
+  "dormant_partner_ids": [
+    "P15",
+    "P05",
+    "P17",
+    "P02",
+    "P27",
+    "P25",
+    "P16"
+  ],
+  "sql_checks": {
+    "duplicate_records": "SELECT COUNT(*) - COUNT(DISTINCT company_key || '-' || created || '-' || source) FROM leads",
+    "partner_source_without_partner": "SELECT COUNT(*) FROM leads WHERE source = 'Partner' AND partner_id IS NULL",
+    "won_without_arr": "SELECT COUNT(*) FROM leads WHERE status = 'Closed Won' AND arr_gbp IS NULL",
+    "campaign_source_without_campaign": "SELECT COUNT(*) FROM leads WHERE source = 'Campaign' AND campaign_id IS NULL"
+  },
+  "data": "simulated CRM export, seed 55"
+}

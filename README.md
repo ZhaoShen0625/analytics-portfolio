@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-31 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+33 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -41,6 +41,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [Reconciliation and Control Testing](reconciliation-and-controls) | Simulated | All 198 breaks found, 99.5% classified correctly; 25/25 control test |
 | [Business Energy Quote Builder and Meter Data Checks](business-energy-quote-builder) | Case study | Checks caught 100% of bad half-hours; one agent caused 54%; flat rate under-priced 19 of 40 sites |
 | [Trade Data Quality Rules in SQL](trade-data-quality-sql) | Simulated | 100% recall, 85% precision; one feed caused half the issues |
+| [Risk Alert Triage](risk-alert-triage) | Simulated | 1,947 reports deduplicated at 93% precision; 85% fewer alerts with every serious nearby incident still escalated |
 | [Performance and Variance Analysis](insurance-performance-variance) | Simulated | Loss ratio +5.8 pts: 1.6 mix, 4.2 underlying |
 
 ### Data, commercial and FP&A
@@ -48,6 +49,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 |---|---|---|
 | [KPI and Forecasting Dashboard](kpi-and-forecasting-dashboard) | UCI Online Retail (real) | 27.5% of rows cleaned; 6 anomalies flagged; weekly WAPE 13% |
 | [Recurring Revenue and Cohort Retention](recurring-revenue-cohorts) | UCI Online Retail (real) | 129% NRR hid 37% customer churn; top 1% = 29% of revenue |
+| [B2B Partner Funnel and CRM Analytics](b2b-partner-funnel-analytics) | Simulated | Partners: 27% of leads, 58% of ARR; 7 dormant partners; historical conversion cuts forecast error from 96% to 29% |
 | [Pricing and Discount Analysis](pricing-and-discount-analysis) | UCI Online Retail (real) | 4% of lines = 37% of revenue; naive elasticity is a tariff artefact |
 | [Customer Value Prioritisation](customer-value-prioritisation) | UCI Online Retail (real) | Top 20% by value at risk hold 51% of it |
 | [Commercial Performance Diagnostic](commercial-performance-diagnostic) | UCI Online Retail (real) | Order frequency explains the gap in 5 of 6 lagging markets; ~£60k upside |
