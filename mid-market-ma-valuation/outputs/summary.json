@@ -1,0 +1,157 @@
+{
+  "title": "Mid-Market M&A Valuation: Fernhill Compliance Services",
+  "headline": "Adjusted EBITDA \u00a321.3m (reported \u00a322.4m). Recommend EV \u00a3225\u2013250m (10.6\u201311.7x), equity \u00a3173\u2013198m after \u00a352.0m of net debt and debt-like items.",
+  "metrics": {
+    "reported_ebitda": 22.4,
+    "adjusted_ebitda": 21.3,
+    "adj_margin": 0.17177,
+    "net_debt_and_debt_like": 52.0,
+    "wacc": 0.10664,
+    "beta_levered": 1.0625,
+    "cost_of_equity": 0.12344,
+    "dcf_ev_perpetuity": 203.1062,
+    "terminal_share_of_ev": 0.69349,
+    "dcf_ev_exit": 242.11498,
+    "implied_exit_multiple": 9.5355,
+    "comps_median_after_discount": 9.81,
+    "precedent_median": 11.2,
+    "lbo_max_multiple_18": 10.22145,
+    "lbo_max_multiple_20": 9.19987,
+    "lbo_max_multiple_25": 7.68974,
+    "rec_ev_low": 225.0,
+    "rec_ev_high": 250.0,
+    "rec_mult_low": 10.56338,
+    "rec_mult_high": 11.73709,
+    "rec_equity_low": 173.0,
+    "rec_equity_high": 198.0,
+    "eps_accretion_mid_with_synergies": 0.03968,
+    "eps_accretion_mid_no_synergies": 0.01848,
+    "accretion_breakeven_ev_no_synergies": 272.74704,
+    "accretion_breakeven_ev_with_synergies": 313.21012,
+    "sponsor_irr_at_mid": 0.16674
+  },
+  "public_data_sources": {},
+  "qoe": [
+    {
+      "item": "IFRS 16 rent put back as an operating cost",
+      "gbp_m": -2.6,
+      "reason": "deals are priced on pre-IFRS 16 EBITDA; leases then stay out of net debt"
+    },
+    {
+      "item": "Restructuring of the Midlands branches",
+      "gbp_m": 1.2,
+      "reason": "one-off; branches closed in Q2, no repeat cost"
+    },
+    {
+      "item": "Aborted acquisition costs",
+      "gbp_m": 0.5,
+      "reason": "one-off adviser fees"
+    },
+    {
+      "item": "Release of bad-debt provision",
+      "gbp_m": -0.7,
+      "reason": "non-recurring gain"
+    },
+    {
+      "item": "Founder salary to market rate",
+      "gbp_m": -0.3,
+      "reason": "founder paid \u00a30.15m vs \u00a30.45m market for a CEO"
+    },
+    {
+      "item": "Bolt Lift Services, 6 months pre-acquisition",
+      "gbp_m": 0.8,
+      "reason": "pro forma full year for the July 2026 bolt-on"
+    }
+  ],
+  "bridge": [
+    {
+      "item": "Term loan",
+      "gbp_m": 48.0
+    },
+    {
+      "item": "RCF drawn",
+      "gbp_m": 6.0
+    },
+    {
+      "item": "Cash",
+      "gbp_m": -9.5
+    },
+    {
+      "item": "Deferred consideration (Bolt)",
+      "gbp_m": 3.2
+    },
+    {
+      "item": "Pension deficit, after tax",
+      "gbp_m": 2.1
+    },
+    {
+      "item": "Unpaid restructuring accrual",
+      "gbp_m": 0.8
+    },
+    {
+      "item": "Working capital below peg",
+      "gbp_m": 1.4000000000000004
+    }
+  ],
+  "forecast": [
+    {
+      "year": 2027,
+      "revenue": 133.92,
+      "ebitda": 23.57,
+      "ebit": 20.22,
+      "ufcf": 13.38
+    },
+    {
+      "year": 2028,
+      "revenue": 143.29,
+      "ebitda": 25.79,
+      "ebit": 22.21,
+      "ufcf": 14.88
+    },
+    {
+      "year": 2029,
+      "revenue": 152.61,
+      "ebitda": 27.93,
+      "ebit": 24.11,
+      "ufcf": 16.27
+    },
+    {
+      "year": 2030,
+      "revenue": 161.77,
+      "ebitda": 29.93,
+      "ebit": 25.88,
+      "ufcf": 17.57
+    },
+    {
+      "year": 2031,
+      "revenue": 169.85,
+      "ebitda": 31.42,
+      "ebit": 27.18,
+      "ufcf": 18.62
+    }
+  ],
+  "dcf_sensitivity": {
+    "g=2.0%": {
+      "9.7%": 219.9,
+      "10.2%": 206.3,
+      "10.7%": 194.3,
+      "11.2%": 183.7,
+      "11.7%": 174.1
+    },
+    "g=2.5%": {
+      "9.7%": 231.6,
+      "10.2%": 216.4,
+      "10.7%": 203.1,
+      "11.2%": 191.3,
+      "11.7%": 180.9
+    },
+    "g=3.0%": {
+      "9.7%": 245.1,
+      "10.2%": 227.9,
+      "10.7%": 213.0,
+      "11.2%": 200.0,
+      "11.7%": 188.4
+    }
+  },
+  "note": "Fictional company; peer and precedent multiples are illustrative, not quoted market data."
+}

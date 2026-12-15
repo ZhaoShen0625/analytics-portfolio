@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-33 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+34 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -30,6 +30,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Investment, valuation and real assets
 | Project | Data | Key result |
 |---|---|---|
+| [Mid-Market M&A Valuation: Fernhill](mid-market-ma-valuation) | Case study | QoE cuts EBITDA from £22.4m to £21.3m; DCF, comps, precedents and LBO give a £225–250m range (10.6–11.7x); formula-driven Excel model |
 | [North Sea Asset DCF](north-sea-asset-dcf) | Case study | NPV10 $151m, IRR 21.2%; max bid $117m at a 12% hurdle |
 | [London Office Investment Model](cre-office-investment-model) | Case study | 7.5% levered IRR; 10% needs ~50bp yield compression or a 6% lower price |
 | [Portfolio and Fund Analytics](fund-analytics) | Simulated | Active fund IR only 0.08; low-vol fund captures 75% of falls |
