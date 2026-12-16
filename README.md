@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-34 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+36 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -31,6 +31,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | Project | Data | Key result |
 |---|---|---|
 | [Mid-Market M&A Valuation: Fernhill](mid-market-ma-valuation) | Case study | QoE cuts EBITDA from £22.4m to £21.3m; DCF, comps, precedents and LBO give a £225–250m range (10.6–11.7x); formula-driven Excel model |
+| [Music Publishing Catalogue Valuation](music-catalogue-valuation) | Case study | Statement checks, age-band decay curves and a work-level DCF value the catalogue at £35.7m vs a £59.1m ask (5.0% IRR); bid £32.9m plus an earn-out for a viral spike |
 | [North Sea Asset DCF](north-sea-asset-dcf) | Case study | NPV10 $151m, IRR 21.2%; max bid $117m at a 12% hurdle |
 | [London Office Investment Model](cre-office-investment-model) | Case study | 7.5% levered IRR; 10% needs ~50bp yield compression or a 6% lower price |
 | [Portfolio and Fund Analytics](fund-analytics) | Simulated | Active fund IR only 0.08; low-vol fund captures 75% of falls |
@@ -48,6 +49,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Department Cost Budget and Q3 Reforecast](event-cost-budget-reforecast) | Case study | Costs look on budget only because a cancelled event and deferred marketing offset £6.9m of overspend; reforecast lands £3.7m over; formula-driven Excel pack |
 | [KPI and Forecasting Dashboard](kpi-and-forecasting-dashboard) | UCI Online Retail (real) | 27.5% of rows cleaned; 6 anomalies flagged; weekly WAPE 13% |
 | [Recurring Revenue and Cohort Retention](recurring-revenue-cohorts) | UCI Online Retail (real) | 129% NRR hid 37% customer churn; top 1% = 29% of revenue |
 | [B2B Partner Funnel and CRM Analytics](b2b-partner-funnel-analytics) | Simulated | Partners: 27% of leads, 58% of ARR; 7 dormant partners; historical conversion cuts forecast error from 96% to 29% |

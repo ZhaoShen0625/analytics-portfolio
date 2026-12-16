@@ -1,8 +1,10 @@
-import sys
+import importlib.util
 from pathlib import Path
 import pytest
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "mid-market-ma-valuation"))
-import analysis as a  # noqa: E402
+
+_p = Path(__file__).resolve().parents[1] / "mid-market-ma-valuation" / "analysis.py"
+_s = importlib.util.spec_from_file_location("ma_val", _p)
+a = importlib.util.module_from_spec(_s); _s.loader.exec_module(a)
 
 
 def test_qoe_and_bridge():

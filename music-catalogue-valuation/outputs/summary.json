@@ -1,0 +1,59 @@
+{
+  "title": "Music Publishing Catalogue Valuation and Deal Structure",
+  "headline": "Catalogue worth \u00a335.7m (9.7x reported LTM NPS) vs \u00a359.1m asked at 16x, which returns only 5.0%; bid \u00a332.9m upfront plus a \u00a32.8m earn-out.",
+  "metrics": {
+    "raw_lines": 23847.0,
+    "duplicate_lines": 351.0,
+    "unmatched_lines": 456.0,
+    "unmatched_value": 205440.49825,
+    "works": 160.0,
+    "ltm_nps_reported": 3695521.9208,
+    "ltm_overstatement": 0.11301,
+    "run_rate_nps": 3320292.53843,
+    "viral_streaming_last6m": 466635.16893,
+    "decay_0-2 yrs": 0.20216,
+    "decay_3-5 yrs": 0.0922,
+    "decay_6-10 yrs": 0.05671,
+    "decay_11+ yrs": 0.02835,
+    "dcf_value": 35667806.57919,
+    "implied_multiple_of_ltm": 9.65163,
+    "implied_multiple_of_run_rate": 10.74237,
+    "ask": 59128350.73286,
+    "irr_at_ask": 0.05,
+    "irr_at_value": 0.085,
+    "top10_share_of_value": 0.3039,
+    "bid_low": 32944930.91969,
+    "upfront_offer": 32900000.0,
+    "earnout": 2800000.0,
+    "advance_expected_recoup_share": 0.89084,
+    "advance_base_recoup_months": 66.0
+  },
+  "public_data_sources": {},
+  "decay_by_age_band": {
+    "0-2 yrs": 0.202,
+    "3-5 yrs": 0.092,
+    "6-10 yrs": 0.057,
+    "11+ yrs": 0.028
+  },
+  "signing_advance": [
+    {
+      "annual_income": 180000,
+      "prob": 0.25,
+      "recoup_months": 33.0,
+      "recouped_share": 1.0
+    },
+    {
+      "annual_income": 110000,
+      "prob": 0.5,
+      "recoup_months": 66.0,
+      "recouped_share": 1.0
+    },
+    {
+      "annual_income": 50000,
+      "prob": 0.25,
+      "recoup_months": NaN,
+      "recouped_share": 0.5633551552666219
+    }
+  ],
+  "note": "Fictional catalogue, simulated royalty statements."
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Department Cost Budget, Variance Reporting and Q3 Reforecast",
+  "headline": "YTD costs look on budget (\u00a3+0.0m) only because a cancelled event (\u00a3-5.1m) and deferred marketing (\u00a3-1.8m) offset \u00a36.9m of underlying overspend; FY outturn \u00a3172.9m, \u00a3+3.7m vs \u00a3169.2m budget.",
+  "metrics": {
+    "fy_budget": 169.2,
+    "ytd_budget": 131.95,
+    "ytd_actual": 131.98638,
+    "ytd_variance": 0.03638,
+    "ytd_variance_pct": 0.00028,
+    "ytd_volume": -5.05,
+    "ytd_fx": 1.94403,
+    "ytd_price": 3.36,
+    "ytd_timing": -1.8,
+    "ytd_one_off": 1.9,
+    "ytd_other": -0.31765,
+    "ytd_underlying_overspend": 6.88638,
+    "red_departments": 2.0,
+    "fy_outturn": 172.89817,
+    "fy_variance": 3.69817,
+    "fy_variance_pct": 0.02186,
+    "fy_volume": -5.05,
+    "fy_fx": 2.60582,
+    "fy_price": 4.56,
+    "fy_timing": 0.0,
+    "fy_one_off": 1.9,
+    "fy_other": -0.31765,
+    "q4_fx_cost_avoidable_by_hedge": 0.66179,
+    "logistics_fy_variance": 2.96947
+  },
+  "public_data_sources": {},
+  "full_year": [
+    {
+      "dept": "Event Operations",
+      "budget": 33.0,
+      "outturn": 32.462,
+      "variance": -0.538
+    },
+    {
+      "dept": "Logistics & Freight",
+      "budget": 42.0,
+      "outturn": 44.969,
+      "variance": 2.969
+    },
+    {
+      "dept": "TV Production",
+      "budget": 30.0,
+      "outturn": 31.232,
+      "variance": 1.232
+    },
+    {
+      "dept": "Broadcast Technology",
+      "budget": 15.6,
+      "outturn": 15.427,
+      "variance": -0.173
+    },
+    {
+      "dept": "Marketing",
+      "budget": 10.8,
+      "outturn": 10.538,
+      "variance": -0.262
+    },
+    {
+      "dept": "Hospitality",
+      "budget": 21.6,
+      "outturn": 22.182,
+      "variance": 0.582
+    },
+    {
+      "dept": "Licensing & Commercial",
+      "budget": 5.4,
+      "outturn": 5.327,
+      "variance": -0.073
+    },
+    {
+      "dept": "Corporate & IT",
+      "budget": 10.8,
+      "outturn": 10.761,
+      "variance": -0.039
+    }
+  ],
+  "note": "Fictional company and simulated data."
+}
