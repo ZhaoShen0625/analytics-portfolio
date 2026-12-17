@@ -1,0 +1,17 @@
+model,test,failing_rows
+stg_bookings,unique(booking_id),0
+stg_bookings,not_null(booking_id),0
+stg_bookings,not_null(customer_id),0
+stg_bookings,not_null(market),0
+stg_bookings,not_null(currency),0
+stg_bookings,not_null(gross_amount_local),0
+stg_bookings,accepted_values(currency),0
+stg_bookings,accepted_values(market),0
+stg_bookings,expression_is_true((market = 'UK') = (currency = 'GBP')),0
+stg_bookings,relationships(customer_id -> stg_customers.customer_id),0
+fct_bookings,unique(booking_id),0
+fct_bookings,not_null(gtv_gbp),0
+fct_bookings,not_null(rate_to_gbp),0
+fct_bookings,positive(gtv_gbp),0
+dim_customers,unique(customer_id),0
+dim_customers,accepted_values(segment),0

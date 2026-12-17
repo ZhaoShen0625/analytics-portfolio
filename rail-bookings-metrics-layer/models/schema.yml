@@ -1,0 +1,15 @@
+# dbt-style data tests, run by analysis.py after the models are built.
+models:
+  stg_bookings:
+    unique: [booking_id]
+    not_null: [booking_id, customer_id, market, currency, gross_amount_local]
+    accepted_values: {currency: [GBP, EUR], market: [UK, FR, IT, ES, DE]}
+    relationships: {customer_id: stg_customers.customer_id}
+    expression_is_true: ["(market = 'UK') = (currency = 'GBP')"]
+  fct_bookings:
+    unique: [booking_id]
+    not_null: [gtv_gbp, rate_to_gbp]
+    positive: [gtv_gbp]
+  dim_customers:
+    unique: [customer_id]
+    accepted_values: {segment: [Frequent, Repeat leisure, One-off, No booking]}

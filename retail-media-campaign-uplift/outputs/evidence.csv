@@ -1,0 +1,8 @@
+measure,uplift_pct,ci_low,ci_high,stores
+Naive: campaign weeks vs pre-period (test stores),21.74,,,
+Naive: test stores vs all other stores,108.2,,,
+"Matched controls, difference-in-differences",8.85,7.65,10.01,
+  stores where screens played >= 80%,9.73,8.58,10.97,97.0
+  stores where screens played < 80%,3.83,0.54,6.94,16.0
+Other brands in the category (halo / cannibalisation),-1.25,-1.86,-0.65,
+Placebo test on pre-period weeks,-0.63,,,

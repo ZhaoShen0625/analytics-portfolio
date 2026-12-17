@@ -1,0 +1,17 @@
+# Metric definitions used by every chart, so each number has one meaning.
+metrics:
+  gtv_gbp:
+    label: Gross ticket value (GBP)
+    definition: Sum of booking value at the time of booking, converted at the booking month's average FX rate. Excludes test accounts and resent duplicates.
+  net_gtv_gbp:
+    label: Net ticket value (GBP)
+    definition: GTV less refunds, with each refund attributed to the month of the original booking.
+  active_customers:
+    label: Active customers
+    definition: Distinct customers with at least one booking in the period.
+  retention_m:
+    label: Month-m retention
+    definition: Share of a sign-up cohort that books in month m after sign-up (month 0 = sign-up month).
+  constant_currency_growth:
+    label: Constant-currency growth
+    definition: Year-on-year GTV growth with this year's local-currency value converted at last year's FX rates.

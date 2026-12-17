@@ -1,0 +1,82 @@
+sku,erp_on_hand,tpl_on_hand,diff,receipts_pending,returns_pending,unexplained,unexplained_value,cause,action
+LEG001-NVY-XL,7,10,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+LEG001-SGE-L,43,55,12,0.0,0.0,12.0,184.32,Unexplained,Escalate to warehouse: count request
+LEG002-BLK-M,152,129,-23,0.0,0.0,-23.0,-353.28,Unexplained,Escalate to warehouse: count request
+LEG002-BLK-L,66,69,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+LEG002-SGE-S,18,70,52,52.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+LEG002-SGE-L,101,123,22,22.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+LEG003-NVY-XL,30,31,1,0.0,1.0,0.0,0.0,Returns not processed,Book in ERP
+LEG003-BLK-S,115,116,1,0.0,1.0,0.0,0.0,Returns not processed,Book in ERP
+LEG004-MCH-S,57,74,17,17.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+LEG004-MCH-M,299,282,-17,0.0,0.0,-17.0,-261.12,Unexplained,Escalate to warehouse: count request
+LEG004-MCH-XL,22,12,-10,0.0,0.0,-10.0,-153.6,Unexplained,Escalate to warehouse: count request
+LEG005-NVY-XS,58,108,50,50.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+LEG005-NVY-XL,22,46,24,24.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+LEG005-BLK-XL,32,34,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+LEG005-MCH-XL,25,27,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+LEG006-SGE-M,37,66,29,29.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+BRA001-SGE-M,68,71,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+BRA001-SGE-L,88,0,-88,0.0,0.0,-88.0,-957.44,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+BRA001-NVY-S,56,58,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+BRA001-NVY-M,64,96,32,32.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+BRA002-NVY-M,60,75,15,15.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+BRA002-SGE-L,23,0,-23,0.0,0.0,-23.0,-250.24,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+BRA002-SGE-XL,27,55,28,28.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+BRA003-SGE-XS,60,41,-19,0.0,0.0,-19.0,-206.72,Unexplained,Escalate to warehouse: count request
+BRA003-NVY-M,19,21,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+BRA003-NVY-L,8,12,4,0.0,4.0,0.0,0.0,Returns not processed,Book in ERP
+BRA003-NVY-XL,21,19,-2,0.0,0.0,-2.0,-21.76,Unexplained,Monitor next week
+BRA004-BLK-L,89,65,-24,0.0,0.0,-24.0,-261.12,Unexplained,Escalate to warehouse: count request
+BRA004-NVY-M,145,164,19,0.0,0.0,19.0,206.72,Unexplained,Escalate to warehouse: count request
+BRA005-MCH-XS,24,26,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+BRA006-BLK-S,41,0,-41,0.0,0.0,-41.0,-446.08,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+BRA006-BLK-L,61,106,45,45.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+BRA006-MCH-XL,19,23,4,0.0,4.0,0.0,0.0,Returns not processed,Book in ERP
+BRA007-MCH-XS,42,45,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+TOP001-NVY-XS,12,15,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+TOP001-SGE-XL,48,61,13,0.0,0.0,13.0,124.8,Unexplained,Escalate to warehouse: count request
+TOP002-BLK-S,19,11,-8,0.0,0.0,-8.0,-76.8,Unexplained,Monitor next week
+TOP002-SGE-XL,8,9,1,0.0,1.0,0.0,0.0,Returns not processed,Book in ERP
+TOP003-MCH-M,33,71,38,38.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+TOP004-MCH-M,125,130,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+TOP004-NVY-L,79,80,1,0.0,1.0,0.0,0.0,Returns not processed,Book in ERP
+TOP004-NVY-XL,14,17,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+TOP005-MCH-M,159,144,-15,0.0,0.0,-15.0,-144.0,Unexplained,Escalate to warehouse: count request
+TOP005-NVY-L,28,33,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+TOP006-MCH-S,60,63,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+TOP006-MCH-M,63,68,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+TOP008-MCH-XL,9,11,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+SHO001-SGE-XL,2,4,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+SHO001-NVY-S,51,96,45,45.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO001-MCH-S,19,42,23,23.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO001-MCH-XL,44,46,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+SHO002-NVY-S,45,32,-13,0.0,0.0,-13.0,-116.48,Unexplained,Escalate to warehouse: count request
+SHO002-NVY-L,11,69,58,58.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO002-BLK-XL,18,0,-18,0.0,0.0,-18.0,-161.28,Unexplained,Escalate to warehouse: count request
+SHO002-SGE-XL,12,65,53,53.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO003-SGE-L,21,2,-19,0.0,0.0,-19.0,-170.24,Unexplained,Escalate to warehouse: count request
+SHO003-MCH-XS,28,0,-28,0.0,0.0,-28.0,-250.88,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+SHO003-MCH-L,56,84,28,28.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO003-MCH-XL,2,6,4,0.0,4.0,0.0,0.0,Returns not processed,Book in ERP
+SHO004-NVY-XS,6,37,31,31.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO004-NVY-S,42,44,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+SHO005-MCH-L,16,51,35,35.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO005-SGE-M,18,4,-14,0.0,0.0,-14.0,-125.44,Unexplained,Escalate to warehouse: count request
+SHO006-NVY-S,24,0,-24,0.0,0.0,-24.0,-215.04,Unexplained,Escalate to warehouse: count request
+SHO006-NVY-XL,16,19,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+SHO007-BLK-XS,21,26,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+SHO007-BLK-S,70,75,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+SHO007-NVY-S,41,58,17,17.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+SHO008-MCH-XL,58,61,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+JKT001-NVY-XS,22,24,2,0.0,2.0,0.0,0.0,Returns not processed,Book in ERP
+JKT001-NVY-M,24,29,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+JKT002-MCH-XS,5,8,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+JKT002-MCH-M,76,94,18,18.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+JKT002-NVY-S,47,39,-8,0.0,0.0,-8.0,-217.6,Unexplained,Monitor next week
+JKT003-BLK-XS,21,26,5,0.0,5.0,0.0,0.0,Returns not processed,Book in ERP
+JKT003-NVY-L,29,72,43,43.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+JKT004-SGE-M,53,108,55,55.0,0.0,0.0,0.0,Timing: receipt not booked,Book in ERP
+JKT005-MCH-XS,34,0,-34,0.0,0.0,-34.0,-924.8,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+JKT005-SGE-L,37,40,3,0.0,3.0,0.0,0.0,Returns not processed,Book in ERP
+JKT007-MCH-XS,44,0,-44,0.0,0.0,-44.0,-1196.8,EAN lookup failed at 3PL,"Fix EAN in 3PL file, then re-run"
+JKT008-SGE-M,35,37,2,0.0,0.0,2.0,54.4,Unexplained,Monitor next week

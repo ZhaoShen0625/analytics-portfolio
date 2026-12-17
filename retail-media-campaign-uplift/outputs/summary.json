@@ -1,0 +1,41 @@
+{
+  "title": "In-Store Retail Media Campaign Uplift",
+  "headline": "Naive reads showed +22% and +108%; matched controls give +8.8% (95% CI 7.6 to 10.0%), and only +3.8% where screens under-played",
+  "metrics": {
+    "duplicate_uploads": 60.0,
+    "missing_store_weeks": 218.0,
+    "stores_excluded": 4.0,
+    "test_stores_excluded": 1.0,
+    "refit_store_zero_weeks": 3.0,
+    "matched_pairs": 113.0,
+    "unmatched_test_stores": 6.0,
+    "controls_used": 52.0,
+    "median_match_distance": 0.16791,
+    "naive_pre_post_pct": 21.73617,
+    "naive_vs_rest_pct": 108.20369,
+    "did_uplift_pct": 8.84507,
+    "did_ci_low": 7.6489,
+    "did_ci_high": 10.0052,
+    "uplift_high_play_pct": 9.72878,
+    "uplift_low_play_pct": 3.82771,
+    "low_play_stores": 16.0,
+    "high_play_stores": 97.0,
+    "other_brands_pct": -1.24926,
+    "other_brands_inc": -74049.51553,
+    "placebo_pct": -0.62622,
+    "incremental_sales": 131853.89033,
+    "incremental_sales_high_play": 123308.93167,
+    "incremental_sales_low_play": 8544.95866,
+    "roas": 2.19756,
+    "campaign_profit": -20443.8329,
+    "category_net_incremental": 57804.3748
+  },
+  "public_data_sources": {},
+  "zero_sales_runs": {
+    "1044": [
+      15,
+      16,
+      17
+    ]
+  }
+}

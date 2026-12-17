@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rail bookings: GTV and retention dashboard (simulated data)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+ body{font-family:"Segoe UI",Arial,sans-serif;margin:0;background:#f3f5f7;color:#1d2a35}
+ header{background:#0f3d3a;color:#fff;padding:18px 28px}
+ header h1{margin:0;font-size:20px;font-weight:600} header p{margin:4px 0 0;font-size:13px;opacity:.8}
+ main{padding:20px 28px;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kpis{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+ .k{background:#fff;border-radius:6px;padding:12px 14px;border-left:4px solid #1aa38a}
+ .k b{display:block;font-size:22px} .k span{font-size:12px;color:#5b6b78}
+ .p{background:#fff;border-radius:6px;padding:14px 16px} .p h2{font-size:14px;margin:0 0 8px}
+ .p .note{font-size:12px;color:#5b6b78;margin-top:6px}
+ table{border-collapse:collapse;width:100%;font-size:13px} td,th{padding:5px 6px;text-align:right;border-bottom:1px solid #e5e9ec}
+ td:first-child,th:first-child{text-align:left}
+ .full{grid-column:1/-1}
+ @media(max-width:800px){main{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header><h1>Rail bookings: GTV and retention</h1>
+<p>Simulated data. Dec 2025 to Nov 2026 vs the prior 12 months. Every number comes from the SQL marts and the definitions in metrics.yml.</p></header>
+<main>
+ <section class="kpis" id="kpis"></section>
+ <section class="p"><h2>Monthly GTV by market (£k)</h2><canvas id="monthly"></canvas>
+  <div class="note">The July 2026 UK dip is the only market-month flagged as an anomaly (industrial action).</div></section>
+ <section class="p"><h2>Year-on-year GTV bridge, all markets (£k)</h2><canvas id="bridge"></canvas>
+  <div class="note">Volume = more bookings; mix = shift between fare types; price = fare changes within a fare type; FX = EUR/GBP rate.</div></section>
+ <section class="p"><h2>Growth by market: reported vs constant currency (%)</h2><table id="mk"></table></section>
+ <section class="p"><h2>Retention by acquisition channel (% of cohort booking in month m)</h2><canvas id="ret"></canvas></section>
+ <section class="p full"><h2>Customer segments (first 12 months after sign-up)</h2><table id="seg"></table>
+  <div class="note" id="dq"></div></section>
+</main>
+<script>
+const D=/*DATA*/null;
+const pal=["#0f3d3a","#1aa38a","#e08a2c","#5571c4","#b5487a"];
+const k=D.kpi;
+const tiles=[["£"+k.gtv_m+"m","GTV, last 12 months"],["+"+k.gtv_growth+"%","GTV growth vs prior year"],
+ ["£"+k.net_gtv_m+"m","Net GTV after refunds"],[k.bookings_k+"k","Bookings"],[k.active_k+"k","Active customers"]];
+document.getElementById("kpis").innerHTML=tiles.map(t=>`<div class="k"><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+new Chart(monthly,{type:"line",data:{labels:D.months,datasets:Object.keys(D.monthly).map((m,i)=>({label:m,data:D.monthly[m].map(v=>v/1000),borderColor:pal[i],pointRadius:0,tension:.2}))},options:{plugins:{legend:{position:"bottom"}}}});
+const steps=["volume","mix","price","fx"];let cum=D.bridge_start;const bars=[[0,D.bridge_start]];
+steps.forEach(s=>{bars.push([cum,cum+D.bridge[s]]);cum+=D.bridge[s]});bars.push([0,D.bridge_end]);
+new Chart(bridge,{type:"bar",data:{labels:["Last year","Volume","Mix","Price","FX","This year"],datasets:[{data:bars,backgroundColor:["#8a99a6","#1aa38a","#1aa38a","#1aa38a","#e08a2c","#0f3d3a"]}]},
+ options:{plugins:{legend:{display:false}},scales:{y:{min:Math.floor(D.bridge_start*0.9/100)*100}}}});
+document.getElementById("mk").innerHTML="<tr><th>Market</th><th>Bookings</th><th>GTV reported</th><th>GTV constant FX</th></tr>"+
+ D.markets.map(r=>`<tr><td>${r.market}</td><td>${r.bookings_growth_pct}</td><td>${r.growth_pct}</td><td>${r.cc_growth_pct}</td></tr>`).join("");
+new Chart(ret,{type:"line",data:{labels:[...Array(13).keys()],datasets:Object.keys(D.retention).map((c,i)=>({label:c,data:D.retention[c],borderColor:pal[i],pointRadius:2}))},
+ options:{plugins:{legend:{position:"bottom"}},scales:{y:{max:30,title:{display:true,text:"%"}},x:{title:{display:true,text:"Months since sign-up (month 0 = sign-up)"}}}}});
+document.getElementById("seg").innerHTML="<tr><th>Segment</th><th>% of customers</th><th>% of net GTV</th><th>Net GTV per customer (£)</th></tr>"+
+ D.segments.map(r=>`<tr><td>${r.segment}</td><td>${r.share_customers}</td><td>${r.share_gtv}</td><td>${r.gtv_per_customer}</td></tr>`).join("");
+document.getElementById("dq").textContent=`Data checks: ${D.tests_passed} of ${D.tests_total} dbt-style tests pass on the marts. Fixed upstream: `+
+ Object.entries(D.issues).map(([a,b])=>`${a.toLowerCase()} (${b.toLocaleString()})`).join("; ")+".";
+</script></body></html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rail bookings: GTV and retention dashboard (simulated data)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+ body{font-family:"Segoe UI",Arial,sans-serif;margin:0;background:#f3f5f7;color:#1d2a35}
+ header{background:#0f3d3a;color:#fff;padding:18px 28px}
+ header h1{margin:0;font-size:20px;font-weight:600} header p{margin:4px 0 0;font-size:13px;opacity:.8}
+ main{padding:20px 28px;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kpis{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+ .k{background:#fff;border-radius:6px;padding:12px 14px;border-left:4px solid #1aa38a}
+ .k b{display:block;font-size:22px} .k span{font-size:12px;color:#5b6b78}
+ .p{background:#fff;border-radius:6px;padding:14px 16px} .p h2{font-size:14px;margin:0 0 8px}
+ .p .note{font-size:12px;color:#5b6b78;margin-top:6px}
+ table{border-collapse:collapse;width:100%;font-size:13px} td,th{padding:5px 6px;text-align:right;border-bottom:1px solid #e5e9ec}
+ td:first-child,th:first-child{text-align:left}
+ .full{grid-column:1/-1}
+ @media(max-width:800px){main{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header><h1>Rail bookings: GTV and retention</h1>
+<p>Simulated data. Dec 2025 to Nov 2026 vs the prior 12 months. Every number comes from the SQL marts and the definitions in metrics.yml.</p></header>
+<main>
+ <section class="kpis" id="kpis"></section>
+ <section class="p"><h2>Monthly GTV by market (£k)</h2><canvas id="monthly"></canvas>
+  <div class="note">The July 2026 UK dip is the only market-month flagged as an anomaly (industrial action).</div></section>
+ <section class="p"><h2>Year-on-year GTV bridge, all markets (£k)</h2><canvas id="bridge"></canvas>
+  <div class="note">Volume = more bookings; mix = shift between fare types; price = fare changes within a fare type; FX = EUR/GBP rate.</div></section>
+ <section class="p"><h2>Growth by market: reported vs constant currency (%)</h2><table id="mk"></table></section>
+ <section class="p"><h2>Retention by acquisition channel (% of cohort booking in month m)</h2><canvas id="ret"></canvas></section>
+ <section class="p full"><h2>Customer segments (first 12 months after sign-up)</h2><table id="seg"></table>
+  <div class="note" id="dq"></div></section>
+</main>
+<script>
+const D={"kpi": {"gtv_m": 5.22, "gtv_growth": 31.4, "net_gtv_m": 4.99, "bookings_k": 239.8, "active_k": 24.9, "refund_rate": 4.6}, "months": ["2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "monthly": {"UK": [151963.9, 148116.0, 156671.6, 154151.9, 161053.9, 163942.4, 170277.7, 169342.9, 165536.6, 175794.8, 176789.9, 185647.9, 192280.6, 198630.8, 203396.5, 207297.5, 209690.2, 215892.4, 213362.5, 165675.7, 224524.0, 226630.4, 232084.4, 233556.4], "FR": [43070.4, 45801.1, 48017.2, 45493.3, 43847.9, 46203.5, 44836.5, 49817.1, 46952.5, 49986.7, 53369.3, 53919.7, 55284.3, 53425.1, 54775.9, 55651.8, 57722.2, 59574.8, 62477.2, 64176.1, 60874.7, 63724.0, 65306.3, 62631.7], "IT": [45186.3, 47444.3, 49049.9, 47950.5, 52084.8, 49228.2, 50263.0, 53024.1, 53275.7, 52607.0, 55835.4, 58607.5, 68527.0, 73016.6, 66561.0, 66278.8, 72288.2, 75742.7, 70698.6, 72391.6, 74239.8, 78765.3, 80550.1, 76218.3], "ES": [36978.0, 37902.0, 38361.9, 40110.3, 42169.6, 40402.1, 41021.0, 45163.6, 43380.9, 47037.7, 43707.3, 44046.4, 52835.8, 57126.9, 55572.7, 58328.4, 56181.2, 60270.1, 60456.3, 60823.1, 57846.5, 59230.1, 61432.0, 66518.9], "DE": [22985.9, 24382.5, 25144.9, 23328.9, 25241.1, 25426.3, 25805.7, 28289.8, 26223.3, 27668.4, 29428.0, 25553.7, 30761.4, 31590.4, 29757.2, 31371.6, 32610.4, 33234.0, 35243.4, 35123.0, 34253.8, 34606.1, 37240.2, 38568.2]}, "bridge": {"volume": 890.7, "mix": 153.0, "price": 128.6, "fx": 77.7}, "bridge_start": 3974.9, "bridge_end": 5224.9, "retention": {"Organic": [91.8, 22.4, 20.6, 20.8, 19.8, 19.0, 19.2, 18.1, 18.2, 17.0, 17.9, 16.2, 15.9], "Paid search": [91.5, 16.6, 16.5, 15.4, 15.3, 13.7, 14.5, 13.8, 13.3, 14.0, 11.8, 11.8, 11.0], "App store": [91.6, 23.3, 22.0, 23.1, 22.2, 20.3, 21.4, 19.3, 18.3, 19.3, 19.5, 17.6, 17.5], "Partner": [92.2, 18.8, 18.9, 17.1, 18.9, 17.8, 18.0, 16.0, 16.7, 15.6, 15.4, 14.1, 15.1]}, "markets": [{"market": "UK", "growth_pct": 27.5, "cc_growth_pct": 27.5, "bookings_growth_pct": 22.7}, {"market": "FR", "growth_pct": 25.3, "cc_growth_pct": 21.6, "bookings_growth_pct": 19.6}, {"market": "IT", "growth_pct": 42.4, "cc_growth_pct": 38.3, "bookings_growth_pct": 22.4}, {"market": "ES", "growth_pct": 41.2, "cc_growth_pct": 37.2, "bookings_growth_pct": 22.5}, {"market": "DE", "growth_pct": 30.7, "cc_growth_pct": 26.9, "bookings_growth_pct": 25.9}], "segments": [{"segment": "Frequent", "share_customers": 11.3, "share_gtv": 58.7, "gtv_per_customer": 973.4}, {"segment": "Repeat leisure", "share_customers": 39.5, "share_gtv": 33.3, "gtv_per_customer": 158.3}, {"segment": "One-off", "share_customers": 45.6, "share_gtv": 8.0, "gtv_per_customer": 32.8}, {"segment": "No booking", "share_customers": 3.6, "share_gtv": 0.0, "gtv_per_customer": 0.0}], "issues": {"Resent duplicate booking rows": 4377, "Bookings by test accounts": 1860, "Bookings with no market": 2652, "Non-standard currency codes": 4519, "Missing market that cannot be inferred (held for review)": 41, "Refund rows mixed into bookings feed": 19609}, "tests_passed": 16, "tests_total": 16};
+const pal=["#0f3d3a","#1aa38a","#e08a2c","#5571c4","#b5487a"];
+const k=D.kpi;
+const tiles=[["£"+k.gtv_m+"m","GTV, last 12 months"],["+"+k.gtv_growth+"%","GTV growth vs prior year"],
+ ["£"+k.net_gtv_m+"m","Net GTV after refunds"],[k.bookings_k+"k","Bookings"],[k.active_k+"k","Active customers"]];
+document.getElementById("kpis").innerHTML=tiles.map(t=>`<div class="k"><b>${t[0]}</b><span>${t[1]}</span></div>`).join("");
+new Chart(monthly,{type:"line",data:{labels:D.months,datasets:Object.keys(D.monthly).map((m,i)=>({label:m,data:D.monthly[m].map(v=>v/1000),borderColor:pal[i],pointRadius:0,tension:.2}))},options:{plugins:{legend:{position:"bottom"}}}});
+const steps=["volume","mix","price","fx"];let cum=D.bridge_start;const bars=[[0,D.bridge_start]];
+steps.forEach(s=>{bars.push([cum,cum+D.bridge[s]]);cum+=D.bridge[s]});bars.push([0,D.bridge_end]);
+new Chart(bridge,{type:"bar",data:{labels:["Last year","Volume","Mix","Price","FX","This year"],datasets:[{data:bars,backgroundColor:["#8a99a6","#1aa38a","#1aa38a","#1aa38a","#e08a2c","#0f3d3a"]}]},
+ options:{plugins:{legend:{display:false}},scales:{y:{min:Math.floor(D.bridge_start*0.9/100)*100}}}});
+document.getElementById("mk").innerHTML="<tr><th>Market</th><th>Bookings</th><th>GTV reported</th><th>GTV constant FX</th></tr>"+
+ D.markets.map(r=>`<tr><td>${r.market}</td><td>${r.bookings_growth_pct}</td><td>${r.growth_pct}</td><td>${r.cc_growth_pct}</td></tr>`).join("");
+new Chart(ret,{type:"line",data:{labels:[...Array(13).keys()],datasets:Object.keys(D.retention).map((c,i)=>({label:c,data:D.retention[c],borderColor:pal[i],pointRadius:2}))},
+ options:{plugins:{legend:{position:"bottom"}},scales:{y:{max:30,title:{display:true,text:"%"}},x:{title:{display:true,text:"Months since sign-up (month 0 = sign-up)"}}}}});
+document.getElementById("seg").innerHTML="<tr><th>Segment</th><th>% of customers</th><th>% of net GTV</th><th>Net GTV per customer (£)</th></tr>"+
+ D.segments.map(r=>`<tr><td>${r.segment}</td><td>${r.share_customers}</td><td>${r.share_gtv}</td><td>${r.gtv_per_customer}</td></tr>`).join("");
+document.getElementById("dq").textContent=`Data checks: ${D.tests_passed} of ${D.tests_total} dbt-style tests pass on the marts. Fixed upstream: `+
+ Object.entries(D.issues).map(([a,b])=>`${a.toLowerCase()} (${b.toLocaleString()})`).join("; ")+".";
+</script></body></html>

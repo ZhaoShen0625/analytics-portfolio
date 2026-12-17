@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-36 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+39 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -40,6 +40,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Operations, controls and compliance
 | Project | Data | Key result |
 |---|---|---|
+| [Merchandising Stock Reconciliation and Sell-Through](merch-stock-reconciliation) | Simulated | 81 of 525 SKUs disagree; 70% are timing or returns, 6 are EAN errors, 14 lines escalated; formula-driven Excel workbook and SOP |
 | [Reconciliation and Control Testing](reconciliation-and-controls) | Simulated | All 198 breaks found, 99.5% classified correctly; 25/25 control test |
 | [Business Energy Quote Builder and Meter Data Checks](business-energy-quote-builder) | Case study | Checks caught 100% of bad half-hours; one agent caused 54%; flat rate under-priced 19 of 40 sites |
 | [Trade Data Quality Rules in SQL](trade-data-quality-sql) | Simulated | 100% recall, 85% precision; one feed caused half the issues |
@@ -49,6 +50,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Rail Bookings Metrics Layer and GTV Dashboard](rail-bookings-metrics-layer) | Simulated | dbt-style SQL models with 16 data tests; GTV +31.4%: 71% volume, 12% fare mix, 6% FX; app-store customers retain 17.5% at month 12 vs 11.0% from paid search |
+| [In-Store Retail Media Campaign Uplift](retail-media-campaign-uplift) | Simulated | Naive reads showed +22% and +108%; matched controls give +8.8% (CI 7.6–10.0%); stores with under-playing screens gained only +3.8% |
 | [Department Cost Budget and Q3 Reforecast](event-cost-budget-reforecast) | Case study | Costs look on budget only because a cancelled event and deferred marketing offset £6.9m of overspend; reforecast lands £3.7m over; formula-driven Excel pack |
 | [KPI and Forecasting Dashboard](kpi-and-forecasting-dashboard) | UCI Online Retail (real) | 27.5% of rows cleaned; 6 anomalies flagged; weekly WAPE 13% |
 | [Recurring Revenue and Cohort Retention](recurring-revenue-cohorts) | UCI Online Retail (real) | 129% NRR hid 37% customer churn; top 1% = 29% of revenue |

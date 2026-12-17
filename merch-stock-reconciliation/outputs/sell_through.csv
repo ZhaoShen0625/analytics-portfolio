@@ -1,0 +1,16 @@
+style,category,bought,sold,on_hand,sell_through_pct,weeks_cover,flag
+LEG007,Leggings,438,438,0,100.0,0.0,Fast: reorder / protect sizes
+TOP006,Tops,427,427,0,100.0,0.0,Fast: reorder / protect sizes
+BRA007,Sports bras,438,299,139,68.3,3.7,On track
+BRA006,Sports bras,429,236,193,55.0,6.5,On track
+SHO008,Shorts,450,231,219,51.3,7.6,On track
+LEG006,Leggings,434,170,264,39.2,12.4,On track
+SHO006,Shorts,430,163,267,37.9,13.1,On track
+BRA008,Sports bras,440,154,286,35.0,14.9,On track
+JKT006,Outerwear,455,155,300,34.1,15.5,On track
+TOP008,Tops,446,122,324,27.4,21.2,On track
+SHO007,Shorts,431,99,332,23.0,26.8,Slow: review markdown
+JKT007,Outerwear,438,99,339,22.6,27.4,Slow: review markdown
+TOP007,Tops,442,89,353,20.1,31.7,Slow: review markdown
+LEG008,Leggings,450,89,361,19.8,32.4,Slow: review markdown
+JKT008,Outerwear,445,47,398,10.6,67.7,Slow: review markdown

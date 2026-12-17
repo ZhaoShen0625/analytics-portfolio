@@ -1,0 +1,132 @@
+{
+  "title": "Rail Bookings Metrics Layer and GTV Dashboard",
+  "headline": "GTV grew 31.4%; in EU markets 11% of growth was FX (constant-currency 31.5% vs 35.4% reported)",
+  "metrics": {
+    "raw_booking_rows": 442061.0,
+    "clean_bookings": 435798.0,
+    "issue_Resent duplicate booking rows": 4377.0,
+    "issue_Bookings by test accounts": 1860.0,
+    "issue_Bookings with no market": 2652.0,
+    "issue_Non-standard currency codes": 4519.0,
+    "issue_Missing market that cannot be inferred (held for review)": 41.0,
+    "issue_Refund rows mixed into bookings feed": 19609.0,
+    "tests_total": 16.0,
+    "tests_failing": 0.0,
+    "gtv_curr_m": 5.22,
+    "gtv_growth_pct": 31.4,
+    "eu_growth_pct": 35.38992,
+    "eu_cc_growth_pct": 31.49532,
+    "eu_fx_share_of_growth_pct": 11.00483,
+    "it_es_mix_k": 149.43031,
+    "it_es_mix_share_of_growth_pct": 31.99365,
+    "uk_growth_pct": 27.47105,
+    "uk_bookings_growth_pct": 22.67326,
+    "uk_price_k": 92.55069,
+    "strike_month_uk_yoy_pct": -6.94037,
+    "strike_month_uk_median_yoy_pct": 25.09504,
+    "strike_z": -5.64416,
+    "n_flags": 1.0,
+    "m3_ret_paid_pct": 15.4417,
+    "m3_ret_app_pct": 23.14095,
+    "m12_ret_paid_pct": 10.9894,
+    "m12_ret_app_pct": 17.53607,
+    "frequent_share_customers_pct": 11.32113,
+    "frequent_share_gtv_pct": 58.71818,
+    "frequent_vs_oneoff_value_x": 29.71049
+  },
+  "public_data_sources": {},
+  "model_build_order": [
+    "stg_bookings",
+    "stg_bookings_quarantine",
+    "stg_customers",
+    "stg_fx_rates",
+    "stg_refunds",
+    "int_bookings_gbp",
+    "fct_bookings",
+    "dim_customers",
+    "mart_market_month",
+    "mart_cohort_retention"
+  ],
+  "data_tests": [
+    {
+      "model": "stg_bookings",
+      "test": "unique(booking_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "not_null(booking_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "not_null(customer_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "not_null(market)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "not_null(currency)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "not_null(gross_amount_local)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "accepted_values(currency)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "accepted_values(market)",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "expression_is_true((market = 'UK') = (currency = 'GBP'))",
+      "failing_rows": 0
+    },
+    {
+      "model": "stg_bookings",
+      "test": "relationships(customer_id -> stg_customers.customer_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "fct_bookings",
+      "test": "unique(booking_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "fct_bookings",
+      "test": "not_null(gtv_gbp)",
+      "failing_rows": 0
+    },
+    {
+      "model": "fct_bookings",
+      "test": "not_null(rate_to_gbp)",
+      "failing_rows": 0
+    },
+    {
+      "model": "fct_bookings",
+      "test": "positive(gtv_gbp)",
+      "failing_rows": 0
+    },
+    {
+      "model": "dim_customers",
+      "test": "unique(customer_id)",
+      "failing_rows": 0
+    },
+    {
+      "model": "dim_customers",
+      "test": "accepted_values(segment)",
+      "failing_rows": 0
+    }
+  ]
+}
