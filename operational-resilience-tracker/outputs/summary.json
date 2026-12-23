@@ -1,0 +1,28 @@
+{
+  "title": "Operational Resilience Tracker",
+  "headline": "Recovery gaps and action tracking",
+  "metrics": {
+    "activities": 16.0,
+    "dependencies": 21.0,
+    "gaps_on_paper": 0.0,
+    "gaps_in_test": 4.0,
+    "gap_activities": [
+      "Publish breaking news",
+      "Website and app availability",
+      "Subscriber sign-in",
+      "Journalist travel safety"
+    ],
+    "constraints": {
+      "Identity": 3,
+      "Telephony": 1
+    },
+    "gaps_after_fixing_identity_and_telephony": 1.0,
+    "actions": 46.0,
+    "open": 29.0,
+    "overdue": 7.0,
+    "escalate": 4.0,
+    "overdue_share_top_owner_pct": 42.85714,
+    "top_overdue_owner": "HR"
+  },
+  "public_data_sources": {}
+}

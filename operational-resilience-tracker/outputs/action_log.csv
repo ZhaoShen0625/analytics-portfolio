@@ -1,0 +1,47 @@
+action_id,owner,priority,due,source,status,days_overdue,escalate
+A101,Operations,Low,2027-02-16,Risk review,Open,0,False
+A102,HR,Low,2026-10-26,Audit,Closed,0,False
+A103,HR,Low,2026-11-03,Exercise,Open,45,True
+A104,Facilities,Medium,2026-11-04,Risk review,Closed,0,False
+A105,Technology,Medium,2026-11-23,Incident,Open,25,False
+A106,Finance,Low,2027-02-18,Incident,Open,0,False
+A107,Newsroom,High,2026-11-30,Risk review,Closed,0,False
+A108,Newsroom,Medium,2027-01-08,Exercise,Open,0,False
+A109,Finance,Medium,2026-10-20,Audit,Closed,0,False
+A110,Newsroom,Medium,2027-02-02,Audit,Open,0,False
+A111,HR,Low,2027-01-02,Audit,Open,0,False
+A112,HR,High,2027-01-08,Risk review,Open,0,False
+A113,HR,High,2027-02-24,Risk review,Open,0,False
+A114,HR,High,2027-01-04,Incident,Open,0,False
+A115,Newsroom,Low,2026-10-28,Exercise,Open,51,True
+A116,HR,High,2027-02-03,Exercise,Open,0,False
+A117,Technology,High,2027-01-01,Incident,Closed,0,False
+A118,Technology,Medium,2027-01-11,Risk review,Open,0,False
+A119,Newsroom,Medium,2026-10-25,Audit,Open,54,True
+A120,Operations,Low,2026-12-26,Audit,Open,0,False
+A121,Newsroom,High,2027-02-15,Risk review,Closed,0,False
+A122,Operations,Low,2027-01-02,Exercise,Open,0,False
+A123,HR,Low,2026-12-13,Risk review,Closed,0,False
+A124,Technology,Medium,2027-01-03,Exercise,Closed,0,False
+A125,Newsroom,High,2026-10-24,Risk review,Closed,0,False
+A126,Technology,Medium,2026-12-04,Exercise,Closed,0,False
+A127,Technology,Medium,2027-02-11,Risk review,Open,0,False
+A128,Newsroom,High,2027-01-17,Audit,Closed,0,False
+A129,Facilities,High,2026-11-25,Audit,Closed,0,False
+A130,HR,Low,2026-12-12,Audit,Closed,0,False
+A131,Operations,Medium,2026-10-28,Risk review,Open,51,True
+A132,Newsroom,Low,2027-01-15,Audit,Open,0,False
+A133,HR,High,2027-02-02,Exercise,Closed,0,False
+A134,Facilities,Medium,2026-12-23,Incident,Open,0,False
+A135,HR,High,2027-01-12,Audit,Open,0,False
+A136,Newsroom,High,2027-01-28,Incident,Open,0,False
+A137,HR,High,2027-02-03,Exercise,Closed,0,False
+A138,Facilities,Low,2027-01-20,Audit,Open,0,False
+A139,Finance,Medium,2027-01-21,Exercise,Open,0,False
+A140,Newsroom,Medium,2026-10-24,Audit,Closed,0,False
+A141,HR,Medium,2026-12-02,Audit,Open,16,False
+A142,Facilities,Medium,2027-02-01,Audit,Open,0,False
+A143,Operations,Medium,2027-02-01,Risk review,Open,0,False
+A144,Newsroom,Medium,2027-02-17,Audit,Open,0,False
+A145,HR,High,2026-11-28,Audit,Closed,0,False
+A146,HR,Medium,2026-12-02,Risk review,Open,16,False

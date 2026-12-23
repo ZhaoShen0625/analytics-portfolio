@@ -1,0 +1,25 @@
+{
+  "title": "Freight Quoting and Invoice Audit",
+  "headline": "Margin policy and carrier invoice checks",
+  "metrics": {
+    "bookings": 900.0,
+    "invoices": 914.0,
+    "quotes_below_policy": 152.0,
+    "below_policy_weight_basis": 71.0,
+    "below_policy_discount": 81.0,
+    "margin_shortfall_gbp": 17564.81541,
+    "weight_basis_shortfall_gbp": 14145.9351,
+    "invoices_held": 64.0,
+    "duplicates": 14.0,
+    "overbilled_gbp": 14624.64,
+    "invoice_total_gbp": 560270.4,
+    "errors_in_data": 57.0,
+    "errors_found": 50.0,
+    "false_holds": 0.0,
+    "carrier_d_held_pct": 17.87709,
+    "carrier_d_share_over_pct": 37.95806,
+    "carrier_d_share_invoices_pct": 19.58425,
+    "others_held_pct": 4.35374
+  },
+  "public_data_sources": {}
+}

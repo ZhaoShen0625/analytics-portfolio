@@ -1,0 +1,17 @@
+activity,team,tolerable_h,plan_h,tested_h,constraint,on_paper,in_test
+Publish breaking news,Newsroom,1,1.0,3.0,Identity,Met,Gap
+Website and app availability,Technology,1,1.0,3.0,Identity,Met,Gap
+Print edition production,Production,4,4.0,3.5,Print partner,Met,Met
+Market data pages,Product,2,2.0,1.6,Market data feed,Met,Met
+Subscriber sign-in,Technology,2,1.0,3.0,Identity,Met,Gap
+Subscription payments,Finance,8,8.0,7.0,Billing,Met,Met
+Customer support,Customer care,8,4.0,6.0,Telephony,Met,Met
+Advertising delivery,Commercial,8,6.0,5.0,Ad server,Met,Met
+Payroll,Finance,48,24.0,24.0,Bank portal,Met,Met
+Journalist travel safety,Operations,4,4.0,6.0,Telephony,Met,Gap
+Live events,Events,24,24.0,20.0,Venue,Met,Met
+Newsletter sending,Product,12,6.0,6.0,Email platform,Met,Met
+Syndication feeds,Commercial,12,1.0,1.5,CMS,Met,Met
+Office access and security,Facilities,12,8.0,9.0,Access control,Met,Met
+Supplier payments,Finance,72,24.0,24.0,Bank portal,Met,Met
+Data and analytics,Data,48,24.0,30.0,Data warehouse,Met,Met

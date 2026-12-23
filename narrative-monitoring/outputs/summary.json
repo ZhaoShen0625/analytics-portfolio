@@ -1,0 +1,22 @@
+{
+  "title": "Narrative Monitoring",
+  "headline": "Coordinated posting and coding reliability",
+  "metrics": {
+    "posts": 8353.0,
+    "accounts": 3011.0,
+    "flagged_posts": 497.0,
+    "flagged_accounts": 91.0,
+    "precision_pct": 98.39034,
+    "recall_pct": 100.0,
+    "simple_precision_pct": 64.32432,
+    "simple_recall_pct": 97.34151,
+    "flagged_share_posts_pct": 5.94996,
+    "flagged_share_accounts_pct": 3.02225,
+    "cost_share_all_pct": 31.74907,
+    "cost_share_organic_pct": 30.19348,
+    "kappa_first": 0.73386,
+    "kappa_revised": 0.83859,
+    "coded_sample": 400.0
+  },
+  "public_data_sources": {}
+}

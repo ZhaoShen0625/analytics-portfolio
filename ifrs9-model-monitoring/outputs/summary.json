@@ -1,0 +1,33 @@
+{
+  "title": "IFRS 9 Model Monitoring",
+  "headline": "PD, LGD and ECL monitoring for a secured property book",
+  "metrics": {
+    "loans": 24000.0,
+    "quarters": 8.0,
+    "ledger_breaks": 37.0,
+    "ledger_match_pct": 98.77158,
+    "gini_first3_pct": 46.38536,
+    "gini_q8_pct": 40.96499,
+    "psi_q8": 0.66451,
+    "mean_pd_q8_pct": 4.55328,
+    "default_rate_q8_pct": 6.4077,
+    "first_red_quarter": 7.0,
+    "btl_pd_pct": 4.27911,
+    "btl_dr_pct": 6.82739,
+    "owner_pd_pct": 3.45078,
+    "owner_dr_pct": 3.07346,
+    "london_lgd_model_pct": 7.31594,
+    "london_lgd_realised_pct": 14.15756,
+    "other_lgd_model_pct": 7.10367,
+    "other_lgd_realised_pct": 3.954,
+    "defect_loans": 79.0,
+    "defect_all_stage2": 1.0,
+    "defect_ecl_gbp": 198628.09029,
+    "book_gbp_m": 553.54326,
+    "ecl_prod_gbp_k": 1898.58788,
+    "ecl_ref_gbp_k": 2097.21597,
+    "ecl_recal_gbp_k": 2237.50908,
+    "recal_mean_pd_q8_pct": 5.16319
+  },
+  "public_data_sources": {}
+}

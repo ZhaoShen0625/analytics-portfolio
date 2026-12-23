@@ -1,0 +1,5 @@
+result,loans,ledger_balance,difference
+Match,2975,545008106.94,0.0
+Balance differs,20,4610327.33,-461032.73
+Missing from model input,12,2783278.56,-2783278.56
+Duplicate in model input,5,1141546.71,1141546.71

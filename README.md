@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-39 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+45 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -20,6 +20,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | Project | Data | Key result |
 |---|---|---|
 | [Credit Portfolio Stress Test](credit-portfolio-stress-test) | UCI, 30,000 accounts (real) | AUC 0.76; expected loss +85% in a severe stress |
+| [IFRS 9 Model Monitoring](ifrs9-model-monitoring) | Simulated | PD 4.6% vs 6.4% observed, traced to buy-to-let; re-performance found a £199k ECL error |
+| [Global Credit Relative-Value Monitor](credit-relative-value-monitor) | Simulated | Spread model explains 89% of spreads; costs absorb about two thirds of the signal; portfolio DTS 0.90x index |
 | [Credit Decisioning and IFRS 9 ECL](credit-decisioning-ifrs9) | Simulated | PD cut-off lifts NPV per applicant from £8 to £185; ECL 7.1% coverage |
 | [Private Credit Underwriting and Waterfall](private-credit-underwriting) | Simulated | Downside breaches a 2.0x ICR covenant; junior IRR 13.9% → 2.4% |
 | [Leveraged Credit Research: Alder Diagnostics](leveraged-credit-research) | Case study | Credit memo: downside leverage peaks at 7.2x with €195m liquidity; TLB recovers 93% vs notes 0%; TLB 21bp cheap to comparables |
@@ -40,6 +42,9 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Operations, controls and compliance
 | Project | Data | Key result |
 |---|---|---|
+| [Freight Quoting and Invoice Audit](freight-quote-invoice-audit) | Simulated | 152 of 900 quotes below margin policy; £14.6k of overbilling held; Excel workbook and SOP |
+| [Operational Resilience Tracker](operational-resilience-tracker) | Case study | No recovery gaps on paper, 4 in the exercise, three caused by identity recovery; Excel tracker |
+| [Narrative Monitoring](narrative-monitoring) | Simulated | Coordinated posts flagged at 98% precision vs 64% for a simple rule; coding kappa 0.73 to 0.84 |
 | [Merchandising Stock Reconciliation and Sell-Through](merch-stock-reconciliation) | Simulated | 81 of 525 SKUs disagree; 70% are timing or returns, 6 are EAN errors, 14 lines escalated; formula-driven Excel workbook and SOP |
 | [Reconciliation and Control Testing](reconciliation-and-controls) | Simulated | All 198 breaks found, 99.5% classified correctly; 25/25 control test |
 | [Business Energy Quote Builder and Meter Data Checks](business-energy-quote-builder) | Case study | Checks caught 100% of bad half-hours; one agent caused 54%; flat rate under-priced 19 of 40 sites |
@@ -50,6 +55,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Promotion Effectiveness and Demand-Model Monitoring](promotion-effectiveness) | Simulated | Half price: 168% gross uplift, 54% net; bias alert fired one week after a competitor launch |
 | [Rail Bookings Metrics Layer and GTV Dashboard](rail-bookings-metrics-layer) | Simulated | dbt-style SQL models with 16 data tests; GTV +31.4%: 71% volume, 12% fare mix, 6% FX; app-store customers retain 17.5% at month 12 vs 11.0% from paid search |
 | [In-Store Retail Media Campaign Uplift](retail-media-campaign-uplift) | Simulated | Naive reads showed +22% and +108%; matched controls give +8.8% (CI 7.6–10.0%); stores with under-playing screens gained only +3.8% |
 | [Department Cost Budget and Q3 Reforecast](event-cost-budget-reforecast) | Case study | Costs look on budget only because a cancelled event and deferred marketing offset £6.9m of overspend; reforecast lands £3.7m over; formula-driven Excel pack |

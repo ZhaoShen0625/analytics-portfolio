@@ -1,0 +1,30 @@
+{
+  "title": "Global Credit Relative-Value Monitor",
+  "headline": "Spread model, signal test and portfolio monitor",
+  "metrics": {
+    "bonds": 480.0,
+    "issuers": 154.0,
+    "months": 60.0,
+    "mean_r2_pct": 88.56081,
+    "notch_effect_pct": 16.2334,
+    "sub_effect_pct": 52.33128,
+    "wide_excess_bp": 88.47429,
+    "tight_excess_bp": -18.766,
+    "gross_long_short_bp": 102.66612,
+    "net_long_short_bp": 32.66612,
+    "quarters_tested": 19.0,
+    "quarters_positive": 15.0,
+    "t_stat_net": 2.8912,
+    "portfolio_bonds": 70.0,
+    "portfolio_dts": 768.14838,
+    "index_dts": 848.91164,
+    "dts_ratio": 0.90486,
+    "largest_active_sector": "Utilities",
+    "largest_active_dts": 44.68256,
+    "split_rated_ig_hy": 2.0,
+    "portfolio_tight_flags": 3.0,
+    "portfolio_wide_flags": 8.0,
+    "round_trip_cost_bp_per_leg": 35.0
+  },
+  "public_data_sources": {}
+}
