@@ -1,0 +1,29 @@
+{
+  "title": "Invoice and Expense Tracker",
+  "headline": "What can be paid and what needs a query",
+  "metrics": {
+    "invoices": 320.0,
+    "invoice_value_gbp": 319739.08,
+    "claims": 260.0,
+    "payments": 199.0,
+    "exceptions": 38.0,
+    "exception_value_gbp": 34882.22,
+    "ready_or_done_pct": 88.125,
+    "duplicates_stopped": 7.0,
+    "duplicates_stopped_gbp": 4157.24,
+    "duplicates_paid": 2.0,
+    "duplicates_paid_gbp": 679.55,
+    "no_po": 11.0,
+    "above_po": 14.0,
+    "wrong_amount": 4.0,
+    "overdue": 43.0,
+    "overdue_gbp": 41434.02,
+    "overdue_over_30": 36.0,
+    "claims_held": 41.0,
+    "claims_held_gbp": 7849.02,
+    "no_receipt": 27.0,
+    "over_policy": 14.0,
+    "unmatched_payments": 3.0
+  },
+  "public_data_sources": {}
+}

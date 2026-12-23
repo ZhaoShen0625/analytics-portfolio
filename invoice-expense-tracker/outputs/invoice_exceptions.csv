@@ -1,0 +1,39 @@
+invoice_id,supplier,amount,status,days_overdue
+INV-1047,Supplier G,330.73,Duplicate: do not pay,0
+INV-1054,Supplier G,662.33,Duplicate: do not pay,0
+INV-1063,Supplier S,519.54,Query: no purchase order,0
+INV-1064,Supplier P,800.18,Query: no purchase order,12
+INV-1086,Supplier D,492.76,Query: above purchase order,12
+INV-1095,Supplier L,185.23,Query: above purchase order,0
+INV-1110,Supplier U,175.13,Query: above purchase order,121
+INV-1112,Supplier K,702.28,Query: above purchase order,119
+INV-1124,Supplier L,766.01,Query: above purchase order,16
+INV-1126,Supplier J,456.98,Query: no purchase order,17
+INV-1130,Supplier N,706.83,Query: above purchase order,102
+INV-1131,Supplier G,3613.83,Query: above purchase order,94
+INV-1135,Supplier C,414.85,Query: no purchase order,100
+INV-1146,Supplier T,105.33,Paid wrong amount,0
+INV-1152,Supplier V,276.98,Duplicate: do not pay,0
+INV-1156,Supplier B,278.08,Query: above purchase order,0
+INV-1163,Supplier J,237.89,Query: no purchase order,5
+INV-1165,Supplier P,820.67,Query: no purchase order,123
+INV-1169,Supplier Q,1243.98,Query: no purchase order,57
+INV-1175,Supplier F,1627.89,Paid wrong amount,0
+INV-1176,Supplier R,1557.2,Query: above purchase order,79
+INV-1177,Supplier F,3019.24,Query: no purchase order,110
+INV-1183,Supplier F,402.57,Duplicate paid: recover,0
+INV-1188,Supplier V,1039.67,Duplicate: do not pay,0
+INV-1189,Supplier J,3079.45,Query: above purchase order,98
+INV-1193,Supplier N,178.42,Paid wrong amount,0
+INV-1198,Supplier D,282.89,Duplicate: do not pay,0
+INV-1201,Supplier P,937.91,Duplicate: do not pay,0
+INV-1203,Supplier J,1401.47,Query: above purchase order,45
+INV-1207,Supplier R,1439.75,Query: above purchase order,0
+INV-1209,Supplier K,48.25,Query: no purchase order,73
+INV-1237,Supplier V,276.98,Duplicate paid: recover,0
+INV-1256,Supplier U,449.46,Query: no purchase order,38
+INV-1268,Supplier T,3617.83,Query: above purchase order,0
+INV-1289,Supplier E,736.16,Query: above purchase order,47
+INV-1291,Supplier H,980.13,Query: no purchase order,28
+INV-1305,Supplier S,390.61,Paid wrong amount,0
+INV-1320,Supplier U,626.73,Duplicate: do not pay,0

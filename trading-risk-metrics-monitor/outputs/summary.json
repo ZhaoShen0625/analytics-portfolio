@@ -1,0 +1,73 @@
+{
+  "title": "Trading Risk Metrics Monitor",
+  "headline": "Daily VaR, SVaR, Greeks, stress and P&L explain",
+  "metrics": {
+    "days": 250.0,
+    "first_day": "2025-11-20",
+    "last_day": "2026-11-20",
+    "Commodities": {
+      "var_avg": 0.5259530855360474,
+      "var_max": 0.6978771178437233,
+      "svar_ratio": 3.2951796342026394,
+      "exceptions": 4,
+      "zone": "green",
+      "kupiec_p": 0.380483738238954,
+      "var_breach_days": 34,
+      "vega_breach_days": 19,
+      "queries": 5,
+      "pnl": 0.3111712817839344,
+      "delta": 2.121353561486582,
+      "gamma": -4.620517784581169,
+      "vega": -1.108192521497836,
+      "theta": 3.6630812183475747,
+      "worst_scenario": "Oil spike",
+      "worst_loss": -1.1421727544904292
+    },
+    "Equity": {
+      "var_avg": 0.23205197870229824,
+      "var_max": 0.6420515232397092,
+      "svar_ratio": 6.584915175932909,
+      "exceptions": 2,
+      "zone": "green",
+      "kupiec_p": 0.7419327009526281,
+      "var_breach_days": 39,
+      "vega_breach_days": 14,
+      "queries": 7,
+      "pnl": -0.1159476833093962,
+      "delta": 0.8050634341400278,
+      "gamma": -1.2640395179200845,
+      "vega": 0.2542087742627462,
+      "theta": 0.811184734521219,
+      "worst_scenario": "Equity crash",
+      "worst_loss": -4.369785073159676
+    },
+    "FX": {
+      "var_avg": 0.15075647558308322,
+      "var_max": 0.20213579508998986,
+      "svar_ratio": 1.4032826896560495,
+      "exceptions": 1,
+      "zone": "green",
+      "kupiec_p": 0.2780714900139558,
+      "var_breach_days": 53,
+      "vega_breach_days": 52,
+      "queries": 0,
+      "pnl": 0.33584610147419447,
+      "delta": 0.3336822000003703,
+      "gamma": 4.546997667668042,
+      "vega": 0.010174471013886022,
+      "theta": -4.358771903724685,
+      "worst_scenario": "Oil spike",
+      "worst_loss": -0.018518165784119772
+    },
+    "desk_days": 750.0,
+    "queries": 12.0,
+    "var_breaches": 126.0,
+    "vega_breaches": 85.0,
+    "explained_pct": 95.22505,
+    "new_var_breaches": 10.0,
+    "breaches_market_led": 4.0
+  },
+  "public_data_sources": {
+    "FRED": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}"
+  }
+}

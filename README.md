@@ -2,11 +2,12 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-45 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+48 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
 |---|---|---|
+| [Trading Risk Metrics Monitor](trading-risk-metrics-monitor) | FRED (real prices) | Daily VaR, SVaR, Greeks, stress and P&L explain (95% explained) for three desks; Excel VBA monitor matches Python on all 750 desk-days |
 | [Clearing Margin: What-If and Change Attribution](clearing-margin-whatif) | FRED (real) | FHS margin rose 4.5x in the 2020 crash; volatility explained +$2.6m, member de-risking −$0.8m; what-if API |
 | [FX ECN Liquidity and Execution Quality](fx-ecn-execution-quality) | Simulated | Tightest-quoting LP cost takers 67% more after one-sided last-look rejects; toxic-flow flag AUC 0.72 |
 | [Multi-Asset Market Risk Engine](market-risk-engine) | FRED (real) | Oil was 25% of capital but ~60% of VaR; normal VaR failed its backtest |
@@ -42,6 +43,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Operations, controls and compliance
 | Project | Data | Key result |
 |---|---|---|
+| [Operations Root Cause and Automation](operations-root-cause-automation) | Simulated | Missing intake details linked to 47% of late jobs; the 'bad' region was not the cause; daily exception tool |
+| [Invoice and Expense Tracker](invoice-expense-tracker) | Simulated | 38 of 320 invoices need a query; 7 duplicates stopped before payment; formula-driven Excel tracker |
 | [Freight Quoting and Invoice Audit](freight-quote-invoice-audit) | Simulated | 152 of 900 quotes below margin policy; £14.6k of overbilling held; Excel workbook and SOP |
 | [Operational Resilience Tracker](operational-resilience-tracker) | Case study | No recovery gaps on paper, 4 in the exercise, three caused by identity recovery; Excel tracker |
 | [Narrative Monitoring](narrative-monitoring) | Simulated | Coordinated posts flagged at 98% precision vs 64% for a simple rule; coding kappa 0.73 to 0.84 |

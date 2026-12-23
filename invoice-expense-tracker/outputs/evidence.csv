@@ -1,0 +1,9 @@
+status,size,sum
+Approved: not yet due,49,66553.45
+Duplicate paid: recover,2,679.55
+Duplicate: do not pay,7,4157.24
+Overdue: pay now,43,41434.02
+Paid,190,176869.39
+Paid wrong amount,4,2302.25
+Query: above purchase order,14,18752.01
+Query: no purchase order,11,8991.17

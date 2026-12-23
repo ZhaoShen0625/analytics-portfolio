@@ -1,0 +1,47 @@
+{
+  "title": "Operations Root Cause and Automation",
+  "headline": "Why jobs finish late",
+  "metrics": {
+    "jobs": 9000.0,
+    "late_pct": 20.23333,
+    "target_h": 72.0,
+    "west_late_pct": 25.97403,
+    "other_late_pct": 18.75,
+    "phone_missing_pct": 43.07653,
+    "web_missing_pct": 7.79501,
+    "median_total_missing_h": 73.10572,
+    "median_total_complete_h": 46.30304,
+    "test_jobs": 1465.0,
+    "test_late": 310.0,
+    "listed": 192.0,
+    "listed_share_pct": 13.1058,
+    "recall_pct": 46.77419,
+    "precision_pct": 75.52083,
+    "base_rate_pct": 21.16041,
+    "Missing information at intake": {
+      "raw": 41.0899288572699,
+      "adjusted": 41.21049467007488,
+      "late_jobs": 857.1782891375575,
+      "share": 47.0718445435232
+    },
+    "Friday afternoon hand-off": {
+      "raw": 53.60289911864896,
+      "adjusted": 53.810950471105556,
+      "late_jobs": 289.5029135345479,
+      "share": 15.898018316010317
+    },
+    "Slowest supplier (S5)": {
+      "raw": 14.515337389137391,
+      "adjusted": 14.498912859743749,
+      "late_jobs": 150.35372635554268,
+      "share": 8.256657131001795
+    },
+    "West region": {
+      "raw": 7.224025974025972,
+      "adjusted": 0.9841932417560725,
+      "late_jobs": 18.18789110765222,
+      "share": 0.9987858927870521
+    }
+  },
+  "public_data_sources": {}
+}
