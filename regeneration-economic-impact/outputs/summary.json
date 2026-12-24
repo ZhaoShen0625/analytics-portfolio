@@ -1,0 +1,30 @@
+{
+  "title": "Regeneration Economic Impact",
+  "headline": "Gross jobs against additional jobs",
+  "metrics": {
+    "gross": 2053.875,
+    "displaced": 954.5625,
+    "existing": 164.0,
+    "net_direct": 935.3125,
+    "net_total": 1206.55313,
+    "net_local": 941.11144,
+    "gross_gva": 163159750.0,
+    "net_gva": 105067436.25,
+    "pv_gva": 788121504.35148,
+    "resident_spend": 1651650.0,
+    "spend_jobs": 17.38579,
+    "build_years": 1211.42857,
+    "build_local": 726.85714,
+    "net_to_gross_pct": 58.74521,
+    "net_p10": 898.46915,
+    "net_p90": 1396.58324,
+    "pv_p10": 600855724.7227,
+    "pv_p90": 905084029.47236,
+    "local_p10": 694.6028,
+    "local_p90": 1088.49556,
+    "office_share_net_pct": 77.04816,
+    "shop_displacement_pct": 70.0,
+    "top_driver": "displacement"
+  },
+  "public_data_sources": {}
+}

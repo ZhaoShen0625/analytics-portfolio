@@ -1,0 +1,31 @@
+{
+  "title": "Project Accounting",
+  "headline": "Margin, billing and loss provision on eight contracts",
+  "metrics": {
+    "projects": 8.0,
+    "contract_value_m": 66.9,
+    "entries": 1723.0,
+    "errors": 30.0,
+    "errors_correct": 30.0,
+    "missed": 0.0,
+    "cost_error_net_k": -256.39489,
+    "cost_error_gross_k": 513.96927,
+    "margin_last_m": 9.5,
+    "margin_now_m": 7.905,
+    "margin_last_pct": 14.2003,
+    "margin_now_pct": 11.81614,
+    "margin_sold_pct": 16.89088,
+    "revenue_m": 40.16,
+    "revenue_if_uncorrected_m": 39.88053,
+    "contract_assets_m": 2.808,
+    "contract_liabilities_m": 2.891,
+    "loss_provision_k": 41.6,
+    "loss_total_k": 130.0,
+    "worst_fade_pts": -8.4,
+    "loss_project": "Telecoms renewal",
+    "worst_fade": "Telecoms renewal",
+    "largest_unbilled": "Train control software",
+    "largest_unbilled_m": 1.536
+  },
+  "public_data_sources": {}
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Procurement Spend Analysis",
+  "headline": "Savings after removing double counting",
+  "metrics": {
+    "po_lines": 48000.0,
+    "spend_m": 72.42706,
+    "raw_names": 1894.0,
+    "clean_names": 397.0,
+    "true_names": 390.0,
+    "names_correct_pct": 99.88542,
+    "off_contract_pct": 47.19376,
+    "tail_suppliers_pct": 67.5063,
+    "gross_savings_m": 7.86136,
+    "net_savings_m": 4.79103,
+    "double_count_pct": 39.05588,
+    "realistic_m": 2.84972,
+    "realistic_pct_of_spend": 3.93461,
+    "site4_premium_pct": 9.54031,
+    "site9_premium_pct": 8.52576,
+    "worst_category_off_pct": 52.57646,
+    "tender_cheapest_unit": 2511000.0,
+    "bid1_total": 2903375.0137,
+    "bid2_total": 2741374.41096,
+    "bid3_total": 2677978.73973,
+    "worst_category": "Facilities"
+  },
+  "public_data_sources": {}
+}

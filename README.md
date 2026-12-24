@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-48 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+55 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -33,6 +33,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Investment, valuation and real assets
 | Project | Data | Key result |
 |---|---|---|
+| [Renewables and Infrastructure Valuation](renewables-infrastructure-valuation) | Case study | £662m for three power assets, 77% contracted; a 10% equity return allows a bid of about £665m; formula-driven Excel model |
 | [Mid-Market M&A Valuation: Fernhill](mid-market-ma-valuation) | Case study | QoE cuts EBITDA from £22.4m to £21.3m; DCF, comps, precedents and LBO give a £225–250m range (10.6–11.7x); formula-driven Excel model |
 | [Music Publishing Catalogue Valuation](music-catalogue-valuation) | Case study | Statement checks, age-band decay curves and a work-level DCF value the catalogue at £35.7m vs a £59.1m ask (5.0% IRR); bid £32.9m plus an earn-out for a viral spike |
 | [North Sea Asset DCF](north-sea-asset-dcf) | Case study | NPV10 $151m, IRR 21.2%; max bid $117m at a 12% hurdle |
@@ -43,6 +44,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Operations, controls and compliance
 | Project | Data | Key result |
 |---|---|---|
+| [Project Accounting and Margin Review](project-accounting-eac) | Simulated | Eight contracts: forecast margin 14.2% to 11.8%, one now loss-making; 30 ledger errors classified |
+| [Continuing Care Performance Report](continuing-care-performance) | Simulated | One area's assessor wait explains most late cases; fixing it lifts on-time decisions from 79% to 83%; 15,505-formula Excel report |
 | [Operations Root Cause and Automation](operations-root-cause-automation) | Simulated | Missing intake details linked to 47% of late jobs; the 'bad' region was not the cause; daily exception tool |
 | [Invoice and Expense Tracker](invoice-expense-tracker) | Simulated | 38 of 320 invoices need a query; 7 duplicates stopped before payment; formula-driven Excel tracker |
 | [Freight Quoting and Invoice Audit](freight-quote-invoice-audit) | Simulated | 152 of 900 quotes below margin policy; £14.6k of overbilling held; Excel workbook and SOP |
@@ -58,6 +61,10 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Motor Insurance Pricing](motor-insurance-pricing-glm) | freMTPL2, 677,991 policies (real) | Flat-rate loss ratio runs from 30% to 177% by risk decile; a partner's 10% discount is not supported |
+| [Payments Management Accounts](payments-management-accounts) | Simulated | Volume beat budget but a falling take rate cost £1.5m; driver forecast error 1.5% vs 4.7% |
+| [Procurement Spend and Savings](procurement-spend-analysis) | Simulated | £7.9m savings list is £4.8m without double counting and £2.8m realistic |
+| [Regeneration Economic Impact](regeneration-economic-impact) | Case study | 2,054 gross jobs become 1,207 additional jobs (80% range 898 to 1,397) |
 | [Promotion Effectiveness and Demand-Model Monitoring](promotion-effectiveness) | Simulated | Half price: 168% gross uplift, 54% net; bias alert fired one week after a competitor launch |
 | [Rail Bookings Metrics Layer and GTV Dashboard](rail-bookings-metrics-layer) | Simulated | dbt-style SQL models with 16 data tests; GTV +31.4%: 71% volume, 12% fare mix, 6% FX; app-store customers retain 17.5% at month 12 vs 11.0% from paid search |
 | [In-Store Retail Media Campaign Uplift](retail-media-campaign-uplift) | Simulated | Naive reads showed +22% and +108%; matched controls give +8.8% (CI 7.6–10.0%); stores with under-playing screens gained only +3.8% |

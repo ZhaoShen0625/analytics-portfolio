@@ -1,0 +1,30 @@
+{
+  "title": "Renewables Portfolio Valuation",
+  "headline": "What three power assets are worth",
+  "metrics": {
+    "ev": 661.62823,
+    "contracted_share_pct": 77.15821,
+    "merchant_ev": 151.12774,
+    "ebitda_2028": 96.09371,
+    "ev_ebitda_2028": 6.88524,
+    "debt_capacity": 498.95332,
+    "gearing_pct": 75.41294,
+    "equity_irr_at_ev_pct": 10.25236,
+    "price_for_10pct_irr": 665.35797,
+    "irr_power_minus20_pct": 6.19682,
+    "debt_power_minus20": 471.96678,
+    "single_rate_ev": 668.77741,
+    "single_rate_gap": 7.14918,
+    "offshore_drop_2037_pct": 41.07182,
+    "Offshore wind (CfD)": 549.32408,
+    "Onshore wind (part contracted)": 102.8811,
+    "Battery (in construction)": 9.42306,
+    "Power price \u00b110% low": -25.02435,
+    "Power price \u00b110% high": 25.02435,
+    "Discount rates \u00b11pt low": -41.1132,
+    "Discount rates \u00b11pt high": 45.48458,
+    "Inflation \u00b10.5pt low": -20.437,
+    "Inflation \u00b10.5pt high": 21.35617
+  },
+  "public_data_sources": {}
+}

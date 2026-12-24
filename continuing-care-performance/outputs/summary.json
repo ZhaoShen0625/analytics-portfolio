@@ -1,0 +1,28 @@
+{
+  "title": "Continuing Care Performance",
+  "headline": "Decisions within 28 days and where cases wait",
+  "metrics": {
+    "rows": 5266.0,
+    "issues_found": 244.0,
+    "issues_planted": 244.0,
+    "correct": 244.0,
+    "removed": 114.0,
+    "corrected": 38.0,
+    "queried": 92.0,
+    "cases": 5152.0,
+    "completed_only": 78.60099,
+    "fair": 78.14815,
+    "open": 320.0,
+    "open_over": 28.0,
+    "wait_share_of_excess_pct": 51.45284,
+    "assessor_wait_E": 14.35791,
+    "assessor_wait_other": 7.49481,
+    "E_fair": 57.01299,
+    "E_share_late_pct": 30.69404,
+    "E_share_cases_pct": 15.57411,
+    "before_fix": 78.64301,
+    "after_fix": 82.58873,
+    "due_next_7_days": 34.0
+  },
+  "public_data_sources": {}
+}
