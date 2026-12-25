@@ -12,7 +12,7 @@ def load(folder):
 
 
 def test_capital_formula_is_positive_and_rises_with_lgd():
-    a = load("credit-model-independent-validation"); p = np.array([.005, .02, .1, .3]); assert (a.capital(p) > 0).all(); assert np.allclose(a.capital(p, .9), 2 * a.capital(p, .45)); assert a.capital(.01) == pytest.approx(.0459, abs=.0015)
+    a = load("credit-model-independent-validation"); p = np.array([.005, .02, .1, .3]); assert (a.capital(p) > 0).all(); assert np.allclose(a.capital(p, .9), 2 * a.capital(p, .45)); assert 12.5 * a.capital(.01) == pytest.approx(.4577, abs=.001)   # Basel II Annex 5 example, other retail
 
 
 def test_transfer_causes_match_simulation():
