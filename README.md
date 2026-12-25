@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-55 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+60 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -20,6 +20,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Credit, lending and banking
 | Project | Data | Key result |
 |---|---|---|
+| [Independent Validation of a Credit PD Model](credit-model-independent-validation) | CreditScoring, 4,454 loans (real) | Submitted model rejected: part-time defaults 60% vs 36% predicted; corrected model lifts AUC from 0.78 to 0.84 |
 | [Credit Portfolio Stress Test](credit-portfolio-stress-test) | UCI, 30,000 accounts (real) | AUC 0.76; expected loss +85% in a severe stress |
 | [IFRS 9 Model Monitoring](ifrs9-model-monitoring) | Simulated | PD 4.6% vs 6.4% observed, traced to buy-to-let; re-performance found a £199k ECL error |
 | [Global Credit Relative-Value Monitor](credit-relative-value-monitor) | Simulated | Spread model explains 89% of spreads; costs absorb about two thirds of the signal; portfolio DTS 0.90x index |
@@ -44,6 +45,9 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Operations, controls and compliance
 | Project | Data | Key result |
 |---|---|---|
+| [Portfolio Transfer Operations](portfolio-transfer-operations) | Simulated | 13% of transfers have an exception but cause 81% of late ones; 60% follow a fixed rule |
+| [Month-End Close Workbook](month-end-close-workbook) | Simulated | Three of 10 accounts agree; missing postings overstate profit by £18.5k; 2,126-formula Excel workbook |
+| [Transformation Project Tracker](transformation-pmo-tracker) | Case study | Plan shows day 93 of 95, but only a 15% chance of finishing on time; two actions raise it to 87% |
 | [Project Accounting and Margin Review](project-accounting-eac) | Simulated | Eight contracts: forecast margin 14.2% to 11.8%, one now loss-making; 30 ledger errors classified |
 | [Continuing Care Performance Report](continuing-care-performance) | Simulated | One area's assessor wait explains most late cases; fixing it lifts on-time decisions from 79% to 83%; 15,505-formula Excel report |
 | [Operations Root Cause and Automation](operations-root-cause-automation) | Simulated | Missing intake details linked to 47% of late jobs; the 'bad' region was not the cause; daily exception tool |
@@ -61,6 +65,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Heat Pump Policy Costing](heat-pump-policy-costing) | Ofgem and Boiler Upgrade Scheme inputs, stated assumptions | A heat pump saves about £239 a year at January prices; a higher grant buys more installations per pound than cheaper electricity |
 | [Motor Insurance Pricing](motor-insurance-pricing-glm) | freMTPL2, 677,991 policies (real) | Flat-rate loss ratio runs from 30% to 177% by risk decile; a partner's 10% discount is not supported |
 | [Payments Management Accounts](payments-management-accounts) | Simulated | Volume beat budget but a falling take rate cost £1.5m; driver forecast error 1.5% vs 4.7% |
 | [Procurement Spend and Savings](procurement-spend-analysis) | Simulated | £7.9m savings list is £4.8m without double counting and £2.8m realistic |

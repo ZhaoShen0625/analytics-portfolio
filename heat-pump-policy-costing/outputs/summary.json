@@ -1,0 +1,69 @@
+{
+  "title": "Heat Pump Policy Costing",
+  "headline": "Bills today and the cost of two policies",
+  "metrics": {
+    "saving_oct": 132.49664,
+    "saving_jan": 239.17509,
+    "boiler_jan": 1149.4225,
+    "pump_jan": 910.24741,
+    "ratio_oct": 3.30238,
+    "ratio_jan": 2.98266,
+    "breakeven_oct": 2.45598,
+    "breakeven_jan": 2.29656,
+    "breakeven_jan_no_standing": 2.53526,
+    "breakeven_jan_vat": 2.41139,
+    "net_cost": 5326.0,
+    "premium_over_boiler": 2326.0,
+    "payback_years": 9.72509,
+    "co2_saved_t": 1.40436,
+    "peak_mw_per_100k": 170.0,
+    "discount_cheaper_pct": 3.02,
+    "Raise grant to \u00a39,000": {
+      "extra": 13172.00716480185,
+      "public_cost_m": 208.54806448321665,
+      "cost_per_extra": 15832.671655425258,
+      "paid_anyway_pct": 43.15551919554878
+    },
+    "5p/kWh off heat pump electricity": {
+      "extra": 5192.43952469436,
+      "public_cost_m": 143.47947773306524,
+      "cost_per_extra": 27632.383015863972,
+      "paid_anyway_pct": 67.05495288615843
+    },
+    "Cut grant to \u00a35,000": {
+      "extra": -12371.375269176991,
+      "public_cost_m": -211.85687634588496,
+      "cost_per_extra": 17124.763555893554,
+      "paid_anyway_pct": 70.80251657968597
+    },
+    "Raise grant to \u00a39,000 range": {
+      "p10": 13167.885133670308,
+      "p90": 20506.986773968107
+    },
+    "5p/kWh off heat pump electricity range": {
+      "p10": 19929.973903110713,
+      "p90": 43388.46043647889
+    }
+  },
+  "public_data_sources": {
+    "Ofgem price cap": "https://www.ofgem.gov.uk/energy-price-cap",
+    "Boiler Upgrade Scheme statistics": "https://www.gov.uk/government/collections/boiler-upgrade-scheme-statistics"
+  },
+  "assumptions": {
+    "gas_use": 9500,
+    "boiler_eff": 0.85,
+    "scop": 2.9,
+    "gas_standing": 0.2965,
+    "cost": 12826,
+    "grant": 7500,
+    "boiler": 3000,
+    "base": 60000,
+    "elasticity": -0.6,
+    "running": -0.5,
+    "gas_co2": 0.183,
+    "elec_co2": 0.12,
+    "peak_kw": 1.7,
+    "life": 15,
+    "rate": 0.035
+  }
+}

@@ -1,0 +1,11 @@
+account,ledger,evidence,reason,type,difference
+Bank,412880.35,409514.35,Two unpresented payments,Timing,3366.0
+Trade debtors,686204.1,686204.1,,,0.0
+Fixed assets: cost,333335.03,327103.6,Disposals not removed,Journal,6231.43
+Accumulated depreciation,-124223.32,-127959.37,November charge not posted,Journal,3736.05
+Prepayments,58400.0,51900.0,Insurance release missed,Journal,6500.0
+Trade creditors,-233710.88,-241930.88,Supplier invoice not posted,Journal,8220.0
+Accruals,-96250.0,-96250.0,,,0.0
+VAT control,-41251.36,-41322.34,VAT calculated on the wrong base,Journal,70.98
+Payroll control,-48116.72,-48116.72,,,0.0
+Suspense,-2685.98,0.0,Unallocated items,Clear,-2685.98

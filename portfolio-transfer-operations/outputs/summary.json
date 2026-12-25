@@ -1,0 +1,25 @@
+{
+  "title": "Portfolio Transfer Operations",
+  "headline": "Stuck transfers, causes and next actions",
+  "metrics": {
+    "transfers": 6400.0,
+    "exceptions": 842.0,
+    "exception_pct": 13.15625,
+    "correct_pct": 100.0,
+    "late_pct": 5.2087,
+    "late_clean_pct": 1.1011,
+    "late_exception_pct": 34.22914,
+    "share_late_exceptions_pct": 81.48148,
+    "broker_c_exception_pct": 28.37109,
+    "other_exception_pct": 10.45108,
+    "broker_c_code_share_pct": 33.07985,
+    "broker_c_late_pct": 10.80097,
+    "rule_based_pct": 60.09501,
+    "open": 709.0,
+    "open_exceptions": 146.0,
+    "open_over_limit": 11.0,
+    "due_5_days": 18.0,
+    "open_exception_value_m": 0.58874
+  },
+  "public_data_sources": {}
+}

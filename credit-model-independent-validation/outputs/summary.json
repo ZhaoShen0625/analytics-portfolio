@@ -1,0 +1,35 @@
+{
+  "title": "Independent Validation of a Credit PD Model",
+  "headline": "Re-performance, challenge and capital effect on real loans",
+  "metrics": {
+    "loans": 4454.0,
+    "bad_rate_pct": 28.15447,
+    "test_loans": 1566.0,
+    "missing_code_loans": 77.0,
+    "income_code_loans": 34.0,
+    "income_code_bad_pct": 58.82353,
+    "income_code_pd_submitted_pct": 61.5287,
+    "income_code_pd_corrected_pct": 57.14255,
+    "auc_submitted": 0.78043,
+    "auc_submitted_low": 0.75603,
+    "auc_submitted_high": 0.8028,
+    "auc_corrected": 0.84237,
+    "auc_low": 0.8223,
+    "auc_high": 0.86231,
+    "auc_gbm": 0.84834,
+    "calibration_slope": 1.1297,
+    "observed_test_pct": 27.58621,
+    "corrected_pd_pct": 28.53544,
+    "grades_failing_jeffreys": 0.0,
+    "parttime_observed_pct": 60.49383,
+    "parttime_submitted_pct": 36.4617,
+    "parttime_corrected_pct": 58.04547,
+    "income_shock_pd_uplift_pct": 6.55903,
+    "capital_submitted_pct": 7.83844,
+    "capital_corrected_pct": 7.30107,
+    "assets_std": 10218703.58699
+  },
+  "public_data_sources": {
+    "CreditScoring (G. Sanchez)": "https://raw.githubusercontent.com/gastonstat/CreditScoring/master/CreditScoring.csv"
+  }
+}

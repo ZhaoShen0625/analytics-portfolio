@@ -1,0 +1,27 @@
+{
+  "title": "Transformation Project Tracker",
+  "headline": "Process savings and delivery risk",
+  "metrics": {
+    "cases": 1150.0,
+    "hours_now": 3402.46667,
+    "hours_after": 1288.76667,
+    "hours_saved": 2113.7,
+    "hours_saved_pct": 62.12258,
+    "wait_now": 13.375,
+    "wait_after": 4.155,
+    "documents_share_wait_pct": 44.07477,
+    "requirements": 54.0,
+    "must": 21.0,
+    "must_gaps": 5.0,
+    "planned_finish": 82.0,
+    "latest_finish": 93.0,
+    "deadline": 95.0,
+    "chance_on_time_pct": 15.415,
+    "p80_finish": 100.93806,
+    "chance_after_fix_pct": 86.57,
+    "finance_link_slack": 15.0,
+    "high_risks": 2.0,
+    "critical_path": "Agree scope > Map current process > Write requirements > Choose supplier > Configure system > Migrate data > User testing > Go live"
+  },
+  "public_data_sources": {}
+}

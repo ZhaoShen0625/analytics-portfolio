@@ -1,0 +1,31 @@
+{
+  "title": "Month-End Close Workbook",
+  "headline": "Balances supported and journals needed",
+  "metrics": {
+    "accounts": 10.0,
+    "agreed": 3.0,
+    "differences": 7.0,
+    "journals": 5.0,
+    "depreciation_month": 3736.04353,
+    "disposal_cost": 6231.43,
+    "prepayment": 6500.0,
+    "creditor": 8220.0,
+    "profit_effect_before_disposals": -18456.04353,
+    "vat_lines": 640.0,
+    "vat_wrong": 9.0,
+    "vat_error": 289.34,
+    "vat_to_pay": 41322.34,
+    "claims": 210.0,
+    "approve": 173.0,
+    "return": 22.0,
+    "refer": 15.0,
+    "suspense_items": 46.0,
+    "suspense_gross": 23810.68,
+    "suspense_net": -2685.98,
+    "suspense_matched": 37.0,
+    "suspense_old_unmatched": 7.0,
+    "assets": 140.0,
+    "disposals": 5.0
+  },
+  "public_data_sources": {}
+}

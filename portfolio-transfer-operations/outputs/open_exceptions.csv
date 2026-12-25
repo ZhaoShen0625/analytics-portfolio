@@ -1,0 +1,147 @@
+transfer_id,broker,kind,finding,action,owner,automatic,days_left,value
+T54271,Broker H,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,-12.0,1153.07
+T54880,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,-9.0,32154.66
+T54974,Broker D,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,-7.0,2595.08
+T55021,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,-6.0,6005.53
+T54580,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,-6.0,959.81
+T54617,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,-5.0,3113.97
+T55094,Broker C,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,-4.0,3206.58
+T55111,Broker A,Cash,Residual cash missing,Chase broker for cash,Transfers,1,-4.0,1429.74
+T54686,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,-4.0,821.78
+T54830,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,-1.0,1591.52
+T54794,Broker B,Stock,Corporate action in transit,Apply ratio and book,Corporate actions,1,-1.0,1199.52
+T55379,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,0.0,19626.44
+T54861,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,0.0,2160.36
+T54896,Broker A,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,1.0,261.55
+T54950,Broker E,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,2.0,2999.85
+T54967,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,2.0,1240.12
+T54997,Broker D,Stock,Wrong security code,Send corrected code to broker,Transfers,1,3.0,10795.45
+T55025,Broker B,Stock,Quantity mismatch,Query position with broker,Transfers,0,3.0,1929.12
+T55508,Broker D,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,3.0,1354.55
+T55041,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,3.0,210.42
+T55551,Broker G,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,4.0,7681.27
+T55543,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,4.0,3773.41
+T55067,Broker E,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,4.0,1624.43
+T55057,Broker F,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,4.0,1000.71
+T55061,Broker D,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,4.0,244.42
+T55572,Broker E,Cash,Residual cash missing,Chase broker for cash,Transfers,1,5.0,4888.32
+T55589,Broker H,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,5.0,4555.69
+T55118,Broker D,Stock,Quantity mismatch,Query position with broker,Transfers,0,5.0,674.63
+T55128,Broker B,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,5.0,237.9
+T55646,Broker F,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,6.0,7047.37
+T55670,Broker H,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,6.0,3371.46
+T55642,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,6.0,3081.64
+T55645,Broker C,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,6.0,2059.04
+T55633,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,6.0,1139.63
+T55142,Broker C,Stock,Quantity mismatch,Query position with broker,Transfers,0,6.0,247.52
+T55173,Broker A,Stock,Quantity mismatch,Query position with broker,Transfers,0,6.0,88.32
+T55259,Broker D,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,7.0,5820.35
+T55687,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,7.0,4046.24
+T55245,Broker A,Stock,Quantity mismatch,Query position with broker,Transfers,0,7.0,2445.61
+T55713,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,7.0,2346.46
+T55226,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,7.0,2257.29
+T55242,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,7.0,487.75
+T55206,Broker H,Stock,Quantity mismatch,Query position with broker,Transfers,0,7.0,369.43
+T55265,Broker F,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,7.0,260.69
+T55752,Broker B,Cash,Residual cash missing,Chase broker for cash,Transfers,1,8.0,3014.32
+T55739,Broker D,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,8.0,2682.61
+T55283,Broker H,Stock,Residual cash missing,Chase broker for cash,Transfers,1,8.0,1959.14
+T55736,Broker A,Cash,Residual cash missing,Chase broker for cash,Transfers,1,8.0,1445.19
+T55310,Broker F,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,8.0,1356.56
+T55269,Broker F,Stock,Residual cash missing,Chase broker for cash,Transfers,1,8.0,1124.66
+T55810,Broker F,Cash,Residual cash missing,Chase broker for cash,Transfers,1,9.0,2236.13
+T55367,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,9.0,1288.2
+T55828,Broker A,Cash,Residual cash missing,Chase broker for cash,Transfers,1,10.0,18895.36
+T55823,Broker D,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,10.0,11067.48
+T55423,Broker D,Stock,Residual cash missing,Chase broker for cash,Transfers,1,10.0,1850.12
+T55389,Broker D,Stock,Quantity mismatch,Query position with broker,Transfers,0,10.0,758.52
+T55909,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,11.0,4831.71
+T55864,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,11.0,4539.68
+T55448,Broker H,Stock,Quantity mismatch,Query position with broker,Transfers,0,11.0,385.89
+T55502,Broker C,Stock,Quantity mismatch,Query position with broker,Transfers,0,12.0,10206.22
+T55971,Broker E,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,12.0,7099.73
+T55965,Broker B,Cash,Residual cash missing,Chase broker for cash,Transfers,1,12.0,4278.87
+T55937,Broker F,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,12.0,3369.83
+T55484,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,12.0,2601.74
+T55500,Broker E,Stock,Quantity mismatch,Query position with broker,Transfers,0,12.0,1231.62
+T55928,Broker B,Cash,Residual cash missing,Chase broker for cash,Transfers,1,12.0,1092.59
+T55474,Broker G,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,12.0,295.06
+T55990,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,13.0,12406.77
+T55988,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,13.0,8861.09
+T55994,Broker B,Cash,Residual cash missing,Chase broker for cash,Transfers,1,13.0,4159.4
+T55997,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,13.0,3934.62
+T55978,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,13.0,1907.61
+T55561,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,13.0,287.06
+T55601,Broker C,Stock,Residual cash missing,Chase broker for cash,Transfers,1,14.0,13381.58
+T56080,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,14.0,7838.69
+T56079,Broker B,Cash,Residual cash missing,Chase broker for cash,Transfers,1,14.0,7334.01
+T56060,Broker C,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,14.0,7317.42
+T55599,Broker E,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,14.0,4023.82
+T56038,Broker F,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,14.0,3031.78
+T55620,Broker F,Stock,Corporate action in transit,Apply ratio and book,Corporate actions,1,14.0,1441.66
+T55588,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,14.0,816.48
+T56058,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,14.0,625.86
+T56087,Broker A,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,15.0,13414.34
+T55626,Broker D,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,15.0,4677.9
+T55635,Broker H,Stock,Quantity mismatch,Query position with broker,Transfers,0,15.0,713.59
+T55643,Broker C,Stock,Residual cash missing,Chase broker for cash,Transfers,1,15.0,301.17
+T55644,Broker B,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,15.0,246.26
+T56138,Broker A,Cash,Residual cash missing,Chase broker for cash,Transfers,1,16.0,13686.62
+T56171,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,16.0,11410.38
+T56188,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,16.0,10077.62
+T55707,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,16.0,7538.05
+T56187,Broker D,Cash,Residual cash missing,Chase broker for cash,Transfers,1,16.0,7044.21
+T56197,Broker C,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,16.0,5651.44
+T56185,Broker E,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,16.0,929.75
+T55704,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,16.0,213.84
+T55746,Broker A,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,17.0,4677.52
+T55727,Broker B,Stock,Residual cash missing,Chase broker for cash,Transfers,1,17.0,855.33
+T55731,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,17.0,645.26
+T55761,Broker A,Stock,Residual cash missing,Chase broker for cash,Transfers,1,17.0,557.87
+T56221,Broker D,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,17.0,275.14
+T55799,Broker F,Stock,Quantity mismatch,Query position with broker,Transfers,0,18.0,52713.76
+T56249,Broker G,Cash,Residual cash missing,Chase broker for cash,Transfers,1,18.0,19654.72
+T55797,Broker A,Stock,Quantity mismatch,Query position with broker,Transfers,0,18.0,7209.44
+T55812,Broker D,Stock,Wrong security code,Send corrected code to broker,Transfers,1,18.0,3207.95
+T55796,Broker D,Stock,Residual cash missing,Chase broker for cash,Transfers,1,18.0,1459.4
+T56254,Broker F,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,18.0,1393.16
+T55814,Broker E,Stock,Residual cash missing,Chase broker for cash,Transfers,1,18.0,1185.87
+T56276,Broker E,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,18.0,1062.26
+T55816,Broker F,Stock,Residual cash missing,Chase broker for cash,Transfers,1,18.0,528.36
+T56334,Broker B,Cash,Name or account mismatch,Ask client to confirm details,Client support,0,19.0,15387.82
+T55846,Broker A,Stock,Residual cash missing,Chase broker for cash,Transfers,1,19.0,2747.13
+T56349,Broker G,Cash,Residual cash missing,Chase broker for cash,Transfers,1,19.0,1990.8
+T55834,Broker E,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,19.0,433.74
+T56386,Broker E,Cash,Residual cash missing,Chase broker for cash,Transfers,1,20.0,15811.29
+T56361,Broker C,Cash,Residual cash missing,Chase broker for cash,Transfers,1,20.0,3166.19
+T55873,Broker E,Stock,Quantity mismatch,Query position with broker,Transfers,0,20.0,1281.03
+T55877,Broker A,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,20.0,324.96
+T55933,Broker C,Stock,Quantity mismatch,Query position with broker,Transfers,0,21.0,2003.37
+T55950,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,21.0,933.32
+T55943,Broker A,Stock,Quantity mismatch,Query position with broker,Transfers,0,21.0,706.58
+T55941,Broker B,Stock,Residual cash missing,Chase broker for cash,Transfers,1,21.0,587.15
+T55929,Broker D,Stock,Quantity mismatch,Query position with broker,Transfers,0,21.0,301.31
+T56005,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,22.0,1430.45
+T56001,Broker C,Stock,Corporate action in transit,Apply ratio and book,Corporate actions,1,22.0,834.92
+T56051,Broker A,Stock,Quantity mismatch,Query position with broker,Transfers,0,23.0,2320.09
+T56063,Broker D,Stock,Quantity mismatch,Query position with broker,Transfers,0,23.0,1762.02
+T56046,Broker F,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,23.0,713.67
+T56092,Broker A,Stock,Corporate action in transit,Apply ratio and book,Corporate actions,1,24.0,1208.59
+T56116,Broker C,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,24.0,329.5
+T56189,Broker C,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,25.0,11207.3
+T56148,Broker A,Stock,Residual cash missing,Chase broker for cash,Transfers,1,25.0,3388.5
+T56190,Broker B,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,25.0,2800.54
+T56195,Broker D,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,25.0,2716.36
+T56193,Broker F,Stock,Residual cash missing,Chase broker for cash,Transfers,1,25.0,1334.51
+T56159,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,25.0,1319.44
+T56233,Broker A,Stock,Wrong security code,Send corrected code to broker,Transfers,1,26.0,2214.72
+T56223,Broker C,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,26.0,1792.92
+T56200,Broker E,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,26.0,205.24
+T56280,Broker D,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,27.0,3436.16
+T56288,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,27.0,2224.58
+T56297,Broker C,Stock,Residual cash missing,Chase broker for cash,Transfers,1,27.0,1851.82
+T56274,Broker F,Stock,Residual cash missing,Chase broker for cash,Transfers,1,27.0,1129.05
+T56290,Broker A,Stock,Residual cash missing,Chase broker for cash,Transfers,1,27.0,258.38
+T56348,Broker A,Stock,Fractional shares not transferable,Sell fraction and move as cash,Dealing,1,28.0,3747.7
+T56388,Broker C,Stock,Wrong security code,Send corrected code to broker,Transfers,1,29.0,3570.84
+T56371,Broker B,Stock,Name or account mismatch,Ask client to confirm details,Client support,0,29.0,399.84

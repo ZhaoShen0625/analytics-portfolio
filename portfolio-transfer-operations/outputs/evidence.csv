@@ -1,0 +1,7 @@
+finding,count,late_pct,median_days
+Residual cash missing,287,14.6,16.1
+Name or account mismatch,261,52.9,23.2
+Wrong security code,131,31.3,26.5
+Quantity mismatch,75,20.0,24.8
+Fractional shares not transferable,61,3.3,19.5
+Corporate action in transit,27,14.8,21.8
