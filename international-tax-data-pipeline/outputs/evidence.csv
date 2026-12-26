@@ -1,0 +1,71 @@
+market,quarter,line,amount_return,amount_ledger,difference,explained,unexplained
+Market A,1,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market A,2,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market A,3,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market A,4,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market B,1,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market B,2,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market B,3,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market B,4,Tax on fees,0.0,0.0,0.0,0.0,0.0
+Market C,1,Tax on fees,507.08,588.76,-81.67,-81.67,0.0
+Market C,2,Tax on fees,511.19,592.12,-80.93,-80.93,0.0
+Market C,3,Tax on fees,537.61,625.42,-87.8,-87.8,0.0
+Market C,4,Tax on fees,531.66,615.0,-83.34,-83.34,0.0
+Market D,1,Tax on fees,261.16,303.32,-42.16,-42.16,-0.0
+Market D,2,Tax on fees,239.28,280.48,-41.2,-41.2,-0.0
+Market D,3,Tax on fees,258.69,298.88,-40.19,-40.19,-0.0
+Market D,4,Tax on fees,259.35,298.56,-39.21,-39.21,-0.0
+Market E,1,Tax on fees,497.0,573.94,-76.94,-76.94,0.0
+Market E,2,Tax on fees,452.16,539.92,-87.76,-87.76,0.0
+Market E,3,Tax on fees,469.78,556.02,-86.24,-86.24,0.0
+Market E,4,Tax on fees,494.33,559.75,-65.42,-65.42,-0.0
+Market F,3,Tax on fees,662.03,0.0,662.03,662.03,0.0
+Market F,4,Tax on fees,221.52,0.0,221.52,221.52,0.0
+Market A,1,Reverse charge,27061.26,19634.43,7426.83,7426.83,0.0
+Market A,2,Reverse charge,21644.35,18651.94,2992.41,2992.41,-0.0
+Market A,3,Reverse charge,16333.87,10111.16,6222.71,6222.71,-0.0
+Market A,4,Reverse charge,21386.82,17301.99,4084.83,4084.83,-0.0
+Market B,1,Reverse charge,26129.49,17594.5,8534.98,8534.98,-0.0
+Market B,2,Reverse charge,13030.76,8571.65,4459.11,4459.11,0.0
+Market B,3,Reverse charge,11929.36,9547.38,2381.97,2381.97,0.0
+Market B,4,Reverse charge,8541.79,7366.59,1175.2,1175.2,0.0
+Market C,1,Reverse charge,208.69,156.24,52.45,52.45,0.0
+Market C,2,Reverse charge,695.67,346.46,349.21,349.21,0.0
+Market C,3,Reverse charge,280.29,234.74,45.56,45.56,0.0
+Market C,4,Reverse charge,470.23,237.08,233.14,233.14,-0.0
+Market D,1,Reverse charge,1547.22,1205.49,341.74,341.74,0.0
+Market D,2,Reverse charge,2872.12,1974.82,897.3,897.3,0.0
+Market D,3,Reverse charge,1787.44,1330.93,456.51,456.51,-0.0
+Market D,4,Reverse charge,5993.03,4892.86,1100.17,1100.17,0.0
+Market E,1,Reverse charge,877.29,490.63,386.66,386.66,-0.0
+Market E,2,Reverse charge,841.91,322.21,519.71,519.71,0.0
+Market E,3,Reverse charge,1334.05,789.07,544.99,544.99,0.0
+Market E,4,Reverse charge,1384.65,862.27,522.39,522.39,-0.0
+Market F,1,Reverse charge,397.61,269.2,128.41,128.41,0.0
+Market F,2,Reverse charge,625.67,463.08,162.58,162.58,0.0
+Market F,3,Reverse charge,254.16,243.73,10.42,10.42,-0.0
+Market F,4,Reverse charge,513.79,218.22,295.57,295.57,-0.0
+Market A,1,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market A,2,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market A,3,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market A,4,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market B,1,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market B,2,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market B,3,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market B,4,Withholding tax,0.0,0.0,0.0,0.0,0.0
+Market C,1,Withholding tax,1391.27,1391.27,0.0,0.0,0.0
+Market C,2,Withholding tax,4637.78,4637.78,0.0,0.0,0.0
+Market C,3,Withholding tax,1868.63,1868.63,0.0,0.0,0.0
+Market C,4,Withholding tax,3134.83,3134.83,0.0,0.0,0.0
+Market D,1,Withholding tax,2062.96,2062.96,0.0,0.0,0.0
+Market D,2,Withholding tax,3829.5,3829.5,0.0,0.0,0.0
+Market D,3,Withholding tax,2383.26,2383.26,0.0,0.0,0.0
+Market D,4,Withholding tax,7990.71,7990.71,0.0,0.0,0.0
+Market E,1,Withholding tax,4112.29,2741.53,1370.76,1370.76,-0.0
+Market E,2,Withholding tax,3946.47,2630.98,1315.49,1315.49,0.0
+Market E,3,Withholding tax,6253.36,4168.91,2084.46,2084.45,0.0
+Market E,4,Withholding tax,6490.56,4327.04,2163.52,2163.52,0.0
+Market F,1,Withholding tax,1472.62,1472.62,0.0,0.0,0.0
+Market F,2,Withholding tax,2317.28,2317.28,0.0,0.0,0.0
+Market F,3,Withholding tax,941.32,941.32,0.0,0.0,0.0
+Market F,4,Withholding tax,1902.93,1902.93,0.0,0.0,0.0

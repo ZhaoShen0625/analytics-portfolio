@@ -1,0 +1,13 @@
+company,segment,arr,growth,retention,margin,recurring,top10,founder_owned,unit,margin_known,score,stable_pct
+Company 062,Field service,2.557,0.153,0.982,0.274,0.991,0.061,True,GBP m,True,84.582,100.0
+Company 110,Identity and access,3.069,0.202,0.97,0.115,0.98,0.278,True,GBP m,True,73.951,100.0
+Company 082,Identity and access,6.261,0.271,0.916,0.148,0.996,0.175,True,GBP m,True,73.933,100.0
+Company 094,Identity and access,3.872,0.307,0.945,0.07,0.88,0.24,True,GBP m,True,71.057,99.8
+Company 015,Legal,4.761,0.118,0.99,0.412,0.788,0.415,True,GBP m,True,69.543,99.35
+Company 132,Field service,7.097,0.102,0.96,0.117,0.888,0.076,True,GBP m,True,67.294,98.7
+Company 090,Field service,5.283,0.173,0.979,0.137,0.855,0.33,True,GBP m,False,67.16,99.45
+Company 054,Identity and access,8.904,0.431,0.88,0.264,0.915,0.392,True,GBP m,True,66.877,89.0
+Company 012,Fleet,5.334,0.162,0.895,0.2,0.991,0.172,True,GBP m,True,65.486,93.6
+Company 009,Property,2.802,0.123,0.977,0.131,0.785,0.224,True,GBP m,True,63.62,83.4
+Company 123,Field service,3.496,0.216,0.937,0.123,0.941,0.481,True,GBP m,True,63.061,75.0
+Company 135,Property,2.478,0.002,0.94,0.339,0.964,0.406,True,GBP m,True,62.734,68.35

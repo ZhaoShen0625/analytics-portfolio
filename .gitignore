@@ -7,3 +7,5 @@ gb-power-market-model/outputs/hourly_inputs.csv
 credit-decisioning-ifrs9/data/
 data/raw/motor_*
 data/raw/loans_*
+data/raw/owid_*
+data/raw/oil_*

@@ -1,0 +1,27 @@
+{
+  "title": "International Tax Data Pipeline",
+  "headline": "From raw records to checked returns",
+  "metrics": {
+    "transactions": 60000.0,
+    "cost_lines": 1400.0,
+    "markets": 6.0,
+    "returns_lines": 70.0,
+    "tests": 6.0,
+    "tests_failed": 0.0,
+    "return_total_k": 226.78014,
+    "ledger_total_k": 176.45037,
+    "net_difference_k": 50.32977,
+    "underpaid_k": 51.14263,
+    "overpaid_k": 0.81286,
+    "unexplained_gbp": 0.0,
+    "lines_differing": 42.0,
+    "new_market_quarterly_fees": 2896.0841,
+    "new_market_threshold": 50000.0,
+    "quarters_to_threshold": 18.0,
+    "Promotions and refunds taxed": -0.81286,
+    "New market not set up for tax": 0.88355,
+    "Old withholding rate used": 6.93423,
+    "Reverse charge missed on marketing": 43.32485
+  },
+  "public_data_sources": {}
+}

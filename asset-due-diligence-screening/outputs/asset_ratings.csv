@@ -1,0 +1,421 @@
+asset,type,country,country_risk,cash_heavy,doc_registry,doc_ownership,doc_identity,doc_funds,owners_25,largest,cleared,true_match,only_combined,exact_name_hit,missing,points,rating,next_step
+A000,Private company,United Kingdom,Low,0,1,1,1,1,2,0.627,False,,False,False,0,0,Low,Standard checks
+A001,Real estate,France,Low,0,1,1,1,1,2,0.509,False,,False,False,0,0,Low,Standard checks
+A002,Private loan,Netherlands,Low,0,1,1,1,1,3,0.352,False,,False,False,0,0,Low,Standard checks
+A003,Real estate,Country M2,Medium,0,1,0,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A004,Private company,Country M1,Medium,0,0,1,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A005,Private loan,Country M3,Medium,0,0,1,1,1,2,0.396,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A006,Private loan,Country M3,Medium,0,1,1,1,1,2,0.554,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A007,Private company,Country M3,Medium,1,1,1,1,1,2,0.471,False,,False,False,0,4,High,Enhanced checks
+A008,Private company,Netherlands,Low,1,1,0,1,1,2,0.675,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A009,Private loan,Country M1,Medium,0,1,0,1,1,2,0.919,True,,False,True,1,3,Medium,"Standard checks, review in 12 months"
+A010,Private company,Country H2,High,0,1,1,1,0,3,0.371,False,,False,False,1,5,High,Enhanced checks
+A011,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A012,Real estate,United Kingdom,Low,1,1,1,1,1,2,0.437,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A013,Real estate,Netherlands,Low,0,1,1,1,1,2,0.568,False,,False,False,0,0,Low,Standard checks
+A014,Private company,Country M1,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A015,Private company,France,Low,0,1,1,1,1,2,0.576,False,,False,False,0,0,Low,Standard checks
+A016,Infrastructure,Country H2,High,0,1,1,1,0,2,0.42,False,Sanctions,True,False,1,5,Stop and escalate,"Freeze onboarding, senior compliance review"
+A017,Real estate,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A018,Real estate,Germany,Low,0,1,1,1,1,3,0.397,False,Sanctions,False,False,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A019,Private company,United Kingdom,Low,0,1,0,1,1,2,0.5,False,,False,False,1,1,Low,Standard checks
+A020,Private company,United Kingdom,Low,0,1,1,1,1,2,0.672,False,,False,False,0,0,Low,Standard checks
+A021,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A022,Private company,Country M3,Medium,0,1,1,0,1,2,0.584,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A023,Real estate,Country H1,High,0,0,0,1,1,1,1.0,False,,False,False,2,6,High,Enhanced checks
+A024,Private company,France,Low,0,1,0,1,1,2,0.597,False,,False,False,1,1,Low,Standard checks
+A025,Real estate,Country M3,Medium,0,1,1,1,0,1,0.789,True,,False,True,1,3,Medium,"Standard checks, review in 12 months"
+A026,Private company,Germany,Low,0,0,1,1,1,2,0.56,False,,False,False,1,1,Low,Standard checks
+A027,Infrastructure,Netherlands,Low,0,1,1,0,0,2,0.409,True,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A028,Private loan,Country H1,High,0,1,1,1,1,2,0.496,False,,False,False,0,4,High,Enhanced checks
+A029,Infrastructure,Country M1,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A030,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A031,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,Sanctions,False,True,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A032,Real estate,United Kingdom,Low,0,1,1,1,1,2,0.561,False,,False,False,0,0,Low,Standard checks
+A033,Private company,Netherlands,Low,1,1,1,1,1,2,0.573,True,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A034,Private company,France,Low,1,1,1,1,1,3,0.409,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A035,Real estate,United Kingdom,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A036,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.45,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A037,Private company,United Kingdom,Low,0,1,1,1,1,2,0.553,False,,False,False,0,0,Low,Standard checks
+A038,Private loan,Germany,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A039,Private company,Netherlands,Low,0,1,0,1,1,1,0.575,False,,False,False,1,1,Low,Standard checks
+A040,Private company,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A041,Private loan,Netherlands,Low,1,1,1,1,0,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A042,Private company,Country M3,Medium,0,1,1,1,1,2,0.42,False,Political exposure,True,False,0,5,High,Enhanced checks
+A043,Private loan,Country M3,Medium,0,1,1,1,1,3,0.596,True,,False,True,0,2,Medium,"Standard checks, review in 12 months"
+A044,Private company,France,Low,0,1,1,1,1,2,0.705,False,,False,False,0,0,Low,Standard checks
+A045,Private company,Netherlands,Low,0,1,1,1,1,3,0.417,False,,False,False,0,0,Low,Standard checks
+A046,Private loan,Germany,Low,0,1,1,1,1,3,0.382,False,,False,False,0,0,Low,Standard checks
+A047,Private loan,Netherlands,Low,0,1,1,1,0,1,1.0,True,,False,True,1,1,Low,Standard checks
+A048,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,True,,False,True,0,0,Low,Standard checks
+A049,Private loan,Germany,Low,0,1,1,1,1,2,0.389,False,,False,False,0,0,Low,Standard checks
+A050,Real estate,Germany,Low,0,1,1,1,1,2,0.487,False,,False,False,0,0,Low,Standard checks
+A051,Private loan,Country M3,Medium,0,1,1,1,1,1,1.0,True,,False,True,0,2,Medium,"Standard checks, review in 12 months"
+A052,Real estate,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A053,Private company,Country M1,Medium,0,1,0,1,0,2,0.447,False,,False,False,2,4,High,Enhanced checks
+A054,Private company,Germany,Low,0,1,1,1,1,2,0.606,False,,False,False,0,0,Low,Standard checks
+A055,Real estate,Country M1,Medium,0,1,1,0,1,2,0.691,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A056,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.579,False,,False,False,0,0,Low,Standard checks
+A057,Real estate,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A058,Infrastructure,Netherlands,Low,0,1,1,1,1,1,0.789,False,,False,False,0,0,Low,Standard checks
+A059,Real estate,United Kingdom,Low,0,1,1,1,0,1,1.0,True,,False,False,1,1,Low,Standard checks
+A060,Private company,Germany,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A061,Real estate,Country H2,High,0,1,1,1,1,1,0.753,False,,False,False,0,4,High,Enhanced checks
+A062,Real estate,Country M3,Medium,0,1,1,1,1,2,0.638,True,,False,True,0,2,Medium,"Standard checks, review in 12 months"
+A063,Private loan,United Kingdom,Low,0,1,1,1,1,1,0.887,False,,False,False,0,0,Low,Standard checks
+A064,Private company,France,Low,0,1,1,1,1,2,0.64,False,,False,False,0,0,Low,Standard checks
+A065,Private loan,France,Low,0,1,1,0,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A066,Private company,France,Low,0,1,1,1,1,2,0.552,False,,False,False,0,0,Low,Standard checks
+A067,Private loan,Country M1,Medium,0,0,1,1,1,2,0.698,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A068,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A069,Private company,France,Low,0,1,1,1,1,2,0.547,False,,False,False,0,0,Low,Standard checks
+A070,Real estate,Country M2,Medium,0,1,1,1,1,1,0.85,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A071,Private company,Country M2,Medium,1,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A072,Infrastructure,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A073,Infrastructure,Germany,Low,0,1,1,1,1,3,0.374,True,,False,True,0,0,Low,Standard checks
+A074,Private loan,France,Low,0,1,1,1,1,2,0.718,False,,False,False,0,0,Low,Standard checks
+A075,Private company,United Kingdom,Low,0,0,1,1,1,2,0.522,False,,False,False,1,1,Low,Standard checks
+A076,Real estate,France,Low,0,1,1,1,1,2,0.447,False,,False,False,0,0,Low,Standard checks
+A077,Infrastructure,Country H2,High,0,1,1,1,1,3,0.404,False,,False,False,0,4,High,Enhanced checks
+A078,Private company,Netherlands,Low,0,1,1,1,1,1,1.0,True,,False,True,0,0,Low,Standard checks
+A079,Private loan,Netherlands,Low,1,1,1,1,1,2,0.412,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A080,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.447,False,,False,False,0,0,Low,Standard checks
+A081,Infrastructure,Country H1,High,0,1,1,1,1,3,0.346,False,,False,False,0,4,High,Enhanced checks
+A082,Private company,Netherlands,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A083,Private company,Country M3,Medium,1,1,1,1,1,2,0.415,False,,False,False,0,4,High,Enhanced checks
+A084,Private company,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A085,Private company,Country M1,Medium,0,1,1,1,1,2,0.659,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A086,Private loan,Country M2,Medium,0,1,1,1,1,2,0.42,False,Political exposure,True,False,0,5,High,Enhanced checks
+A087,Private company,Netherlands,Low,0,1,0,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A088,Infrastructure,Netherlands,Low,0,1,1,1,1,2,0.539,False,,False,False,0,0,Low,Standard checks
+A089,Private company,United Kingdom,Low,0,0,1,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A090,Private loan,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A091,Infrastructure,Country M3,Medium,0,1,1,1,1,2,0.538,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A092,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A093,Private company,Country M3,Medium,0,1,1,1,1,2,0.701,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A094,Private company,Netherlands,Low,0,0,1,1,0,2,0.539,True,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A095,Private loan,United Kingdom,Low,0,1,1,1,0,2,0.456,False,,False,False,1,1,Low,Standard checks
+A096,Private company,United Kingdom,Low,0,1,1,1,1,1,0.889,False,,False,False,0,0,Low,Standard checks
+A097,Private company,France,Low,0,1,1,1,1,1,1.0,True,,False,False,0,0,Low,Standard checks
+A098,Real estate,Country M3,Medium,0,1,1,0,1,2,0.708,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A099,Infrastructure,United Kingdom,Low,0,0,0,1,1,2,0.41,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A100,Private company,Country M1,Medium,0,1,1,0,1,2,0.486,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A101,Infrastructure,Country H1,High,0,1,1,1,1,2,0.719,False,,False,False,0,4,High,Enhanced checks
+A102,Infrastructure,United Kingdom,Low,0,1,1,0,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A103,Real estate,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A104,Infrastructure,France,Low,0,1,1,1,1,2,0.459,False,,False,False,0,0,Low,Standard checks
+A105,Infrastructure,France,Low,0,1,0,1,1,1,1.0,False,Sanctions,False,False,1,1,Stop and escalate,"Freeze onboarding, senior compliance review"
+A106,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A107,Private loan,United Kingdom,Low,0,0,1,1,1,2,0.482,False,,False,False,1,1,Low,Standard checks
+A108,Private company,Germany,Low,1,1,1,1,1,1,0.763,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A109,Private company,Country M2,Medium,0,1,1,1,1,2,0.592,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A110,Real estate,Country M3,Medium,0,1,1,1,1,2,0.519,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A111,Real estate,France,Low,1,1,0,1,1,2,0.747,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A112,Infrastructure,Germany,Low,1,1,0,1,1,1,1.0,True,,False,True,1,3,Medium,"Standard checks, review in 12 months"
+A113,Private company,France,Low,0,1,1,1,1,2,0.669,True,,False,False,0,0,Low,Standard checks
+A114,Private company,United Kingdom,Low,0,1,0,1,1,1,0.789,False,,False,False,1,1,Low,Standard checks
+A115,Private loan,Country M3,Medium,0,1,0,1,1,1,0.835,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A116,Real estate,Country M2,Medium,0,1,1,1,1,1,0.78,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A117,Real estate,Germany,Low,0,1,1,1,1,3,0.428,True,,False,True,0,0,Low,Standard checks
+A118,Private company,Country H2,High,0,1,1,1,1,2,0.608,False,Political exposure,False,True,0,7,High,Enhanced checks
+A119,Private loan,Netherlands,Low,0,1,1,1,1,2,0.598,False,,False,False,0,0,Low,Standard checks
+A120,Private loan,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A121,Private company,Netherlands,Low,0,1,1,1,1,1,0.59,False,,False,False,0,0,Low,Standard checks
+A122,Private loan,Netherlands,Low,0,1,1,1,1,2,0.628,False,,False,False,0,0,Low,Standard checks
+A123,Private company,Country M3,Medium,0,1,1,1,1,2,0.473,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A124,Real estate,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A125,Private company,United Kingdom,Low,0,1,1,1,1,3,0.418,False,,False,False,0,0,Low,Standard checks
+A126,Infrastructure,United Kingdom,Low,0,1,1,1,1,2,0.618,False,,False,False,0,0,Low,Standard checks
+A127,Real estate,France,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A128,Infrastructure,United Kingdom,Low,0,1,1,1,1,2,0.578,False,,False,False,0,0,Low,Standard checks
+A129,Real estate,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A130,Private loan,Netherlands,Low,0,1,1,1,1,2,0.715,False,,False,False,0,0,Low,Standard checks
+A131,Real estate,France,Low,0,1,0,1,1,2,0.567,False,,False,False,1,1,Low,Standard checks
+A132,Infrastructure,France,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A133,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A134,Private company,France,Low,0,0,1,1,1,2,0.663,False,,False,False,1,1,Low,Standard checks
+A135,Real estate,Netherlands,Low,0,1,1,1,1,2,0.635,False,Sanctions,False,True,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A136,Private loan,United Kingdom,Low,0,1,1,0,1,2,0.575,False,,False,False,1,1,Low,Standard checks
+A137,Infrastructure,Germany,Low,0,1,1,1,1,2,0.66,True,,False,True,0,0,Low,Standard checks
+A138,Private company,United Kingdom,Low,0,1,0,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A139,Private company,France,Low,0,1,1,1,1,3,0.368,False,,False,False,0,0,Low,Standard checks
+A140,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,True,,False,True,0,0,Low,Standard checks
+A141,Private company,Netherlands,Low,0,1,1,1,1,2,0.52,False,,False,False,0,0,Low,Standard checks
+A142,Private loan,Netherlands,Low,0,1,0,1,1,2,0.6,False,,False,False,1,1,Low,Standard checks
+A143,Real estate,Country M3,Medium,0,1,1,1,1,2,0.42,False,Sanctions,True,True,0,2,Stop and escalate,"Freeze onboarding, senior compliance review"
+A144,Private company,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A145,Real estate,Country M2,Medium,0,1,0,1,0,1,1.0,False,,False,False,2,4,High,Enhanced checks
+A146,Private company,France,Low,0,1,1,1,1,3,0.473,False,,False,False,0,0,Low,Standard checks
+A147,Private company,France,Low,1,1,1,1,1,2,0.676,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A148,Private loan,Germany,Low,1,1,1,1,1,2,0.56,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A149,Private loan,Netherlands,Low,0,1,1,1,0,3,0.381,False,,False,False,1,1,Low,Standard checks
+A150,Private company,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A151,Real estate,France,Low,0,1,1,0,0,1,0.812,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A152,Private loan,Germany,Low,0,1,0,1,1,1,1.0,True,,False,True,1,1,Low,Standard checks
+A153,Real estate,Country M3,Medium,0,1,1,1,1,2,0.49,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A154,Private company,Country M2,Medium,0,1,1,1,1,1,0.562,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A155,Infrastructure,Country M3,Medium,0,1,1,1,1,2,0.518,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A156,Infrastructure,Country M1,Medium,0,1,1,1,1,2,0.529,True,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A157,Real estate,Netherlands,Low,0,1,1,1,1,1,0.61,False,,False,False,0,0,Low,Standard checks
+A158,Private company,Country H1,High,0,0,1,0,1,2,0.524,False,,False,False,2,6,High,Enhanced checks
+A159,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A160,Private company,Netherlands,Low,0,1,0,1,1,1,0.579,False,,False,False,1,1,Low,Standard checks
+A161,Private company,Country M3,Medium,1,1,1,1,0,2,0.558,False,,False,False,1,5,High,Enhanced checks
+A162,Private company,Germany,Low,0,1,1,1,1,3,0.392,False,Sanctions,False,False,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A163,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.545,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A164,Private company,Germany,Low,0,1,1,1,1,2,0.564,True,,False,True,0,0,Low,Standard checks
+A165,Real estate,Country M2,Medium,1,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A166,Private company,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A167,Real estate,France,Low,0,1,1,1,1,2,0.542,False,,False,False,0,0,Low,Standard checks
+A168,Real estate,France,Low,0,1,0,1,1,2,0.433,False,,False,False,1,1,Low,Standard checks
+A169,Private company,United Kingdom,Low,0,1,1,1,1,1,0.78,False,,False,False,0,0,Low,Standard checks
+A170,Private company,France,Low,0,1,1,1,1,2,0.453,False,,False,False,0,0,Low,Standard checks
+A171,Private loan,France,Low,0,1,1,1,1,1,0.622,False,,False,False,0,0,Low,Standard checks
+A172,Infrastructure,Germany,Low,0,1,1,1,1,2,0.4,False,,False,False,0,0,Low,Standard checks
+A173,Private company,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A174,Real estate,France,Low,0,1,1,1,0,2,0.734,False,,False,False,1,1,Low,Standard checks
+A175,Private company,United Kingdom,Low,0,1,1,1,1,2,0.42,False,Political exposure,True,False,0,3,Medium,"Standard checks, review in 12 months"
+A176,Real estate,France,Low,0,1,1,1,1,2,0.566,False,,False,False,0,0,Low,Standard checks
+A177,Infrastructure,Germany,Low,0,1,1,1,1,2,0.696,False,,False,False,0,0,Low,Standard checks
+A178,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A179,Private company,Country M1,Medium,0,1,1,1,1,2,0.656,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A180,Private loan,France,Low,0,1,1,1,1,2,0.718,False,,False,False,0,0,Low,Standard checks
+A181,Real estate,United Kingdom,Low,0,1,1,1,1,1,0.664,False,,False,False,0,0,Low,Standard checks
+A182,Private company,Country M3,Medium,0,1,1,1,1,2,0.74,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A183,Private loan,Country M3,Medium,0,1,0,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A184,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A185,Private loan,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A186,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.71,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A187,Private company,France,Low,0,1,1,0,0,1,1.0,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A188,Private company,Netherlands,Low,0,1,1,1,1,2,0.421,False,,False,False,0,0,Low,Standard checks
+A189,Private company,Netherlands,Low,0,1,1,1,1,1,0.592,False,,False,False,0,0,Low,Standard checks
+A190,Private loan,Country M2,Medium,0,1,1,1,1,2,0.611,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A191,Infrastructure,France,Low,0,0,1,1,1,2,0.626,False,,False,False,1,1,Low,Standard checks
+A192,Infrastructure,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A193,Private company,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A194,Real estate,France,Low,0,1,1,1,1,2,0.552,False,,False,False,0,0,Low,Standard checks
+A195,Private company,United Kingdom,Low,0,1,1,1,1,3,0.43,True,,False,True,0,0,Low,Standard checks
+A196,Real estate,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A197,Private company,Country M1,Medium,0,1,1,1,1,2,0.586,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A198,Real estate,Country H1,High,0,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A199,Private loan,Country H2,High,0,1,1,1,0,2,0.613,False,,False,False,1,5,High,Enhanced checks
+A200,Infrastructure,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A201,Real estate,United Kingdom,Low,0,1,1,1,1,2,0.731,False,,False,False,0,0,Low,Standard checks
+A202,Private company,France,Low,0,1,1,1,1,1,0.802,False,,False,False,0,0,Low,Standard checks
+A203,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A204,Real estate,Germany,Low,0,1,1,1,1,2,0.505,False,,False,False,0,0,Low,Standard checks
+A205,Private company,Netherlands,Low,1,1,1,0,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A206,Real estate,Country H2,High,1,1,1,1,1,1,1.0,False,,False,False,0,6,High,Enhanced checks
+A207,Private loan,Netherlands,Low,0,0,1,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A208,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.507,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A209,Private loan,Country H2,High,1,1,1,1,1,1,0.545,False,,False,False,0,6,High,Enhanced checks
+A210,Real estate,Germany,Low,0,1,1,1,1,2,0.645,False,,False,False,0,0,Low,Standard checks
+A211,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.42,False,Political exposure,False,False,0,3,Medium,"Standard checks, review in 12 months"
+A212,Real estate,Germany,Low,1,0,1,1,1,1,0.842,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A213,Private loan,Country M3,Medium,0,1,1,1,1,2,0.536,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A214,Private company,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A215,Real estate,France,Low,0,1,0,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A216,Private loan,Country H1,High,0,1,0,1,1,1,1.0,False,,False,False,1,5,High,Enhanced checks
+A217,Private company,Country H2,High,0,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A218,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A219,Private company,Netherlands,Low,0,1,1,1,1,3,0.349,False,,False,False,0,0,Low,Standard checks
+A220,Infrastructure,United Kingdom,Low,0,1,1,1,1,2,0.502,False,,False,False,0,0,Low,Standard checks
+A221,Infrastructure,Netherlands,Low,0,1,1,1,1,2,0.605,False,,False,False,0,0,Low,Standard checks
+A222,Private loan,Germany,Low,0,1,0,1,1,2,0.559,False,,False,False,1,1,Low,Standard checks
+A223,Real estate,Country M1,Medium,0,1,1,1,1,2,0.497,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A224,Private loan,United Kingdom,Low,0,1,0,1,1,1,0.804,False,,False,False,1,1,Low,Standard checks
+A225,Private loan,Country H1,High,1,1,1,1,1,2,0.842,False,Political exposure,False,False,0,9,High,Enhanced checks
+A226,Infrastructure,Germany,Low,0,1,1,1,1,2,0.662,False,,False,False,0,0,Low,Standard checks
+A227,Private loan,Country M2,Medium,0,1,1,1,1,2,0.702,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A228,Private loan,Germany,Low,0,1,1,1,1,2,0.631,True,,False,True,0,0,Low,Standard checks
+A229,Private company,Netherlands,Low,0,1,1,1,1,2,0.742,False,,False,False,0,0,Low,Standard checks
+A230,Infrastructure,Country M1,Medium,1,1,1,1,1,2,0.502,False,,False,False,0,4,High,Enhanced checks
+A231,Private company,Country M3,Medium,0,1,1,1,1,1,0.757,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A232,Private company,France,Low,0,1,1,1,1,2,0.574,False,,False,False,0,0,Low,Standard checks
+A233,Private company,Netherlands,Low,0,1,1,1,1,2,0.614,False,,False,False,0,0,Low,Standard checks
+A234,Real estate,Germany,Low,0,1,1,1,1,1,0.582,False,,False,False,0,0,Low,Standard checks
+A235,Private company,Germany,Low,0,1,1,1,1,1,1.0,True,,False,False,0,0,Low,Standard checks
+A236,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.565,False,,False,False,0,0,Low,Standard checks
+A237,Infrastructure,Netherlands,Low,0,0,1,1,1,2,0.528,False,,False,False,1,1,Low,Standard checks
+A238,Private company,Country M3,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A239,Infrastructure,United Kingdom,Low,0,1,1,1,1,2,0.549,False,,False,False,0,0,Low,Standard checks
+A240,Real estate,Netherlands,Low,0,1,1,1,0,2,0.42,False,Political exposure,True,False,1,4,High,Enhanced checks
+A241,Real estate,Country M3,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A242,Private loan,France,Low,0,0,0,1,1,1,1.0,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A243,Private loan,United Kingdom,Low,0,1,1,1,1,3,0.394,True,,False,True,0,0,Low,Standard checks
+A244,Real estate,Netherlands,Low,1,1,1,0,1,1,1.0,True,,False,True,1,3,Medium,"Standard checks, review in 12 months"
+A245,Private company,France,Low,0,1,1,1,1,2,0.706,False,,False,False,0,0,Low,Standard checks
+A246,Infrastructure,France,Low,0,1,0,1,1,2,0.54,False,,False,False,1,1,Low,Standard checks
+A247,Private company,France,Low,0,0,0,1,1,1,0.837,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A248,Private company,France,Low,0,1,1,1,1,3,0.396,False,,False,False,0,0,Low,Standard checks
+A249,Private company,France,Low,0,1,1,1,1,2,0.608,False,,False,False,0,0,Low,Standard checks
+A250,Infrastructure,United Kingdom,Low,0,0,1,1,1,2,0.731,False,,False,False,1,1,Low,Standard checks
+A251,Private loan,France,Low,0,1,1,1,1,2,0.571,False,,False,False,0,0,Low,Standard checks
+A252,Infrastructure,United Kingdom,Low,1,1,1,1,1,3,0.394,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A253,Real estate,Country H1,High,0,0,1,1,1,2,0.493,False,,False,False,1,5,High,Enhanced checks
+A254,Real estate,United Kingdom,Low,0,1,1,1,1,2,0.606,True,,False,False,0,0,Low,Standard checks
+A255,Private company,Netherlands,Low,0,1,1,1,1,1,0.961,False,,False,False,0,0,Low,Standard checks
+A256,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,0.626,False,,False,False,0,0,Low,Standard checks
+A257,Infrastructure,Country M3,Medium,0,1,0,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A258,Private loan,United Kingdom,Low,0,1,1,1,1,1,0.682,False,,False,False,0,0,Low,Standard checks
+A259,Private company,France,Low,0,1,1,1,1,2,0.647,False,,False,False,0,0,Low,Standard checks
+A260,Private loan,France,Low,0,1,1,1,1,2,0.6,True,,False,False,0,0,Low,Standard checks
+A261,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.42,False,Political exposure,True,True,0,5,High,Enhanced checks
+A262,Private company,Germany,Low,0,1,1,1,1,2,0.632,True,,False,True,0,0,Low,Standard checks
+A263,Private loan,Germany,Low,0,1,1,1,1,2,0.731,False,,False,False,0,0,Low,Standard checks
+A264,Infrastructure,Netherlands,Low,0,1,0,1,1,2,0.41,False,,False,False,1,1,Low,Standard checks
+A265,Private loan,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A266,Real estate,Country M1,Medium,0,1,1,1,1,2,0.555,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A267,Private company,France,Low,0,1,1,1,0,1,1.0,False,,False,False,1,1,Low,Standard checks
+A268,Real estate,Country M3,Medium,0,1,1,1,1,2,0.512,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A269,Private company,United Kingdom,Low,0,1,1,1,1,2,0.502,False,,False,False,0,0,Low,Standard checks
+A270,Private company,Country M3,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A271,Private loan,Germany,Low,1,1,1,1,1,2,0.455,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A272,Private company,Netherlands,Low,0,1,1,1,1,2,0.47,False,,False,False,0,0,Low,Standard checks
+A273,Private company,France,Low,1,1,0,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A274,Private company,Country M2,Medium,0,1,1,1,1,3,0.426,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A275,Infrastructure,France,Low,0,1,1,1,1,3,0.394,False,,False,False,0,0,Low,Standard checks
+A276,Private loan,United Kingdom,Low,0,1,0,1,0,3,0.549,True,,False,True,2,2,Medium,"Standard checks, review in 12 months"
+A277,Infrastructure,Country M2,Medium,0,1,1,1,1,3,0.353,True,,False,True,0,2,Medium,"Standard checks, review in 12 months"
+A278,Infrastructure,Germany,Low,0,1,1,1,1,2,0.591,False,,False,False,0,0,Low,Standard checks
+A279,Private company,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A280,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A281,Private loan,Netherlands,Low,0,1,1,1,1,2,0.446,False,,False,False,0,0,Low,Standard checks
+A282,Private company,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A283,Private company,Country M3,Medium,0,1,1,1,0,2,0.636,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A284,Private company,Country M3,Medium,1,1,1,1,1,2,0.59,False,,False,False,0,4,High,Enhanced checks
+A285,Real estate,Country M2,Medium,0,1,1,1,1,1,1.0,True,,False,True,0,2,Medium,"Standard checks, review in 12 months"
+A286,Private loan,France,Low,0,0,1,1,0,2,0.637,False,Sanctions,False,True,2,2,Stop and escalate,"Freeze onboarding, senior compliance review"
+A287,Private company,United Kingdom,Low,0,1,1,1,1,2,0.529,False,,False,False,0,0,Low,Standard checks
+A288,Real estate,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A289,Private company,Netherlands,Low,0,1,1,1,1,3,0.355,False,,False,False,0,0,Low,Standard checks
+A290,Private loan,Country M2,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A291,Private loan,Netherlands,Low,0,1,1,1,1,2,0.554,False,,False,False,0,0,Low,Standard checks
+A292,Real estate,Country M2,Medium,0,1,1,1,1,2,0.651,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A293,Infrastructure,Netherlands,Low,0,1,1,0,1,1,0.792,False,,False,False,1,1,Low,Standard checks
+A294,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A295,Private loan,Country M1,Medium,0,1,1,1,1,3,0.4,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A296,Real estate,Germany,Low,0,1,1,1,1,2,0.566,False,,False,False,0,0,Low,Standard checks
+A297,Real estate,Country H1,High,0,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A298,Private company,Netherlands,Low,0,1,1,1,1,1,0.869,False,,False,False,0,0,Low,Standard checks
+A299,Infrastructure,United Kingdom,Low,0,1,1,1,1,3,0.371,False,Sanctions,False,False,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A300,Private company,Country M1,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A301,Private company,France,Low,0,1,1,1,1,2,0.488,False,,False,False,0,0,Low,Standard checks
+A302,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A303,Private loan,Country M3,Medium,0,1,1,1,1,3,0.447,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A304,Private company,Country M1,Medium,0,1,1,1,1,1,0.606,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A305,Private loan,Germany,Low,0,1,1,1,1,2,0.69,False,,False,False,0,0,Low,Standard checks
+A306,Private company,Country H2,High,0,1,0,1,0,3,0.441,False,,False,False,2,6,High,Enhanced checks
+A307,Private loan,France,Low,1,1,1,1,1,2,0.701,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A308,Private company,United Kingdom,Low,0,1,1,1,0,1,0.752,False,,False,False,1,1,Low,Standard checks
+A309,Private company,France,Low,0,1,1,1,1,2,0.464,False,,False,False,0,0,Low,Standard checks
+A310,Private company,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A311,Private loan,Netherlands,Low,0,1,1,1,1,2,0.566,False,,False,False,0,0,Low,Standard checks
+A312,Infrastructure,France,Low,0,1,1,1,1,2,0.523,False,,False,False,0,0,Low,Standard checks
+A313,Private company,Netherlands,Low,0,1,1,1,1,2,0.531,False,,False,False,0,0,Low,Standard checks
+A314,Private company,Netherlands,Low,1,1,1,1,0,2,0.422,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A315,Real estate,Netherlands,Low,0,1,1,1,1,1,0.787,False,,False,False,0,0,Low,Standard checks
+A316,Private company,Country M2,Medium,0,1,1,1,1,3,0.431,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A317,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A318,Infrastructure,Country M2,Medium,0,1,1,1,1,2,0.584,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A319,Private company,France,Low,1,1,0,1,1,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A320,Infrastructure,Country H2,High,0,1,0,1,1,2,0.384,False,,False,False,1,5,High,Enhanced checks
+A321,Infrastructure,Country H2,High,0,1,0,1,1,1,0.613,False,,False,False,1,5,High,Enhanced checks
+A322,Real estate,Country M2,Medium,0,1,1,1,1,2,0.42,False,Sanctions,True,True,0,2,Stop and escalate,"Freeze onboarding, senior compliance review"
+A323,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.614,False,,False,False,0,0,Low,Standard checks
+A324,Real estate,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A325,Private company,Country M1,Medium,0,1,1,1,1,1,0.782,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A326,Private company,France,Low,0,1,1,1,1,2,0.483,False,,False,False,0,0,Low,Standard checks
+A327,Real estate,United Kingdom,Low,0,1,1,1,1,2,0.826,False,Sanctions,False,True,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A328,Real estate,Germany,Low,0,1,1,1,0,2,0.519,False,,False,False,1,1,Low,Standard checks
+A329,Real estate,United Kingdom,Low,1,1,1,1,1,2,0.694,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A330,Private company,United Kingdom,Low,1,1,1,1,1,2,0.671,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A331,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A332,Real estate,United Kingdom,Low,0,0,1,1,1,1,1.0,True,,False,True,1,1,Low,Standard checks
+A333,Private loan,United Kingdom,Low,0,1,1,1,1,2,0.539,False,,False,False,0,0,Low,Standard checks
+A334,Private company,Germany,Low,1,1,1,1,1,2,0.6,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A335,Private company,France,Low,0,1,1,1,0,1,0.847,False,,False,False,1,1,Low,Standard checks
+A336,Private company,France,Low,0,1,1,1,1,2,0.493,True,,False,True,0,0,Low,Standard checks
+A337,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A338,Private company,Country M2,Medium,0,0,1,0,1,2,0.439,False,,False,False,2,4,High,Enhanced checks
+A339,Private loan,Country H1,High,0,1,1,1,1,1,0.828,False,,False,False,0,4,High,Enhanced checks
+A340,Infrastructure,Netherlands,Low,1,1,1,1,1,2,0.598,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A341,Private company,United Kingdom,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A342,Private company,Netherlands,Low,0,1,1,1,1,2,0.425,False,,False,False,0,0,Low,Standard checks
+A343,Real estate,Country H1,High,0,1,1,1,1,1,0.796,False,,False,False,0,4,High,Enhanced checks
+A344,Private company,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A345,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A346,Infrastructure,France,Low,0,1,1,1,1,1,1.0,True,,False,True,0,0,Low,Standard checks
+A347,Real estate,United Kingdom,Low,0,1,1,1,0,2,0.708,False,,False,False,1,1,Low,Standard checks
+A348,Private company,United Kingdom,Low,0,1,1,1,1,2,0.671,False,,False,False,0,0,Low,Standard checks
+A349,Private company,France,Low,0,1,1,1,1,3,0.468,False,,False,False,0,0,Low,Standard checks
+A350,Real estate,France,Low,0,1,1,1,1,2,0.432,False,,False,False,0,0,Low,Standard checks
+A351,Private loan,United Kingdom,Low,0,1,1,1,1,1,0.675,False,,False,False,0,0,Low,Standard checks
+A352,Private company,Netherlands,Low,1,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A353,Real estate,France,Low,0,1,1,1,1,1,1.0,False,Political exposure,False,True,0,3,Medium,"Standard checks, review in 12 months"
+A354,Private loan,Country M1,Medium,1,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A355,Infrastructure,United Kingdom,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A356,Real estate,Country M3,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A357,Infrastructure,Germany,Low,0,1,1,1,0,1,1.0,False,,False,False,1,1,Low,Standard checks
+A358,Real estate,Country M1,Medium,0,1,0,1,1,2,0.708,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A359,Private company,Germany,Low,0,1,1,1,1,2,0.621,False,,False,False,0,0,Low,Standard checks
+A360,Private company,France,Low,0,1,1,1,0,2,0.667,False,,False,False,1,1,Low,Standard checks
+A361,Private loan,Germany,Low,0,1,1,1,1,2,0.475,False,,False,False,0,0,Low,Standard checks
+A362,Real estate,Country M1,Medium,0,1,0,1,1,2,0.492,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A363,Private company,Netherlands,Low,0,1,1,1,1,2,0.42,False,Sanctions,True,False,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A364,Real estate,Country M2,Medium,0,1,1,1,1,2,0.462,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A365,Private company,France,Low,0,0,1,1,1,1,1.0,True,,False,True,1,1,Low,Standard checks
+A366,Infrastructure,United Kingdom,Low,0,1,1,1,1,2,0.561,False,,False,False,0,0,Low,Standard checks
+A367,Real estate,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A368,Real estate,United Kingdom,Low,0,1,1,1,1,2,0.555,False,,False,False,0,0,Low,Standard checks
+A369,Private loan,Netherlands,Low,0,1,1,1,1,3,0.437,False,,False,False,0,0,Low,Standard checks
+A370,Private loan,Germany,Low,0,0,1,1,0,1,1.0,False,,False,False,2,2,Medium,"Standard checks, review in 12 months"
+A371,Private loan,Country M1,Medium,0,1,1,1,0,1,1.0,True,,False,True,1,3,Medium,"Standard checks, review in 12 months"
+A372,Private loan,Netherlands,Low,0,1,1,1,1,2,0.493,False,,False,False,0,0,Low,Standard checks
+A373,Private loan,Germany,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A374,Private loan,Netherlands,Low,0,1,1,1,1,2,0.429,False,,False,False,0,0,Low,Standard checks
+A375,Real estate,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A376,Private loan,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A377,Private company,France,Low,0,1,0,1,0,2,0.843,False,Political exposure,False,True,2,5,High,Enhanced checks
+A378,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A379,Private company,Country H2,High,0,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A380,Private company,Country M3,Medium,0,1,1,1,1,1,1.0,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A381,Real estate,Netherlands,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A382,Private loan,Germany,Low,0,1,0,1,1,2,0.445,False,,False,False,1,1,Low,Standard checks
+A383,Private company,United Kingdom,Low,0,1,0,1,1,2,0.736,False,,False,False,1,1,Low,Standard checks
+A384,Infrastructure,Netherlands,Low,0,1,1,1,1,2,0.428,False,,False,False,0,0,Low,Standard checks
+A385,Infrastructure,Country M1,Medium,0,1,1,1,1,2,0.667,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A386,Private loan,Country H2,High,0,1,1,1,1,2,0.653,False,,False,False,0,4,High,Enhanced checks
+A387,Infrastructure,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A388,Private loan,France,Low,0,1,1,1,1,2,0.48,False,,False,False,0,0,Low,Standard checks
+A389,Infrastructure,France,Low,0,1,1,1,1,2,0.42,False,Sanctions,True,False,0,0,Stop and escalate,"Freeze onboarding, senior compliance review"
+A390,Real estate,Country H1,High,0,1,1,1,1,1,1.0,False,,False,False,0,4,High,Enhanced checks
+A391,Infrastructure,Country H2,High,0,1,1,1,1,3,0.391,False,,False,False,0,4,High,Enhanced checks
+A392,Real estate,Germany,Low,0,1,1,1,1,2,0.728,True,,False,True,0,0,Low,Standard checks
+A393,Private company,Netherlands,Low,1,1,1,1,1,3,0.446,False,Political exposure,False,True,0,5,High,Enhanced checks
+A394,Infrastructure,France,Low,0,1,1,1,0,1,1.0,False,,False,False,1,1,Low,Standard checks
+A395,Real estate,Country M2,Medium,0,1,1,1,0,1,1.0,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A396,Private company,Country M2,Medium,0,0,1,1,1,2,0.682,False,,False,False,1,3,Medium,"Standard checks, review in 12 months"
+A397,Private loan,France,Low,0,1,1,1,1,2,0.565,False,,False,False,0,0,Low,Standard checks
+A398,Private company,France,Low,0,1,1,1,1,1,1.0,False,,False,False,0,0,Low,Standard checks
+A399,Real estate,Country M3,Medium,0,1,1,1,1,1,0.583,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A400,Private company,Germany,Low,0,1,1,1,1,2,0.523,False,,False,False,0,0,Low,Standard checks
+A401,Private company,Germany,Low,0,1,1,1,1,2,0.576,True,,False,True,0,0,Low,Standard checks
+A402,Infrastructure,France,Low,0,0,1,1,1,2,0.51,False,,False,False,1,1,Low,Standard checks
+A403,Private loan,Country M3,Medium,0,1,1,1,1,1,0.579,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A404,Private company,United Kingdom,Low,0,1,1,1,1,2,0.624,False,,False,False,0,0,Low,Standard checks
+A405,Real estate,Country M2,Medium,0,1,1,1,1,2,0.505,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A406,Private loan,France,Low,0,1,1,1,1,2,0.664,False,Political exposure,False,False,0,3,Medium,"Standard checks, review in 12 months"
+A407,Private company,France,Low,0,1,1,1,1,3,0.341,False,,False,False,0,0,Low,Standard checks
+A408,Real estate,Country H1,High,0,1,0,1,1,3,0.469,True,,False,True,1,5,High,Enhanced checks
+A409,Private loan,Germany,Low,0,1,1,1,1,1,0.77,False,,False,False,0,0,Low,Standard checks
+A410,Private loan,United Kingdom,Low,0,1,1,0,1,2,0.714,False,,False,False,1,1,Low,Standard checks
+A411,Private company,Country M2,Medium,0,1,1,1,1,1,0.809,False,,False,False,0,2,Medium,"Standard checks, review in 12 months"
+A412,Private company,Germany,Low,0,1,0,1,1,1,1.0,False,,False,False,1,1,Low,Standard checks
+A413,Private loan,Germany,Low,0,1,0,1,1,2,0.546,False,,False,False,1,1,Low,Standard checks
+A414,Private company,Germany,Low,0,1,1,1,1,1,1.0,True,,False,True,0,0,Low,Standard checks
+A415,Private loan,Netherlands,Low,0,1,1,1,0,3,0.36,False,,False,False,1,1,Low,Standard checks
+A416,Real estate,United Kingdom,Low,0,1,1,1,0,2,0.578,False,,False,False,1,1,Low,Standard checks
+A417,Private loan,Country H1,High,0,1,1,1,1,1,1.0,False,Political exposure,False,True,0,7,High,Enhanced checks
+A418,Infrastructure,France,Low,0,1,1,1,1,2,0.741,False,,False,False,0,0,Low,Standard checks
+A419,Infrastructure,Country H2,High,0,1,1,1,1,3,0.528,False,Sanctions,False,True,0,4,Stop and escalate,"Freeze onboarding, senior compliance review"

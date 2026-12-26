@@ -1,0 +1,52 @@
+{
+  "title": "Energy Trade Outlook",
+  "headline": "Import demand for oil, gas and coal",
+  "metrics": {
+    "years": "2000-2024",
+    "gaps_filled": 32.0,
+    "forecasts_tested": 585.0,
+    "error_5-year trend_pct": 11.29299,
+    "error_Damped trend_pct": 10.75355,
+    "error_No change_pct": 11.55306,
+    "best_method": "Damped trend",
+    "oil_imports_2024_mt": 1577.30989,
+    "oil_change_mt": 292.86672,
+    "india_oil_change_mt": 86.42141,
+    "china_oil_change_mt": 241.14652,
+    "jpkreu_oil_change_mt": -34.7012,
+    "china_oil_2023_24_mt": -14.8,
+    "coal_change_mt": -321.92985,
+    "india_coal_change_mt": 11.95676,
+    "eu_coal_change_mt": -77.93612,
+    "eu_gas_peak_year": 2021.0,
+    "eu_gas_fall_from_peak_pct": 17.77308,
+    "eu_gas_use_change_twh": -85.38,
+    "eu_gas_output_change_twh": -669.028,
+    "china_gas_change_twh": 1288.195,
+    "last_price_date": "2026-12-22",
+    "last_brent": 93.05,
+    "last_spread": 6.41,
+    "spread_1y": 9.49676,
+    "spread_5y_low": 1.6,
+    "spread_5y_high": 13.431,
+    "china_oil_2027_mt": {
+      "mid": 579.6350377987961,
+      "low": 519.782347404987,
+      "high": 639.4877281926052,
+      "past_under_pct": 84.61538461538461,
+      "now": 557.8789337919173
+    },
+    "india_oil_2027_mt": {
+      "mid": 235.1924109544282,
+      "low": 204.18871709372308,
+      "high": 266.1961048151333,
+      "past_under_pct": 76.92307692307693,
+      "now": 227.5390369733448
+    }
+  },
+  "public_data_sources": {
+    "owid_energy": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+    "oil_brent": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv",
+    "oil_wti": "https://raw.githubusercontent.com/datasets/oil-prices/main/data/wti-daily.csv"
+  }
+}

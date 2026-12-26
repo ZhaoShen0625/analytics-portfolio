@@ -1,0 +1,26 @@
+{
+  "title": "Asset Due Diligence Screening",
+  "headline": "Who really owns each asset",
+  "metrics": {
+    "assets": 420.0,
+    "people": 852.0,
+    "planted": 26.0,
+    "found": 26.0,
+    "wrongly_flagged": 1.0,
+    "exact_name_found": 13.0,
+    "false_alerts_exact_names": 32.0,
+    "cleared_by_birth_year": 42.0,
+    "found_only_by_combining": 10.0,
+    "sanctions": 14.0,
+    "political": 13.0,
+    "rated_stop": 14.0,
+    "rated_high": 46.0,
+    "rated_medium": 124.0,
+    "rated_low": 236.0,
+    "complete_files_pct": 74.04762,
+    "missing_docs": 126.0,
+    "ownership_missing": 46.0,
+    "high_risk_missing_file": 57.0
+  },
+  "public_data_sources": {}
+}

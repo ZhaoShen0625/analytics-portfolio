@@ -1,0 +1,17 @@
+type,rating,assets
+Infrastructure,High,8
+Infrastructure,Low,41
+Infrastructure,Medium,18
+Infrastructure,Stop and escalate,5
+Private company,High,16
+Private company,Low,92
+Private company,Medium,45
+Private company,Stop and escalate,2
+Private loan,High,10
+Private loan,Low,57
+Private loan,Medium,29
+Private loan,Stop and escalate,1
+Real estate,High,12
+Real estate,Low,46
+Real estate,Medium,32
+Real estate,Stop and escalate,6
