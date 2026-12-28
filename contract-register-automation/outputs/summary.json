@@ -1,0 +1,26 @@
+{
+  "title": "Contract Register Automation",
+  "headline": "Key terms read from 400 simulated contracts into a checked register.",
+  "metrics": {
+    "contracts": 400.0,
+    "fields_read": 2000.0,
+    "found_share": 0.9945,
+    "accuracy_when_found": 1.0,
+    "wrong_fields": 0.0,
+    "clause_accuracy": 1.0,
+    "to_check": 11.0,
+    "to_check_before_repair": 41.0,
+    "critical": 109.0,
+    "critical_missing_clause": 50.0,
+    "critical_no_exit_plan": 10.0,
+    "action: No action": 220.0,
+    "action: Expired: confirm status": 121.0,
+    "action: Critical supplier: clause missing": 21.0,
+    "action: Ending within 90 days": 18.0,
+    "action: Read by hand": 11.0,
+    "action: Decide before automatic renewal": 9.0,
+    "minutes_manual": 4800.0,
+    "minutes_checked": 132.0
+  },
+  "public_data_sources": {}
+}

@@ -1,0 +1,49 @@
+question,folder,confidence,first,top1,top3,in_text
+How much below the list price must the new medicine be to reach the upper NICE threshold?,health-economic-model,0.255,health-economic-model,True,True,True
+What was the best trend signal's Sharpe ratio after 2014?,trend-following-research,0.461,trend-following-research,True,True,True
+How many true matches did the owner name screening find?,asset-due-diligence-screening,0.326,asset-due-diligence-screening,True,True,True
+Which rule caused most of the understated tax?,international-tax-data-pipeline,0.287,international-tax-data-pipeline,True,True,True
+How much could a buyer pay for the field service software company?,software-acquisition-screening,0.379,software-acquisition-screening,True,True,True
+Which country drove the growth in oil imports?,energy-trade-outlook,0.395,energy-trade-outlook,True,True,True
+What does a heat pump save a household each year?,heat-pump-policy-costing,0.332,heat-pump-policy-costing,True,True,True
+How likely was the onboarding project to meet its deadline?,transformation-pmo-tracker,0.208,transformation-pmo-tracker,True,True,True
+What was the real sales lift from the supermarket screens?,retail-media-campaign-uplift,0.413,retail-media-campaign-uplift,True,True,True
+What share of revenue came from the top 1% of customers?,recurring-revenue-cohorts,0.392,pricing-and-discount-analysis,False,True,True
+What bid for the private equity fund stakes gives a 15% return?,lp-secondaries-pricing,0.212,lp-secondaries-pricing,True,True,True
+How big was the funding gap when a quarter of investors withdrew?,liquidity-and-alm,0.164,liquidity-and-alm,True,True,False
+What did collateral do to peak counterparty exposure?,counterparty-exposure-pfe,0.34,counterparty-exposure-pfe,True,True,True
+Which VaR model passed validation?,var-model-validation,0.457,var-model-validation,True,True,True
+How many of the reconciliation breaks were found?,reconciliation-and-controls,0.588,reconciliation-and-controls,True,True,True
+How much did missing postings overstate profit at month end?,month-end-close-workbook,0.395,month-end-close-workbook,True,True,True
+Which marketing channel had the best return for the B2B company?,b2b-partner-funnel-analytics,0.283,b2b-partner-funnel-analytics,True,True,True
+What precision did the coordinated posts detector reach?,narrative-monitoring,0.319,narrative-monitoring,True,True,True
+What price should the testing company be sold for?,mid-market-ma-valuation,0.27,leveraged-credit-research,False,True,False
+What is the break-even oil price for the North Sea field?,north-sea-asset-dcf,0.396,north-sea-asset-dcf,True,True,True
+Why was the unitranche loan cut to £165m?,private-credit-underwriting,0.266,private-credit-underwriting,True,True,True
+Was the term loan or the senior notes better value?,leveraged-credit-research,0.399,leveraged-credit-research,True,True,True
+How much did job type and missing values matter in the default model review?,credit-model-independent-validation,0.318,credit-model-independent-validation,True,True,True
+What reduced late jobs in the service process?,operations-root-cause-automation,0.317,operations-root-cause-automation,True,True,True
+How many freight invoices had errors?,freight-quote-invoice-audit,0.605,freight-quote-invoice-audit,True,True,False
+What is a flat rate doing to energy quote prices?,business-energy-quote-builder,0.435,business-energy-quote-builder,True,True,True
+How much more margin does a stressed period weight need?,clearing-margin-whatif,0.411,clearing-margin-whatif,True,True,True
+What was the technology industry's alpha?,factor-attribution-diagnostics,0.294,factor-attribution-diagnostics,True,True,True
+What happens to wind capture prices when 10GW is added?,gb-power-market-model,0.285,gb-power-market-model,True,True,True
+How many customers hold half of the value at risk?,customer-value-prioritisation,0.493,customer-value-prioritisation,True,True,True
+How did limit monitoring explain daily trading profit and loss?,trading-risk-metrics-monitor,0.261,trading-risk-metrics-monitor,True,True,True
+Which data feed caused most cargo record problems?,trade-data-quality-sql,0.272,trade-data-quality-sql,True,True,True
+Can I get a mortgage with a county court judgment?,,0.0,asset-due-diligence-screening,False,False,False
+Who won the football world cup in 2022?,,0.097,energy-trade-outlook,False,False,False
+How do I reset my email password?,,0.156,trading-risk-metrics-monitor,False,False,False
+What is the best recipe for sourdough bread?,,0.115,fx-ecn-execution-quality,False,False,False
+What medicine should I take for a headache?,,0.317,health-economic-model,False,False,False
+What is the capital city of Australia?,,0.184,narrative-monitoring,False,False,False
+How much does a train ticket from London to Leeds cost?,,0.152,fx-ecn-execution-quality,False,False,False
+What are the side effects of ibuprofen?,,0.244,health-economic-model,False,False,False
+How many employees does the company have?,,0.332,invoice-expense-tracker,False,False,False
+When was the firm founded and by whom?,,0.305,fx-ecn-execution-quality,False,False,False
+What is the weather forecast for tomorrow?,,0.27,workforce-capacity-plan,False,False,False
+Which university offers the best law degree?,,0.096,contract-register-automation,False,False,False
+How do I apply for a passport?,,0.216,procurement-spend-analysis,False,False,False
+What is the office parking policy?,,0.243,cre-office-investment-model,False,False,False
+How much holiday do staff receive each year?,,0.17,counterparty-exposure-pfe,False,False,False
+Who is the chief executive?,,0.0,asset-due-diligence-screening,False,False,False

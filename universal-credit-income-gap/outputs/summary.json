@@ -1,0 +1,24 @@
+{
+  "title": "Universal Credit Income Gap",
+  "headline": "Calculator with published rates, applied to a simulated council file of 8,000 households.",
+  "metrics": {
+    "households": 8000.0,
+    "flagged": 946.0,
+    "flagged_share": 0.11825,
+    "yearly_gap_m": 7.20508,
+    "average_gap_month": 634.69724,
+    "third_child_households": 198.0,
+    "third_child_gap": 392.97293,
+    "cause_correct": 0.994,
+    "top_fifth_share": 0.47596,
+    "single_parent_0h": 1732.78,
+    "single_parent_16h": 2364.182,
+    "single_parent_30h": 2634.9602,
+    "keep_per_pound_16_30": 0.35117,
+    "keep_first_7h": 1.0,
+    "april_average_rise": 38.77051,
+    "april_rise_pct": 0.03141
+  },
+  "public_data_sources": {},
+  "rates": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028"
+}

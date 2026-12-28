@@ -1,0 +1,49 @@
+question,folder,expected
+How much below the list price must the new medicine be to reach the upper NICE threshold?,health-economic-model,37%
+What was the best trend signal's Sharpe ratio after 2014?,trend-following-research,-0.07
+How many true matches did the owner name screening find?,asset-due-diligence-screening,26
+Which rule caused most of the understated tax?,international-tax-data-pipeline,£43k
+How much could a buyer pay for the field service software company?,software-acquisition-screening,£7.7m
+Which country drove the growth in oil imports?,energy-trade-outlook,China
+What does a heat pump save a household each year?,heat-pump-policy-costing,£239
+How likely was the onboarding project to meet its deadline?,transformation-pmo-tracker,15%
+What was the real sales lift from the supermarket screens?,retail-media-campaign-uplift,8.8%
+What share of revenue came from the top 1% of customers?,recurring-revenue-cohorts,29%
+What bid for the private equity fund stakes gives a 15% return?,lp-secondaries-pricing,86%
+How big was the funding gap when a quarter of investors withdrew?,liquidity-and-alm,£282m
+What did collateral do to peak counterparty exposure?,counterparty-exposure-pfe,£3.4m
+Which VaR model passed validation?,var-model-validation,iltered
+How many of the reconciliation breaks were found?,reconciliation-and-controls,198
+How much did missing postings overstate profit at month end?,month-end-close-workbook,18
+Which marketing channel had the best return for the B2B company?,b2b-partner-funnel-analytics,ebinar
+What precision did the coordinated posts detector reach?,narrative-monitoring,98%
+What price should the testing company be sold for?,mid-market-ma-valuation,£225
+What is the break-even oil price for the North Sea field?,north-sea-asset-dcf,59
+Why was the unitranche loan cut to £165m?,private-credit-underwriting,covenant
+Was the term loan or the senior notes better value?,leveraged-credit-research,erm loan
+How much did job type and missing values matter in the default model review?,credit-model-independent-validation,60%
+What reduced late jobs in the service process?,operations-root-cause-automation,intake
+How many freight invoices had errors?,freight-quote-invoice-audit,
+What is a flat rate doing to energy quote prices?,business-energy-quote-builder,19
+How much more margin does a stressed period weight need?,clearing-margin-whatif,33%
+What was the technology industry's alpha?,factor-attribution-diagnostics,4.8
+What happens to wind capture prices when 10GW is added?,gb-power-market-model,89%
+How many customers hold half of the value at risk?,customer-value-prioritisation,20%
+How did limit monitoring explain daily trading profit and loss?,trading-risk-metrics-monitor,95%
+Which data feed caused most cargo record problems?,trade-data-quality-sql,AIS
+Can I get a mortgage with a county court judgment?,,
+Who won the football world cup in 2022?,,
+How do I reset my email password?,,
+What is the best recipe for sourdough bread?,,
+What medicine should I take for a headache?,,
+What is the capital city of Australia?,,
+How much does a train ticket from London to Leeds cost?,,
+What are the side effects of ibuprofen?,,
+How many employees does the company have?,,
+When was the firm founded and by whom?,,
+What is the weather forecast for tomorrow?,,
+Which university offers the best law degree?,,
+How do I apply for a passport?,,
+What is the office parking policy?,,
+How much holiday do staff receive each year?,,
+Who is the chief executive?,,

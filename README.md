@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-66 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+70 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -54,6 +54,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [Transformation Project Tracker](transformation-pmo-tracker) | Case study | Plan shows day 93 of 95, but only a 15% chance of finishing on time; two actions raise it to 87% |
 | [Project Accounting and Margin Review](project-accounting-eac) | Simulated | Eight contracts: forecast margin 14.2% to 11.8%, one now loss-making; 30 ledger errors classified |
 | [Continuing Care Performance Report](continuing-care-performance) | Simulated | One area's assessor wait explains most late cases; fixing it lifts on-time decisions from 79% to 83%; 15,505-formula Excel report |
+| [Contract Register Automation](contract-register-automation) | Simulated | 99.5% of terms read from 400 contracts with none wrong; 11 sent to a person; 50 of 109 critical suppliers missing a clause |
+| [Document Question Answering](document-question-answering) | Project reports | Right document in the top three for all 32 questions; sources shown; refuses when unsure; FastAPI service |
 | [Operations Root Cause and Automation](operations-root-cause-automation) | Simulated | Missing intake details linked to 47% of late jobs; the 'bad' region was not the cause; daily exception tool |
 | [Invoice and Expense Tracker](invoice-expense-tracker) | Simulated | 38 of 320 invoices need a query; 7 duplicates stopped before payment; formula-driven Excel tracker |
 | [Freight Quoting and Invoice Audit](freight-quote-invoice-audit) | Simulated | 152 of 900 quotes below margin policy; £14.6k of overbilling held; Excel workbook and SOP |
@@ -75,6 +77,8 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [Motor Insurance Pricing](motor-insurance-pricing-glm) | freMTPL2, 677,991 policies (real) | Flat-rate loss ratio runs from 30% to 177% by risk decile; a partner's 10% discount is not supported |
 | [Payments Management Accounts](payments-management-accounts) | Simulated | Volume beat budget but a falling take rate cost £1.5m; driver forecast error 1.5% vs 4.7% |
 | [Procurement Spend and Savings](procurement-spend-analysis) | Simulated | £7.9m savings list is £4.8m without double counting and £2.8m realistic |
+| [Universal Credit Income Gap](universal-credit-income-gap) | GOV.UK rates, simulated households | £7.2m a year of missing support found and explained by cause; 198 larger families still paid under the old two-child limit |
+| [Pupil Progress Multilevel Model](pupil-progress-multilevel) | Real pupil scores | 1,721 pupils in 60 schools: the gap for poorer schools doubles over five years; 13% of variation is between schools |
 | [Regeneration Economic Impact](regeneration-economic-impact) | Case study | 2,054 gross jobs become 1,207 additional jobs (80% range 898 to 1,397) |
 | [Promotion Effectiveness and Demand-Model Monitoring](promotion-effectiveness) | Simulated | Half price: 168% gross uplift, 54% net; bias alert fired one week after a competitor launch |
 | [Rail Bookings Metrics Layer and GTV Dashboard](rail-bookings-metrics-layer) | Simulated | dbt-style SQL models with 16 data tests; GTV +31.4%: 71% volume, 12% fare mix, 6% FX; app-store customers retain 17.5% at month 12 vs 11.0% from paid search |
