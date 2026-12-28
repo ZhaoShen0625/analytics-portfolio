@@ -1,0 +1,38 @@
+{
+  "title": "Trend Following Research",
+  "headline": "Trend signals on 11 markets, tested on a held-out period with costs and a multiple-testing check.",
+  "metrics": {
+    "markets": 11.0,
+    "days": 6815.0,
+    "start": "1999-06-01",
+    "end": "2026-09-30",
+    "best_speed_design": 189.0,
+    "best_speed_design_sharpe": 0.54985,
+    "best_speed_test_sharpe": -0.07468,
+    "blend_design_sharpe": 0.4725,
+    "blend_test_sharpe": -0.36021,
+    "test_low": -0.80679,
+    "test_high": 0.04573,
+    "test_return": -0.03633,
+    "test_vol": 0.10086,
+    "test_drawdown": -0.42212,
+    "full_sharpe": 0.10324,
+    "test_sharpe_no_cost": -0.10148,
+    "cost_per_year": 0.02302,
+    "deflated_prob_design_best": 0.90967,
+    "corr_shares": -0.05812,
+    "worst_quarters_return": 0.02571,
+    "worst_quarters_shares": -0.11366,
+    "return_2008": 0.16863,
+    "return_2022": 0.06459,
+    "lookahead_sharpe": 3.91794,
+    "markets_positive_test": 2.0
+  },
+  "public_data_sources": {
+    "Kenneth French": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
+  },
+  "other_data": [
+    "https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv",
+    "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv"
+  ]
+}

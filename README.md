@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-64 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+66 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -12,6 +12,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [FX ECN Liquidity and Execution Quality](fx-ecn-execution-quality) | Simulated | Tightest-quoting LP cost takers 67% more after one-sided last-look rejects; toxic-flow flag AUC 0.72 |
 | [Multi-Asset Market Risk Engine](market-risk-engine) | FRED (real) | Oil was 25% of capital but ~60% of VaR; normal VaR failed its backtest |
 | [VaR Model Validation](var-model-validation) | FRED (real) | Filtered HS passed Kupiec (p = 0.80); EWMA-normal rejected |
+| [Trend Following Research](trend-following-research) | Currencies, Brent, US shares (real) | Best trend speed had a Sharpe ratio of 0.55 in the design period and -0.07 after; still gained in the worst quarters for shares |
 | [Factor Attribution and Regression Diagnostics](factor-attribution-diagnostics) | Fama–French (real) | Tech alpha 4.8% a year (NW t = 2.75); energy beta unstable (−0.07 to 1.31) |
 | [Factor Portfolio Construction](factor-portfolio-construction) | Fama–French (real) | Max drawdown −10.4% vs −16.5% equal weight; risk cut came from a value tilt |
 | [Commodity Options Risk](commodity-options-risk) | Simulated | Delta-normal VaR understates a short-gamma book |
@@ -68,6 +69,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 ### Data, commercial and FP&A
 | Project | Data | Key result |
 |---|---|---|
+| [Health Economic Model](health-economic-model) | Illustrative inputs | £54,400 per QALY at list price; a 37% lower price meets £35,000; Python and Excel match |
 | [Heat Pump Policy Costing](heat-pump-policy-costing) | Ofgem and Boiler Upgrade Scheme inputs, stated assumptions | A heat pump saves about £239 a year at January prices; a higher grant buys more installations per pound than cheaper electricity |
 | [Energy Trade Outlook](energy-trade-outlook) | Our World in Data, Brent and WTI (real) | China drove 241 of 293 million tonnes of oil import growth; forecasts to 2027 with ranges from 585 back-tests |
 | [Motor Insurance Pricing](motor-insurance-pricing-glm) | freMTPL2, 677,991 policies (real) | Flat-rate loss ratio runs from 30% to 177% by risk decile; a partner's 10% discount is not supported |

@@ -1,0 +1,12 @@
+input,icer_low,icer_high,swing
+"Hazard ratio for progression, new medicine",40761.0,98639.0,57878.0
+Months until the benefit ends,66048.0,47821.0,18227.0
+"Monthly chance of progression, current care",60198.0,50699.0,9499.0
+Quality of life before progression,58617.0,50762.0,7855.0
+Monthly chance of death before progression,53015.0,55859.0,2845.0
+Yearly discount rate,52243.0,54407.0,2165.0
+Monthly care cost before progression,53546.0,55355.0,1810.0
+Quality of life after progression,53519.0,55326.0,1806.0
+Monthly chance of death after progression,55270.0,53764.0,1506.0
+Monthly care cost after progression,54856.0,53910.0,946.0
+One-off cost of progression,54479.0,54325.0,154.0

@@ -1,0 +1,25 @@
+{
+  "title": "Health Economic Model",
+  "headline": "Three-state Markov model with one-way and simulated uncertainty and a price that meets the threshold.",
+  "metrics": {
+    "icer": 54407.47303,
+    "d_cost": 26024.87196,
+    "d_qaly": 0.47833,
+    "d_life_years": 0.72065,
+    "mean_simulated_icer": 54642.2633,
+    "prob_ce_25k": 0.0,
+    "prob_ce_30k": 0.0,
+    "prob_ce_35k": 0.0008,
+    "price_at_25k": 317.84847,
+    "price_at_35k": 454.59995,
+    "discount_needed_25k": 0.55854,
+    "discount_needed_35k": 0.36861,
+    "evpi_35k": 0.84344,
+    "icer_benefit_36m": 66047.89621,
+    "icer_benefit_lifetime": 46713.25075,
+    "icer_hr_high": 98639.10074,
+    "simulations": 5000.0,
+    "prob_35k_at_discounted_price": 0.901
+  },
+  "public_data_sources": {}
+}
