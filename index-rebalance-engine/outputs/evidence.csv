@@ -1,0 +1,4 @@
+index,return,volatility,max_fall,yearly_turnover,new_names_each_review,final_level
+Equal weight,0.1126,0.1326,-0.2043,0.3734,5.6471,1569.8393
+"Equal weight, buffer",0.1085,0.1327,-0.1883,0.2083,1.4706,1542.0787
+"Lower risk weight, buffer",0.0987,0.1246,-0.1691,0.2698,1.4706,1484.6421

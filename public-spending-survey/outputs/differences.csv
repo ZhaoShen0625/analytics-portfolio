@@ -1,0 +1,37 @@
+topic,groups,first,second,gap,low,high,p,real,below_5pct
+Roads and bridges,18-34 v 55+,0.4081,0.6921,-0.284,-0.3329,-0.2351,0.0,True,True
+Public transport,Graduates v others,0.5269,0.3479,0.1789,0.1345,0.2233,0.0,True,True
+Crime,Women v men,0.6856,0.532,0.1536,0.1134,0.1937,0.0,True,True
+Space,Women v men,0.1741,0.3072,-0.1332,-0.1697,-0.0966,0.0,True,True
+Environment,18-34 v 55+,0.7751,0.6085,0.1666,0.1208,0.2125,0.0,True,True
+Health,Women v men,0.769,0.6499,0.1191,0.0819,0.1564,0.0,True,True
+Crime,Graduates v others,0.525,0.6558,-0.1308,-0.1751,-0.0865,0.0,True,True
+Education,18-34 v 55+,0.8169,0.6969,0.12,0.0777,0.1623,0.0,True,True
+Social security,Graduates v others,0.5418,0.6526,-0.1108,-0.1553,-0.0663,0.0,True,True
+Space,Graduates v others,0.3041,0.2063,0.0979,0.0568,0.139,0.0,True,True
+Child care,Women v men,0.6501,0.5541,0.096,0.0551,0.1369,0.0,True,True
+Social security,Women v men,0.6588,0.5709,0.0879,0.0474,0.1285,0.0,True,True
+Drug addiction,Women v men,0.7244,0.6417,0.0827,0.0441,0.1213,0.0,True,True
+Social security,18-34 v 55+,0.5248,0.6346,-0.1098,-0.161,-0.0585,0.0,True,True
+Science,Graduates v others,0.5029,0.4211,0.0818,0.0369,0.1268,0.0004,True,True
+Crime,18-34 v 55+,0.55,0.6406,-0.0906,-0.1413,-0.0399,0.0004,True,True
+Roads and bridges,Women v men,0.5229,0.5952,-0.0723,-0.1128,-0.0317,0.0005,True,True
+Education,Women v men,0.7952,0.737,0.0581,0.0235,0.0928,0.0009,True,True
+Child care,18-34 v 55+,0.6534,0.5686,0.0847,0.0345,0.135,0.0011,True,True
+Roads and bridges,Graduates v others,0.606,0.5336,0.0724,0.0288,0.1159,0.0013,True,True
+Environment,Women v men,0.7099,0.6488,0.0611,0.0226,0.0996,0.0018,True,True
+Parks,Graduates v others,0.3205,0.3871,-0.0666,-0.1087,-0.0246,0.0023,True,True
+Environment,Graduates v others,0.7264,0.6629,0.0635,0.023,0.104,0.0027,True,True
+Parks,18-34 v 55+,0.4087,0.3352,0.0736,0.0241,0.123,0.0034,True,True
+Health,Graduates v others,0.6763,0.7322,-0.0559,-0.097,-0.0149,0.0065,True,True
+Public transport,18-34 v 55+,0.3589,0.4266,-0.0677,-0.1183,-0.017,0.0093,True,True
+Child care,Graduates v others,0.5684,0.6239,-0.0554,-0.1002,-0.0107,0.0143,True,True
+Parks,Women v men,0.3881,0.3405,0.0476,0.0081,0.0872,0.0187,True,True
+Drug addiction,Graduates v others,0.7036,0.6802,0.0234,-0.0178,0.0647,0.2691,False,False
+Education,Graduates v others,0.7831,0.763,0.0201,-0.0166,0.0568,0.2893,False,False
+Space,18-34 v 55+,0.2551,0.2309,0.0242,-0.0223,0.0706,0.3044,False,False
+Drug addiction,18-34 v 55+,0.6738,0.6912,-0.0174,-0.0654,0.0305,0.4751,False,False
+Health,18-34 v 55+,0.7069,0.6926,0.0144,-0.0323,0.061,0.5473,False,False
+Science,Women v men,0.4413,0.4524,-0.0111,-0.0527,0.0305,0.6018,False,False
+Science,18-34 v 55+,0.4461,0.4496,-0.0035,-0.0552,0.0482,0.8952,False,False
+Public transport,Women v men,0.4052,0.4028,0.0024,-0.0388,0.0436,0.9088,False,False

@@ -1,0 +1,6 @@
+event,ticker,level_error_points,error_if_ignored_bp
+split,PCLN,0.0,-90.0
+special dividend,AAPL,0.0,-8.0
+rights issue,ABBV,0.0,-6.0
+spin-off,ABT,0.0,-20.0
+cash takeover,ADBE,0.0,-100.0

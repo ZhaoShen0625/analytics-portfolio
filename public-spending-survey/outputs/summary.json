@@ -1,0 +1,23 @@
+{
+  "title": "Public Spending Survey",
+  "headline": "Priorities and reliable group differences from a real survey of 2,348 adults.",
+  "metrics": {
+    "respondents": 2348.0,
+    "topics": 12.0,
+    "duplicate_ids": 0.0,
+    "missing_age": 7.0,
+    "missing_income_share": 0.41951,
+    "top_topic_share": 0.76913,
+    "tests": 36.0,
+    "significant_plain": 28.0,
+    "significant_corrected": 28.0,
+    "dropped_by_correction": 0.0,
+    "social_security_graduate_gap": -0.11077,
+    "same_gap_after_controls": -0.12904,
+    "controls_p": 2e-05,
+    "controls_n": 1290.0,
+    "typical_margin": 0.01948
+  },
+  "public_data_sources": {},
+  "data": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/stevedata/gss_spending.csv"
+}
