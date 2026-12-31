@@ -2,22 +2,22 @@
   "title": "Document Question Answering",
   "headline": "Search and answer service with sources and refusals, tested on 48 questions.",
   "metrics": {
-    "documents": 73.0,
-    "passages": 304.0,
+    "documents": 76.0,
+    "passages": 319.0,
     "questions": 48.0,
     "answerable": 32.0,
-    "floor": 0.23435,
+    "floor": 0.23354,
     "top1": 0.9375,
     "top3": 1.0,
     "blend_top1": 0.875,
     "blend_top3": 0.90625,
-    "meaning_top1": 0.875,
+    "meaning_top1": 0.84375,
     "fact_in_top3": 0.93548,
     "test_answered": 0.875,
     "test_refused": 0.625,
     "test_answerable_n": 16.0,
     "test_unanswerable_n": 8.0,
-    "ms_per_question": 3.2815
+    "ms_per_question": 2.63315
   },
   "public_data_sources": {}
 }

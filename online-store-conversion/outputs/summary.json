@@ -1,0 +1,27 @@
+{
+  "title": "Online Store Conversion",
+  "headline": "Real store visits: who buys, when, and how large a page test must be.",
+  "metrics": {
+    "sessions": 12205.0,
+    "duplicates": 125.0,
+    "conversion": 0.15633,
+    "new": 0.24926,
+    "returning": 0.14093,
+    "gap_same_months": 0.10548,
+    "november": 0.25486,
+    "may": 0.10964,
+    "may_sessions": 3329.0,
+    "depth_low": 0.04545,
+    "depth_high": 0.26237,
+    "low_depth_share": 0.18386,
+    "auc_behaviour": 0.68427,
+    "auc_page_value": 0.82591,
+    "sales_with_zero_page_value": 0.19392,
+    "no_sale_zero_page_value": 0.88424,
+    "visits_per_version_10pc": 8809.0,
+    "visits_per_version_20pc": 2283.0
+  },
+  "public_data_sources": {},
+  "sessions": "https://raw.githubusercontent.com/sharmaroshan/Online-Shoppers-Purchasing-Intention/master/online_shoppers_intention.csv",
+  "original": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Fund Distribution Review",
+  "headline": "Assets, net sales and fees by country and fund type for a simulated asset manager.",
+  "metrics": {
+    "opening_bn": 44.5028,
+    "closing_bn": 49.80793,
+    "growth": 0.11921,
+    "net_flow_m": 2709.25841,
+    "target_m": 2542.58015,
+    "gap_m": 166.67826,
+    "market_m": 3472.29746,
+    "currency_m": -876.43182,
+    "check_m": -0.0,
+    "share_of_growth_from_market": 0.65452,
+    "fees_m": 247.14927,
+    "fee_start_bp": 52.92254,
+    "fee_end_bp": 51.78202,
+    "uk_net_m": -453.15648,
+    "uk_equity_net_m": -821.07575,
+    "uk_gap_m": -562.63704,
+    "countries_below": 1.0,
+    "gap_without_uk_equity_m": 1035.06731,
+    "net_Active equity": -1000.63006,
+    "net_Fixed income": 1417.44929,
+    "net_Index and ETF": 1451.21133,
+    "net_Private assets": 841.22785
+  },
+  "public_data_sources": {}
+}

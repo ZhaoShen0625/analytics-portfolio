@@ -1,0 +1,9 @@
+country,net_flow,target,gap,flow_rate,market_rate,flag
+France,763.243,538.732,224.511,0.072,0.079,On target
+Germany,305.673,247.571,58.102,0.052,0.069,On target
+Italy,836.323,750.243,86.08,0.095,0.111,On target
+Middle East,354.322,275.096,79.227,0.165,0.16,On target
+Nordics,252.609,163.536,89.074,0.097,0.095,On target
+Spain,444.125,323.325,120.8,0.129,0.121,On target
+Switzerland,206.12,134.598,71.522,0.05,0.059,On target
+UK,-453.156,109.481,-562.637,-0.066,0.041,Losing money

@@ -2,7 +2,7 @@
 
 Risk, credit, pricing, commercial and investment analytics projects in Python. Each project answers a business question, uses a transparent and reproducible method, and ends with a recommendation.
 
-73 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
+76 projects, grouped by area. Each folder has `analysis.py`, a `README.md` with the method, results and limitations, and `outputs/`.
 
 ### Markets, quant and model risk
 | Project | Data | Key result |
@@ -14,6 +14,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [VaR Model Validation](var-model-validation) | FRED (real) | Filtered HS passed Kupiec (p = 0.80); EWMA-normal rejected |
 | [Trend Following Research](trend-following-research) | Currencies, Brent, US shares (real) | Best trend speed had a Sharpe ratio of 0.55 in the design period and -0.07 after; still gained in the worst quarters for shares |
 | [Index Rebalance Engine](index-rebalance-engine) | 505 US shares, 619,040 prices (real) | A turnover buffer cuts trading by 44%; five corporate actions leave the index level unchanged |
+| [Emerging Markets Currency Monitor](emerging-markets-currency-monitor) | The Economist, 27 countries, 2000–2026 (real) | Fast price rises warn of large currency falls, but mostly in Argentina and Turkey; valuation adds nothing |
 | [Factor Attribution and Regression Diagnostics](factor-attribution-diagnostics) | Fama–French (real) | Tech alpha 4.8% a year (NW t = 2.75); energy beta unstable (−0.07 to 1.31) |
 | [Factor Portfolio Construction](factor-portfolio-construction) | Fama–French (real) | Max drawdown −10.4% vs −16.5% equal weight; risk cut came from a value tilt |
 | [Commodity Options Risk](commodity-options-risk) | Simulated | Delta-normal VaR understates a short-gamma book |
@@ -52,6 +53,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [International Tax Data Pipeline](international-tax-data-pipeline) | Simulated | Tax understated by £50k; four causes explain all 42 differences between ledger and returns |
 | [Asset Due Diligence Screening](asset-due-diligence-screening) | Simulated | Finds all 26 true matches where exact-name search finds 13; 10 appear only when shares are combined |
 | [Parcel Network Treasury Pack](parcel-network-treasury) | Simulated | Cash dips to £1.69m in week 8; one late customer breaks the £1.5m minimum; margin gap traced to South delivery cost and London price |
+| [Fund Distribution Review](fund-distribution-review) | Simulated | Two thirds of asset growth is market, not sales; one UK product hides behind an on-target total |
 | [Month-End Close Workbook](month-end-close-workbook) | Simulated | Three of 10 accounts agree; missing postings overstate profit by £18.5k; 2,126-formula Excel workbook |
 | [Transformation Project Tracker](transformation-pmo-tracker) | Case study | Plan shows day 93 of 95, but only a 15% chance of finishing on time; two actions raise it to 87% |
 | [Project Accounting and Margin Review](project-accounting-eac) | Simulated | Eight contracts: forecast margin 14.2% to 11.8%, one now loss-making; 30 ledger errors classified |
@@ -81,6 +83,7 @@ Risk, credit, pricing, commercial and investment analytics projects in Python. E
 | [Procurement Spend and Savings](procurement-spend-analysis) | Simulated | £7.9m savings list is £4.8m without double counting and £2.8m realistic |
 | [Universal Credit Income Gap](universal-credit-income-gap) | GOV.UK rates, simulated households | £7.2m a year of missing support found and explained by cause; 198 larger families still paid under the old two-child limit |
 | [Public Spending Survey](public-spending-survey) | General Social Survey, 2,348 adults (real) | Education first at 77%; 28 of 36 group differences are reliable after correction |
+| [Online Store Conversion](online-store-conversion) | UCI, 12,205 visits (real) | New visitors buy more often than returning ones; a page test needs 8,809 visits a version to find a 10% gain |
 | [Pupil Progress Multilevel Model](pupil-progress-multilevel) | Real pupil scores | 1,721 pupils in 60 schools: the gap for poorer schools doubles over five years; 13% of variation is between schools |
 | [Regeneration Economic Impact](regeneration-economic-impact) | Case study | 2,054 gross jobs become 1,207 additional jobs (80% range 898 to 1,397) |
 | [Promotion Effectiveness and Demand-Model Monitoring](promotion-effectiveness) | Simulated | Half price: 168% gross uplift, 54% net; bias alert fired one week after a competitor launch |
